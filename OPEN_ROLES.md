@@ -1,6 +1,6 @@
 # Open Summer 2027 internships matching your filters
 
-Updated 2026-12-06 · 2060 roles · 96 with a stated deadline · 86 rolling
+Updated 2026-12-06 · 2060 roles · 97 with a stated deadline · 86 rolling
 
 **Apply by:** the posting's stated deadline · _rolling_ = reviewed as applications arrive, apply early · _—_ = no deadline stated (most big-tech internships), treat as rolling.
 
@@ -481,7 +481,7 @@ Updated 2026-12-06 · 2060 roles · 96 with a stated deadline · 86 rolling
 | Robinhood | [Software Engineer Intern - iOS](https://boards.greenhouse.io/robinhood/jobs/8417735) | Menlo Park, CA | Jan 1 (26d) | 2026-12-01 |  |
 | Portland State University Foundation | [Data and Technology Assistant Intern](https://psuf.bamboohr.com/careers/46/) | Portland, OR | — | 2026-12-01 |  |
 | GoFundMe | [Decision Science Intern](https://job-boards.greenhouse.io/gofundme/jobs/8380488) | SF | — | 2026-12-01 |  |
-| ASML | [Software Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214) | San Diego, CA | — | 2026-12-01 |  |
+| ASML | [Software Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214) | San Diego, CA | May 3 (148d) | 2026-12-01 |  |
 | BlackRock | [CUNY Sophomore Intern - Technology - Data Analytics & Modeling](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344) | NYC | Feb 1 (57d) | 2026-12-01 |  |
 | QTS | [Software Engineering & DevOps Intern](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591) | Ashburn, VA | — | 2026-12-01 |  |
 | Wayve | [Intern](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true) | Sunnyvale, CA | — | 2026-12-01 |  |
