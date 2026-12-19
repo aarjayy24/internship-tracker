@@ -4,7 +4,7 @@ Updated 2026-12-19 · 2213 roles · 137 with a stated deadline · 90 rolling
 
 **Apply by:** the posting's stated deadline · _rolling_ = reviewed as applications arrive, apply early · _—_ = no deadline stated (most big-tech internships), treat as rolling.
 
-## ⏰ Deadlines in the next 14 days (69)
+## ⏰ Deadlines in the next 14 days (70)
 
 | Apply by | Company | Role | Location |
 |---|---|---|---|
@@ -70,6 +70,7 @@ Updated 2026-12-19 · 2213 roles · 137 with a stated deadline · 90 rolling
 | Dec 31 (12d) | State Street | [AI Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273) | Cambridge, MA |
 | Dec 31 (12d) | State Street | [Software Engineer Intern - Jan - June 2027](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801237) | Quincy, MA |
 | Dec 31 (12d) | State Street | [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504) | Boston, MA |
+| Dec 31 (12d) | State Street | [Software Engineer Intern - Integration Services](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234) | Quincy, MA |
 | Dec 31 (12d) | State Street | [Agentic AI Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277) | Quincy, MA, Burlington, MA |
 | Jan 1 (13d) | Robinhood | [Software Engineering Intern, iOS (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) | Menlo Park, CA |
 | Jan 1 (13d) | ASML | [Algorithm/Deep Learning Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algorithm-Deep-Learning_J-00359297) | San Jose, CA |
@@ -353,10 +354,10 @@ Updated 2026-12-19 · 2213 roles · 137 with a stated deadline · 90 rolling
 | American Family Insurance Group | [Enterprise Data Intern - Enablement, Service & Support](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39510-1) | Madison, WI | — | 2026-12-19 |  |
 | American Family Insurance Group | [Enterprise Data Intern - Enablement, Service & Support](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39527-1) | Madison, WI | — | 2026-12-19 |  |
 | Great American Insurance Company | [Technical Analyst Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015) | Cincinnati, OH | — | 2026-12-19 |  |
+| Invesco | [Early Career Intern - Engineering](https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341) | Atlanta, GA | — | 2026-12-19 |  |
+| Invesco | [Early Career Engineering Intern](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1) | Atlanta, GA | — | 2026-12-19 |  |
 | Proofpoint | [Software Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1) | Sunnyvale, CA | — | 2026-12-19 |  |
 | Santander | [Data & Analytics Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) | Boston, MA | Dec 29 (10d) | 2026-12-19 |  |
-| Invesco | [Early Career Engineering Intern](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1) | Atlanta, GA | — | 2026-12-19 |  |
-| Invesco | [Early Career Intern - Engineering](https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341) | Atlanta, GA | — | 2026-12-19 |  |
 | GE Vernova | [Decarbonization Analyst Intern - Scope 3 Category, SBTi](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2) | Washington, DC, Cambridge, UK | — | 2026-12-19 |  |
 | GE Vernova | [Decarbonization Analyst Intern - Scope 3 Category, SBTi](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-1) | Washington, DC, Cambridge, UK | — | 2026-12-19 |  |
 | Corning | [Software Engineer Intern](https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors) | Fairport, NY | — | 2026-12-18 |  |
@@ -1060,7 +1061,7 @@ Updated 2026-12-19 · 2213 roles · 137 with a stated deadline · 90 rolling
 | State Street | [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241) | Quincy, MA | **Dec 25 (6d)** | 2026-11-28 |  |
 | State Street | [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235) | Quincy, MA | **Dec 25 (6d)** | 2026-11-28 |  |
 | State Street | [Software Engineer Intern - Jan - June 2027](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801237) | Quincy, MA | Dec 31 (12d) | 2026-11-28 |  |
-| State Street | [Software Engineer Intern - Integration Services](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234) | Quincy, MA | ~~Dec 4~~ passed, still listed | 2026-11-28 |  |
+| State Street | [Software Engineer Intern - Integration Services](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234) | Quincy, MA | Dec 31 (12d) | 2026-11-28 |  |
 | T.D. Williamson | [Software Engineer Intern](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Engineering-Intern---Summer-2027_REQ-04014) | Tulsa, OK | — | 2026-11-28 |  |
 | Unum Group | [IT Intern](http://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/IT-Intern--Summer-2027-_836795) | Chattanooga, TN, Columbia, SC, Portland, ME | — | 2026-11-28 |  |
 | Bloomberg Industry Group | [Engineering Intern](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern_145703) | Arlington County, Arlington, VA | — | 2026-11-28 |  |

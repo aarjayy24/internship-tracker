@@ -1,10 +1,8 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 44,
-"greenhouse:xai": 43,
-"workday:adobe": 5,
-"workday:nvidia": 5
+"ashby:cursor": 45,
+"greenhouse:xai": 44
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -46542,7 +46540,7 @@
 "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineering-Intern_2641821-2"
 },
 "simplify:kla:08f26071-b47d-4089-95dc-c6a08d42499a": {
-"checked": "2026-12-08",
+"checked": "2026-12-19",
 "company": "KLA",
 "deadline": null,
 "first_seen": "2026-11-28",
@@ -51140,7 +51138,7 @@
 "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Data-Science-Intern--MS---Summer-2027_2603846"
 },
 "simplify:marvell:c450cc08-41d9-4962-8cd7-b3c88ec70334": {
-"checked": "2026-12-06",
+"checked": "2026-12-19",
 "company": "Marvell",
 "deadline": null,
 "first_seen": "2026-11-28",
@@ -78026,9 +78024,9 @@
 "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504"
 },
 "simplify:state street:d0993388-3885-4832-906b-e548b1224d09": {
-"checked": "2026-11-29",
+"checked": "2026-12-19",
 "company": "State Street",
-"deadline": "2026-12-04",
+"deadline": "2026-12-31",
 "first_seen": "2026-11-28",
 "first_seen_ts": 1795854638.4120002,
 "flags": [],
@@ -83028,7 +83026,7 @@
 "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Frederick-CO/Robotics-System-Test-Intern---The-Toro-Company_JR17004"
 },
 "simplify:the toro company:ec1965e3-23dc-426a-9f35-ab4422b2d42e": {
-"checked": "2026-12-08",
+"checked": "2026-12-19",
 "company": "The Toro Company",
 "deadline": null,
 "first_seen": "2026-11-28",
@@ -94732,7 +94730,7 @@
 "first_seen_ts": 1790573041.9903877,
 "flags": [],
 "key": "adobe|2027 intern machine learning engineer",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-19",
 "locations": [
 "6 Locations"
 ],
@@ -94750,7 +94748,7 @@
 "first_seen_ts": 1790573041.990391,
 "flags": [],
 "key": "adobe|2027 intern software engineer",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-19",
 "locations": [
 "7 Locations"
 ],
@@ -94768,7 +94766,7 @@
 "first_seen_ts": 1791238749.4626484,
 "flags": [],
 "key": "adobe|2027 intern applied and research scientist engineer",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-19",
 "locations": [
 "San Jose"
 ],
@@ -94822,7 +94820,7 @@
 "first_seen_ts": 1792437343.4188387,
 "flags": [],
 "key": "adobe|2027 intern ai architecture",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-19",
 "locations": [
 "San Jose"
 ],
@@ -94840,7 +94838,7 @@
 "first_seen_ts": 1792437343.4188454,
 "flags": [],
 "key": "adobe|2027 intern security engineer",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-19",
 "locations": [
 "Lehi"
 ],
@@ -94858,7 +94856,7 @@
 "first_seen_ts": 1792525599.350399,
 "flags": [],
 "key": "adobe|2027 intern security engineer",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-19",
 "locations": [
 "San Jose"
 ],
@@ -94876,7 +94874,7 @@
 "first_seen_ts": 1792414911.9162621,
 "flags": [],
 "key": "adobe|2027 intern software engineer",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-19",
 "locations": [
 "Basel"
 ],
@@ -95254,7 +95252,7 @@
 "first_seen_ts": 1790573041.990338,
 "flags": [],
 "key": "nvidia|nvidia 2027 internships deep learning computer architecture",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-19",
 "locations": [
 "US, CA, Santa Clara"
 ],
@@ -95272,7 +95270,7 @@
 "first_seen_ts": 1790573041.9903336,
 "flags": [],
 "key": "nvidia|nvidia 2027 internships systems software engineering",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-19",
 "locations": [
 "US, CA, Santa Clara"
 ],
@@ -95290,7 +95288,7 @@
 "first_seen_ts": 1790573041.990342,
 "flags": [],
 "key": "nvidia|nvidia 2027 internships software engineering",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-19",
 "locations": [
 "US, CA, Santa Clara"
 ],
@@ -95308,7 +95306,7 @@
 "first_seen_ts": 1790573041.9903455,
 "flags": [],
 "key": "nvidia|nvidia 2027 internships deep learning",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-19",
 "locations": [
 "US, CA, Santa Clara"
 ],
@@ -95464,7 +95462,7 @@
 "first_seen_ts": 1795525096.8929694,
 "flags": [],
 "key": "nvidia|software engineering intern",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-19",
 "locations": [
 "Armenia Yerevan"
 ],
