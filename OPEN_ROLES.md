@@ -1,10 +1,10 @@
 # Open Summer 2027 internships matching your filters
 
-Updated 2026-12-19 · 2206 roles · 136 with a stated deadline · 90 rolling
+Updated 2026-12-19 · 2211 roles · 137 with a stated deadline · 90 rolling
 
 **Apply by:** the posting's stated deadline · _rolling_ = reviewed as applications arrive, apply early · _—_ = no deadline stated (most big-tech internships), treat as rolling.
 
-## ⏰ Deadlines in the next 14 days (66)
+## ⏰ Deadlines in the next 14 days (67)
 
 | Apply by | Company | Role | Location |
 |---|---|---|---|
@@ -44,6 +44,7 @@ Updated 2026-12-19 · 2206 roles · 136 with a stated deadline · 90 rolling
 | Dec 28 (9d) | Salesforce | [AI Builder Intern](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300) | NYC |
 | Dec 28 (9d) | Salesforce | [AI Builder Intern](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1) | NYC |
 | Dec 28 (9d) | SPLC | [Development Intern - Systems & Data Integrity](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002) | Atlanta, GA, Montgomery, AL |
+| Dec 29 (10d) | Santander | [Data & Analytics Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) | Boston, MA |
 | Dec 30 (11d) | CACI | [Software Engineer Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/437-DENVER-CO/Cleared-Software-Engineer-Intern---Summer-2027_331999) | Remote in USA, Sterling, VA, Denver, CO |
 | Dec 30 (11d) | Roche | [Digital Pathology Intern](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern--Digital-Pathology_202611-130718) | Santa Clara, CA |
 | Dec 31 (12d) | ASML | [Operational Efficiency Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669) | San Diego, CA |
@@ -75,10 +76,11 @@ Updated 2026-12-19 · 2206 roles · 136 with a stated deadline · 90 rolling
 | Jan 1 (13d) | S&P Global | [Summer Intern - Index Design](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2) | Dallas, TX |
 | Jan 1 (13d) | Western Governors University | [Software Product Intern](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378) | Salt Lake City, UT |
 
-## ⭐ Top companies (253)
+## ⭐ Top companies (254)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
+| Tesla | [Data Engineer Intern - Fleet Data, Self-Driving](https://www.tesla.com/careers/search/job/293527) | Palo Alto, CA | — | 2026-12-19 |  |
 | Uber | [Software Engineer Intern](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243) | Seattle, WA, SF, Sunnyvale, CA | — | 2026-12-19 |  |
 | Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program) | Santa Cruz, CA | — | 2026-12-19 |  |
 | Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program) | NYC | — | 2026-12-19 |  |
@@ -333,7 +335,7 @@ Updated 2026-12-19 · 2206 roles · 136 with a stated deadline · 90 rolling
 | NVIDIA | [NVIDIA 2027 Internships: Software Engineering](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 | NVIDIA | [NVIDIA 2027 Internships: Deep Learning](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 
-## Everyone else (1953)
+## Everyone else (1957)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
@@ -350,7 +352,9 @@ Updated 2026-12-19 · 2206 roles · 136 with a stated deadline · 90 rolling
 | American Family Insurance Group | [Enterprise Data Intern - Enablement, Service & Support](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39527-1) | Madison, WI | — | 2026-12-19 |  |
 | Great American Insurance Company | [Technical Analyst Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015) | Cincinnati, OH | — | 2026-12-19 |  |
 | Proofpoint | [Software Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1) | Sunnyvale, CA | — | 2026-12-19 |  |
-| Santander | [Data & Analytics Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) | Boston, MA | — | 2026-12-19 |  |
+| Santander | [Data & Analytics Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) | Boston, MA | Dec 29 (10d) | 2026-12-19 |  |
+| GE Vernova | [Decarbonization Analyst Intern - Scope 3 Category, SBTi](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2) | Washington, DC, Cambridge, UK | — | 2026-12-19 |  |
+| GE Vernova | [Decarbonization Analyst Intern - Scope 3 Category, SBTi](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-1) | Washington, DC, Cambridge, UK | — | 2026-12-19 |  |
 | Corning | [Software Engineer Intern](https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors) | Fairport, NY | — | 2026-12-18 |  |
 | Vertiv | [Technical Innovation Intern](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279288) | Columbus, OH | — | 2026-12-18 |  |
 | E Ink | [Epaper Display Co-op](https://recruiting.ultipro.com/EIN1000EINK/JobBoard/a41773f4-adab-4192-88a9-8bc27fbad529/OpportunityDetail?opportunityId=b43fd832-7c8b-4e60-8fde-f28c07d4212a) | Billerica, MA | — | 2026-12-18 |  |
@@ -1954,6 +1958,7 @@ Updated 2026-12-19 · 2206 roles · 136 with a stated deadline · 90 rolling
 | Waymo | [Human Behavior Analytics Intern - Safety Research](https://careers.withwaymo.com/jobs?gh_jid=8197899) | Mountain View, CA | — | 2026-09-28 |  |
 | Figma | [Software Engineer Intern](https://boards.greenhouse.io/figma/jobs/6143238004) | SF, NYC | — | 2026-09-28 |  |
 | North Atlantic Industries | [Full Stack Software Engineer Intern - Summer 2027](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501054) | Bohemia, NY | — | 2026-09-28 |  |
+| North Atlantic Industries | [Software Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501273) | Bohemia, NY | — | 2026-09-28 |  |
 | Constellation Energy | [PMO/Data Analyst Intern](https://jobs.constellationenergy.com/jobs/138735?icims=1) | Chicago, IL | — | 2026-09-28 |  |
 | Emerson Electric | [Software Engineer Co-op](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010048) | Eden Prairie, MN | — | 2026-09-28 |  |
 | Figma | [Software Engineer Intern (Summer 2027)](https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004) | San Francisco, CA • New York, NY | — | 2026-09-28 |  |
@@ -2016,6 +2021,7 @@ Updated 2026-12-19 · 2206 roles · 136 with a stated deadline · 90 rolling
 | Medpace | [Clinical Informatics Intern](https://careers.medpace.com/jobs/12988?icims=1) | Cincinnati, OH | — | 2026-09-28 |  |
 | Peraton | [Software Engineer Intern](https://careers-peraton.icims.com/jobs/169665/job?mobile=true&needsRedirect=false) | Blacksburg, VA, Herndon, VA | — | 2026-09-28 |  |
 | Baird | [IT AI & Automation Intern](https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---IT-Operations-Automation---AI--Year-Round-_R2026986-1) | Milwaukee, WI | — | 2026-09-28 |  |
+| Dick's Sporting Goods | [Retail Analytics Intern - Corporate Internship](https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/DSG/job/Customer-Support-Center/Retail-Analytics---Summer-2027-Corporate-Internship_202608785-1) | Pittsburgh, PA | — | 2026-09-28 |  |
 | Dick's Sporting Goods | [Software Engineer Intern - Corporate Internship](https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/DSG/job/Customer-Support-Center/Software-Engineering---Summer-2027-Corporate-Internship_202608792-1) | Pittsburgh, PA | — | 2026-09-28 |  |
 | RTX | [Software Engineer Co-op](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/Software-Engineer-Co-op--Summer-Fall-2027----Onsite_01871347) | Cedar Rapids, IA | — | 2026-09-28 |  |
 | Ernst & Young | [Data and Intelligence Delivery Intern - Assurance](https://eyglobal.yello.co/jobs/Ps6DR65DB3hhb_XrmIxQjA?job_board_id=c1riT--B2O-KySgYWsZO1Q) | Salt Lake City, UT, Indianapolis, IN, Houston, TX, Des Moine | — | 2026-09-28 |  |

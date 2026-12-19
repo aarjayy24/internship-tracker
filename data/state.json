@@ -1,11 +1,11 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 42,
-"greenhouse:xai": 41,
-"workday:adobe": 3,
-"workday:intel": 2,
-"workday:nvidia": 3
+"ashby:cursor": 43,
+"greenhouse:xai": 42,
+"workday:adobe": 4,
+"workday:intel": 3,
+"workday:nvidia": 4
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -25415,14 +25415,14 @@
 "url": "https://careers-dewberry.icims.com/jobs/19409/job?mobile=true&needsRedirect=false"
 },
 "simplify:dick's sporting goods:81ff5e49-75e0-4fad-9011-3c8dc942fe8a": {
-"checked": "2026-10-19",
+"checked": "2026-12-19",
 "company": "Dick's Sporting Goods",
 "deadline": null,
 "first_seen": "2026-09-28",
 "first_seen_ts": 1790573041.9935074,
 "flags": [],
 "key": "dick's sporting goods|retail analytics intern corporate internship",
-"last_seen": "2026-10-23",
+"last_seen": "2026-12-19",
 "locations": [
 "Pittsburgh, PA"
 ],
@@ -28484,7 +28484,9 @@
 "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4646257"
 },
 "simplify:ensign-bickford industries:fabe4203-906b-44f0-9091-0920629aaac7": {
+"checked": "2026-12-19",
 "company": "Ensign-Bickford Industries",
+"deadline": null,
 "first_seen": "2026-12-11",
 "first_seen_ts": 1796960536.7341619,
 "flags": [],
@@ -28494,6 +28496,7 @@
 "Simsbury, CT"
 ],
 "posted_ts": 1796860800,
+"rolling": false,
 "src": "simplify",
 "title": "Data and Analytics Intern",
 "url": "https://ebi.wd5.myworkdayjobs.com/ebicareers/job/Simsbury-CT/Data-and-Analytics-Intern_REQ107687"
@@ -32296,6 +32299,22 @@
 "title": "SCS Commercial Intern - : AI Data Mining Agent",
 "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Atlanta/SCS-Commercial-Intern------AI-Data-Mining-Agent_R5055036-2"
 },
+"simplify:ge vernova:27f7972c-6c75-4105-bd5b-ad5e7966c324": {
+"company": "GE Vernova",
+"first_seen": "2026-12-19",
+"first_seen_ts": 1797684872.654911,
+"flags": [],
+"key": "ge vernova|decarbonization analyst intern scope 3 category sbti",
+"last_seen": "2026-12-19",
+"locations": [
+"Washington, DC",
+"Cambridge, UK"
+],
+"posted_ts": 1796774400,
+"src": "simplify",
+"title": "Decarbonization Analyst Intern - Scope 3 Category, SBTi",
+"url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2"
+},
 "simplify:ge vernova:286248af-355d-42ad-8709-7d4025e78b45": {
 "checked": "2026-09-28",
 "company": "GE Vernova",
@@ -32493,6 +32512,22 @@
 "src": "simplify",
 "title": "Project Engineer Intern - Summer 2027",
 "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050026-1"
+},
+"simplify:ge vernova:7fceecb7-8049-4f56-b545-8ac2de8c8235": {
+"company": "GE Vernova",
+"first_seen": "2026-12-19",
+"first_seen_ts": 1797684872.654928,
+"flags": [],
+"key": "ge vernova|decarbonization analyst intern scope 3 category sbti",
+"last_seen": "2026-12-19",
+"locations": [
+"Washington, DC",
+"Cambridge, UK"
+],
+"posted_ts": 1796774400,
+"src": "simplify",
+"title": "Decarbonization Analyst Intern - Scope 3 Category, SBTi",
+"url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-1"
 },
 "simplify:ge vernova:8c1d1574-d0f9-4d6a-8a1e-f992224724ea": {
 "checked": "2026-09-28",
@@ -34357,7 +34392,7 @@
 "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Engineer--AV-AI-Platform_JR-202621695"
 },
 "simplify:general motors:1b619bab-8ca8-46a3-8e31-c92637db8a6a": {
-"checked": "2026-12-12",
+"checked": "2026-12-19",
 "company": "General Motors",
 "deadline": null,
 "first_seen": "2026-10-09",
@@ -46571,7 +46606,9 @@
 "url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Algorithm-Engineering-Intern--GPU-CUDA-_2642044"
 },
 "simplify:kla:4047db65-e62e-42cf-9e92-81a4b261f778": {
+"checked": "2026-12-19",
 "company": "KLA",
+"deadline": null,
 "first_seen": "2026-12-15",
 "first_seen_ts": 1797301438.1325927,
 "flags": [],
@@ -46582,6 +46619,7 @@
 "Phoenix, AZ"
 ],
 "posted_ts": 1797206400,
+"rolling": false,
 "src": "simplify",
 "title": "Software Engineer Intern - Tooling Analytics & Automation",
 "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517"
@@ -55879,7 +55917,9 @@
 "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024"
 },
 "simplify:motorola solutions:a0a01ad2-822e-43ee-88a0-1f6afb461492": {
+"checked": "2026-12-19",
 "company": "Motorola Solutions",
+"deadline": null,
 "first_seen": "2026-12-10",
 "first_seen_ts": 1796898191.680927,
 "flags": [],
@@ -55889,6 +55929,7 @@
 "Plantation, FL"
 ],
 "posted_ts": 1796774400,
+"rolling": false,
 "src": "simplify",
 "title": "Audio Software Engineering Intern",
 "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567"
@@ -58883,14 +58924,14 @@
 "url": "https://jobs.ashbyhq.com/nooks/ae2fb7a5-d854-48a3-9948-9585143602eb/application?embed=true"
 },
 "simplify:north atlantic industries:681ee3a4-4960-4e5f-a52d-e808a1eb414a": {
-"checked": "2026-12-01",
+"checked": "2026-12-19",
 "company": "North Atlantic Industries",
 "deadline": null,
 "first_seen": "2026-09-28",
 "first_seen_ts": 1790573041.994633,
 "flags": [],
 "key": "north atlantic industries|software engineer intern",
-"last_seen": "2026-12-04",
+"last_seen": "2026-12-19",
 "locations": [
 "Bohemia, NY"
 ],
@@ -60270,7 +60311,7 @@
 "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2026962"
 },
 "simplify:nvidia:3affcaac-d7f9-45d1-8139-19defc762e13": {
-"checked": "2026-12-12",
+"checked": "2026-12-19",
 "company": "NVIDIA",
 "deadline": null,
 "first_seen": "2026-09-28",
@@ -72732,7 +72773,9 @@
 "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Intern-NCES-statistician-expert-in-AI-Cambridge-MA_R2865668"
 },
 "simplify:santander:2c6af738-52c0-4ce6-9e9e-2fa011000f02": {
+"checked": "2026-12-19",
 "company": "Santander",
+"deadline": "2026-12-29",
 "first_seen": "2026-12-19",
 "first_seen_ts": 1797643945.0398595,
 "flags": [],
@@ -72742,6 +72785,7 @@
 "Boston, MA"
 ],
 "posted_ts": 1797552000,
+"rolling": false,
 "src": "simplify",
 "title": "Data & Analytics Intern",
 "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833"
@@ -80925,6 +80969,24 @@
 "src": "simplify",
 "title": "Software Engineer Intern - SI Infrastructure",
 "url": "https://www.tesla.com/careers/search/job/293013"
+},
+"simplify:tesla:a01b6daa-fc16-4e66-891f-ca5ed57862c4": {
+"checked": "2026-12-19",
+"company": "Tesla",
+"deadline": null,
+"first_seen": "2026-12-19",
+"first_seen_ts": 1797684872.654921,
+"flags": [],
+"key": "tesla|data engineer intern fleet data self driving",
+"last_seen": "2026-12-19",
+"locations": [
+"Palo Alto, CA"
+],
+"posted_ts": 1797675202,
+"rolling": false,
+"src": "simplify",
+"title": "Data Engineer Intern - Fleet Data, Self-Driving",
+"url": "https://www.tesla.com/careers/search/job/293527"
 },
 "simplify:tesla:a3a86912-5f4e-4ac4-b6e0-69b086f9f010": {
 "checked": "2026-12-17",
