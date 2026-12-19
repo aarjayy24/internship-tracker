@@ -1,11 +1,10 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 43,
-"greenhouse:xai": 42,
-"workday:adobe": 4,
-"workday:intel": 3,
-"workday:nvidia": 4
+"ashby:cursor": 44,
+"greenhouse:xai": 43,
+"workday:adobe": 5,
+"workday:nvidia": 5
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -8322,7 +8321,9 @@
 "url": "https://amfam.wd1.myworkdayjobs.com/en-US/Careers/job/WI-Madison/Product-Data-Engineering-Intern--Hybrid-_R39462"
 },
 "simplify:american family insurance group:74f1bf06-d4c2-4d04-b95d-f96f78f4134a": {
+"checked": "2026-12-19",
 "company": "American Family Insurance Group",
+"deadline": null,
 "first_seen": "2026-12-19",
 "first_seen_ts": 1797643945.0398095,
 "flags": [],
@@ -8332,6 +8333,7 @@
 "Madison, WI"
 ],
 "posted_ts": 1797552000,
+"rolling": false,
 "src": "simplify",
 "title": "Enterprise Data Intern - Enablement, Service & Support",
 "url": "https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39510-1"
@@ -9798,7 +9800,7 @@
 "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/USA-Walnut-Creek-CA---WR/Embedded-Software---Engineering-Intern_J000704386"
 },
 "simplify:aptiv:870cc93e-557c-4662-95bf-2cf7b7e1fbb3": {
-"checked": "2026-12-11",
+"checked": "2026-12-19",
 "company": "Aptiv",
 "deadline": null,
 "first_seen": "2026-10-21",
@@ -12497,7 +12499,7 @@
 "url": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Data-Engineering-Internship---Summer-2026_R_12318"
 },
 "simplify:auto-owners insurance:30f6a8d2-2959-422e-977f-26acdf02c387": {
-"checked": "2026-12-12",
+"checked": "2026-12-19",
 "company": "Auto-Owners Insurance",
 "deadline": null,
 "first_seen": "2026-09-28",
@@ -18293,7 +18295,9 @@
 "url": "https://caci.wd1.myworkdayjobs.com/external/job/Oklahoma-City-OK-US/Software-Development-Intern---Summer-2027_333085"
 },
 "simplify:caci:95b7f218-fa35-4905-ae6a-8a69f61dcfd2": {
+"checked": "2026-12-19",
 "company": "CACI",
+"deadline": null,
 "first_seen": "2026-12-15",
 "first_seen_ts": 1797371856.834747,
 "flags": [],
@@ -18303,6 +18307,7 @@
 "King George, VA"
 ],
 "posted_ts": 1797292800,
+"rolling": false,
 "src": "simplify",
 "title": "Application Developer Intern",
 "url": "https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149"
@@ -20641,9 +20646,9 @@
 "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-UIUC-City-Scholar_2620135"
 },
 "simplify:cibc:5824240e-2adc-4a7c-9e37-ff62114f248e": {
-"checked": "2026-12-12",
+"checked": "2026-12-19",
 "company": "CIBC",
-"deadline": "2026-12-18",
+"deadline": "2026-12-21",
 "first_seen": "2026-09-28",
 "first_seen_ts": 1790573041.9933236,
 "flags": [],
@@ -20677,7 +20682,7 @@
 "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322"
 },
 "simplify:ciena:3389e541-d8fc-4085-b561-20e494d014cb": {
-"checked": "2026-12-12",
+"checked": "2026-12-19",
 "company": "Ciena",
 "deadline": null,
 "first_seen": "2026-09-28",
@@ -21568,7 +21573,7 @@
 "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Software-Engineering-Internship---Summer-2027_34821"
 },
 "simplify:cme group:d3f7e2f0-9239-42b7-ac44-26aa40546870": {
-"checked": "2026-12-12",
+"checked": "2026-12-19",
 "company": "CME Group",
 "deadline": null,
 "first_seen": "2026-12-12",
@@ -32584,7 +32589,7 @@
 "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Rochester/GE-Vernova-Software-Engineering---Co-op---Spring-Summer-2027_R5051780-1"
 },
 "simplify:ge vernova:a42bb64b-5118-4414-b5bb-ebe063b71b10": {
-"checked": "2026-12-12",
+"checked": "2026-12-19",
 "company": "GE Vernova",
 "deadline": null,
 "first_seen": "2026-10-14",
@@ -34501,7 +34506,7 @@
 "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI--Masters-_JR-202622537"
 },
 "simplify:general motors:554a8d6f-461f-46af-a16c-958c34f78906": {
-"checked": "2026-12-12",
+"checked": "2026-12-19",
 "company": "General Motors",
 "deadline": null,
 "first_seen": "2026-10-15",
@@ -34849,7 +34854,7 @@
 "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI--Masters-_JR-202622543"
 },
 "simplify:general motors:ed9e210c-cd7d-439c-a71c-72609cf1bb48": {
-"checked": "2026-12-07",
+"checked": "2026-12-19",
 "company": "General Motors",
 "deadline": null,
 "first_seen": "2026-10-15",
@@ -36398,7 +36403,9 @@
 "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Telematics-Intern---Predictive-Analytics-Intern---Summer-2027_R9868"
 },
 "simplify:great american insurance company:d77cf882-f6a7-438c-bc3c-dd305ab74dd7": {
+"checked": "2026-12-19",
 "company": "Great American Insurance Company",
+"deadline": null,
 "first_seen": "2026-12-19",
 "first_seen_ts": 1797643945.0397775,
 "flags": [],
@@ -36408,6 +36415,7 @@
 "Cincinnati, OH"
 ],
 "posted_ts": 1797552000,
+"rolling": false,
 "src": "simplify",
 "title": "Technical Analyst Intern - Summer 2027",
 "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015"
@@ -37561,7 +37569,7 @@
 "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074"
 },
 "simplify:hewlett packard enterprise:99625c56-8f56-42c3-a5d9-6eb33cfa33fa": {
-"checked": "2026-12-11",
+"checked": "2026-12-19",
 "company": "Hewlett Packard Enterprise",
 "deadline": null,
 "first_seen": "2026-10-16",
@@ -40976,7 +40984,7 @@
 "url": "https://itw.wd5.myworkdayjobs.com/external/job/MTS-Headquarters/Summer-2027-Software-Engineer-Intern--Application-Software-_JR10491-1"
 },
 "simplify:illinois tool works:6a03bb91-ba2e-4582-9a99-96238613860c": {
-"checked": "2026-12-06",
+"checked": "2026-12-19",
 "company": "Illinois Tool Works",
 "deadline": null,
 "first_seen": "2026-11-28",
@@ -43129,6 +43137,24 @@
 "title": "Early Career Intern - Fixed Income Global Technology",
 "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Fixed-Income-Global-Technology_R-15621"
 },
+"simplify:invesco:caac545c-66f9-49ee-812a-fd09427bf227": {
+"checked": "2026-12-19",
+"company": "Invesco",
+"deadline": null,
+"first_seen": "2026-12-19",
+"first_seen_ts": 1797701152.042932,
+"flags": [],
+"key": "invesco|early career intern engineering",
+"last_seen": "2026-12-19",
+"locations": [
+"Atlanta, GA"
+],
+"posted_ts": 1797552000,
+"rolling": false,
+"src": "simplify",
+"title": "Early Career Intern - Engineering",
+"url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341"
+},
 "simplify:invesco:d29e1b26-6366-4790-a9fb-5c7c87927b69": {
 "checked": "2026-10-20",
 "company": "Invesco",
@@ -43164,6 +43190,24 @@
 "src": "simplify",
 "title": "Data Science Intern - Real Estate",
 "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Intern---Real-Estate--Data-Science-_R-15091"
+},
+"simplify:invesco:fb7e00be-c06e-4da5-ac90-cfa59bc145fa": {
+"checked": "2026-12-19",
+"company": "Invesco",
+"deadline": null,
+"first_seen": "2026-12-19",
+"first_seen_ts": 1797701152.0429213,
+"flags": [],
+"key": "invesco|early career engineering intern",
+"last_seen": "2026-12-19",
+"locations": [
+"Atlanta, GA"
+],
+"posted_ts": 1797552000,
+"rolling": false,
+"src": "simplify",
+"title": "Early Career Engineering Intern",
+"url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1"
 },
 "simplify:invesco:fd464347-4df7-40dc-86c4-3b7ff3dfb1ce": {
 "checked": "2026-11-14",
@@ -46552,7 +46596,7 @@
 "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Image-Processing-Intern_2642159"
 },
 "simplify:kla:2b21a956-c258-4d06-9442-300f3dc6d5fc": {
-"checked": "2026-12-11",
+"checked": "2026-12-19",
 "company": "KLA",
 "deadline": null,
 "first_seen": "2026-12-11",
@@ -46999,7 +47043,7 @@
 "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Applications-Engineering-Intern_2642296-1"
 },
 "simplify:kla:bb77c626-f06c-4d10-a6bd-f68f05bdfb04": {
-"checked": "2026-12-07",
+"checked": "2026-12-19",
 "company": "KLA",
 "deadline": null,
 "first_seen": "2026-12-03",
@@ -77855,9 +77899,9 @@
 "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276"
 },
 "simplify:state street:75561522-d04f-4b4c-a0a7-667fef0736ba": {
-"checked": "2026-11-28",
+"checked": "2026-12-19",
 "company": "State Street",
-"deadline": "2026-12-04",
+"deadline": "2026-12-31",
 "first_seen": "2026-11-28",
 "first_seen_ts": 1795854638.412057,
 "flags": [],
@@ -95174,7 +95218,7 @@
 "first_seen_ts": 1796898191.6761322,
 "flags": [],
 "key": "intel|ai intern",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-19",
 "locations": [
 "PRC, Shenzhen"
 ],
@@ -95192,7 +95236,7 @@
 "first_seen_ts": 1797469441.675493,
 "flags": [],
 "key": "intel|agentic ai data science analytics graduate intern",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-19",
 "locations": [
 "US, Oregon, Hillsboro"
 ],
