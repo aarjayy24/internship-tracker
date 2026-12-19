@@ -1,10 +1,10 @@
 # Open Summer 2027 internships matching your filters
 
-Updated 2026-12-19 · 2204 roles · 132 with a stated deadline · 90 rolling
+Updated 2026-12-19 · 2206 roles · 136 with a stated deadline · 90 rolling
 
 **Apply by:** the posting's stated deadline · _rolling_ = reviewed as applications arrive, apply early · _—_ = no deadline stated (most big-tech internships), treat as rolling.
 
-## ⏰ Deadlines in the next 14 days (61)
+## ⏰ Deadlines in the next 14 days (66)
 
 | Apply by | Company | Role | Location |
 |---|---|---|---|
@@ -18,7 +18,10 @@ Updated 2026-12-19 · 2204 roles · 132 with a stated deadline · 90 rolling
 | **Dec 21 (2d)** | RTX | [Software Engineer Co-op](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CO-AURORA-S75--16800-E-Centretech-Pkwy--BLDG-S75/Part-time-Software-Engineer-Co-op--Remote-_01883452) | Aurora, CO |
 | **Dec 22 (3d)** | Baxter International | [Software Systems Engineer Intern](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Software-Systems-Engineer_JR-214592-1) | Raleigh, NC |
 | **Dec 22 (3d)** | Baxter International | [R&D Software Intern](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1) | Raleigh, NC |
+| **Dec 22 (3d)** | Baxter International | [Commercial Analytics Intern](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1) | Deerfield, IL |
 | **Dec 22 (3d)** | RTX | [Networking and Machine Learning Research Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566) | Cambridge, MA |
+| **Dec 22 (3d)** | T-Mobile | [AI Engineering Intern - IntentCX AI Agents Team](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639) | Bellevue, WA |
+| **Dec 22 (3d)** | T-Mobile | [AI Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737) | Bellevue, WA |
 | **Dec 23 (4d)** | AstraZeneca | [Research Assistant Intern - AI Drug Discovery in Preclinical Hematology](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232) | Cambridge, MA |
 | **Dec 23 (4d)** | Cencora | [IT Software Development Intern](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039) | Conshohocken, PA |
 | **Dec 23 (4d)** | CrowdStrike | [Rev Ops Launch Intern - Summer 2027](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625) | Sunnyvale, CA |
@@ -58,6 +61,8 @@ Updated 2026-12-19 · 2204 roles · 132 with a stated deadline · 90 rolling
 | Dec 31 (12d) | Midland States Bank | [Associate Solutions Engineer Intern - Data Warehouse](https://midlandsb.wd1.myworkdayjobs.com/msbcareers/job/Effingham-IL/Intern---Associate-Solutions-Engineer---Data-Warehouse_JR1462) | St. Louis, MO, Effingham, IL |
 | Dec 31 (12d) | State Street | [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801236) | Quincy, MA |
 | Dec 31 (12d) | State Street | [Data Engineering & Product Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274) | Boston, MA |
+| Dec 31 (12d) | State Street | [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272) | Boston, MA |
+| Dec 31 (12d) | State Street | [Full Stack Development Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232) | Quincy, MA |
 | Dec 31 (12d) | State Street | [Data Engineering & Product Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276) | Quincy, MA |
 | Dec 31 (12d) | State Street | [AI Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273) | Cambridge, MA |
 | Dec 31 (12d) | State Street | [Software Engineer Intern - Jan - June 2027](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801237) | Quincy, MA |
@@ -70,21 +75,22 @@ Updated 2026-12-19 · 2204 roles · 132 with a stated deadline · 90 rolling
 | Jan 1 (13d) | S&P Global | [Summer Intern - Index Design](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2) | Dallas, TX |
 | Jan 1 (13d) | Western Governors University | [Software Product Intern](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378) | Salt Lake City, UT |
 
-## ⭐ Top companies (252)
+## ⭐ Top companies (253)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
-| Amazon | [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program) | Tempe, AZ | — | 2026-12-19 |  |
-| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program) | Austin, TX | — | 2026-12-19 |  |
-| Amazon | [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program) | San Luis Obispo, CA | — | 2026-12-19 |  |
-| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program) | NYC | — | 2026-12-19 |  |
+| Uber | [Software Engineer Intern](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243) | Seattle, WA, SF, Sunnyvale, CA | — | 2026-12-19 |  |
 | Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program) | Santa Cruz, CA | — | 2026-12-19 |  |
-| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program) | Sunnyvale, CA | — | 2026-12-19 |  |
+| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program) | NYC | — | 2026-12-19 |  |
+| Amazon | [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program) | San Luis Obispo, CA | — | 2026-12-19 |  |
+| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program) | Austin, TX | — | 2026-12-19 |  |
+| Amazon | [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program) | Tempe, AZ | — | 2026-12-19 |  |
 | Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program) | Seattle, WA, Bellevue, WA | — | 2026-12-19 |  |
+| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program) | Sunnyvale, CA | — | 2026-12-19 |  |
 | Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program) | Arlington County, Arlington, VA, Herndon, VA | — | 2026-12-19 |  |
-| Amazon | [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program) | San Diego, CA | — | 2026-12-19 |  |
 | Amazon | [Junior Software Development Engineer Intern - Junior Developer Program](https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program) | Detroit, MI | — | 2026-12-19 |  |
 | Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program) | Portland, OR | — | 2026-12-19 |  |
+| Amazon | [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program) | San Diego, CA | — | 2026-12-19 |  |
 | Tesla | [Software Engineer Intern - Vehicle UI Development](https://www.tesla.com/careers/search/job/283995) | Palo Alto, CA | — | 2026-12-19 |  |
 | Tesla | [Software Engineer Intern - Robotaxi Experience](https://www.tesla.com/careers/search/job/293427) | Palo Alto, CA | — | 2026-12-19 |  |
 | Tesla | [Software Engineer Intern - Linux Update Systems](https://www.tesla.com/careers/search/job/293388) | Palo Alto, CA | — | 2026-12-19 |  |
@@ -327,10 +333,11 @@ Updated 2026-12-19 · 2204 roles · 132 with a stated deadline · 90 rolling
 | NVIDIA | [NVIDIA 2027 Internships: Software Engineering](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 | NVIDIA | [NVIDIA 2027 Internships: Deep Learning](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 
-## Everyone else (1952)
+## Everyone else (1953)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
+| Redwood Research | [Empirical Research Intern](https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24/application?embed=true) | Berkeley, CA | — | 2026-12-19 |  |
 | Cisco | [Software Engineer Full Stack / Backend 1 Intern](https://careers.cisco.com/global/en/job/2025924) | San Jose, CA | — | 2026-12-19 |  |
 | Cisco | [Software Engineer Full Stack / Backend 1 Intern](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924) | Research Triangle Park, Durham, NC, Milpitas, CA, SF, San Jo | — | 2026-12-19 |  |
 | Evolve Technology | [Front-End Software Engineer Intern](https://apply.workable.com/evolv-technology/j/164E81E772/apply) | Waltham, MA | — | 2026-12-19 |  |
@@ -338,12 +345,12 @@ Updated 2026-12-19 · 2204 roles · 132 with a stated deadline · 90 rolling
 | Apex Clean Energy | [Performance Engineering Summer Associate Intern](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167964129) | Charlottesville, VA | — | 2026-12-19 |  |
 | Ambiq | [MCU Software Security Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) | Austin, TX | — | 2026-12-19 |  |
 | Rubrik | [Software Engineer Intern - Summer 2027](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) | Palo Alto, CA | — | 2026-12-19 |  |
-| Great American Insurance Company | [Technical Analyst Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015) | Cincinnati, OH | — | 2026-12-19 |  |
-| American Family Insurance Group | [Enterprise Data Intern - Enablement, Service & Support](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39527-1) | Madison, WI | — | 2026-12-19 |  |
-| American Family Insurance Group | [Enterprise Data Intern - Enablement, Service & Support](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39510-1) | Madison, WI | — | 2026-12-19 |  |
 | 7-Eleven | [Software Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6029-1) | Irving, TX | — | 2026-12-19 |  |
-| Santander | [Data & Analytics Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) | Boston, MA | — | 2026-12-19 |  |
+| American Family Insurance Group | [Enterprise Data Intern - Enablement, Service & Support](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39510-1) | Madison, WI | — | 2026-12-19 |  |
+| American Family Insurance Group | [Enterprise Data Intern - Enablement, Service & Support](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39527-1) | Madison, WI | — | 2026-12-19 |  |
+| Great American Insurance Company | [Technical Analyst Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015) | Cincinnati, OH | — | 2026-12-19 |  |
 | Proofpoint | [Software Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1) | Sunnyvale, CA | — | 2026-12-19 |  |
+| Santander | [Data & Analytics Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) | Boston, MA | — | 2026-12-19 |  |
 | Corning | [Software Engineer Intern](https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors) | Fairport, NY | — | 2026-12-18 |  |
 | Vertiv | [Technical Innovation Intern](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279288) | Columbus, OH | — | 2026-12-18 |  |
 | E Ink | [Epaper Display Co-op](https://recruiting.ultipro.com/EIN1000EINK/JobBoard/a41773f4-adab-4192-88a9-8bc27fbad529/OpportunityDetail?opportunityId=b43fd832-7c8b-4e60-8fde-f28c07d4212a) | Billerica, MA | — | 2026-12-18 |  |
@@ -455,7 +462,7 @@ Updated 2026-12-19 · 2204 roles · 132 with a stated deadline · 90 rolling
 | Keysight Technologies | [Application Engineer Intern](https://jobs.keysight.com/jobs/61920?icims=1&lang=en-us) | Santa Rosa, CA | — | 2026-12-17 |  |
 | Cencora | [IT Software Development Intern](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039) | Conshohocken, PA | **Dec 23 (4d)** | 2026-12-17 |  |
 | Alexion | [Statistical Programming Intern](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761) | Boston, MA | Jan 8 (20d) | 2026-12-17 |  |
-| Applied Materials | [AI/Machine Learning Engineering Intern](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961) | Santa Clara, CA | — | 2026-12-17 |  |
+| Applied Materials | [AI/Machine Learning Engineering Intern](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961) | Santa Clara, CA | Jan 31 (43d) | 2026-12-17 |  |
 | ASML | [E-Beam Inspection Algorithm Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---E-Beam-Inspection-Algorithm_J-00360937) | San Jose, CA | Jan 11 (23d) | 2026-12-17 |  |
 | ASML | [Engineering Intern - Data Science & Computer Vision](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796) | San Diego, CA | Dec 31 (12d) | 2026-12-17 |  |
 | Copart | [AI Engineer Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247) | Dallas, TX | — | 2026-12-17 |  |
@@ -567,7 +574,7 @@ Updated 2026-12-19 · 2204 roles · 132 with a stated deadline · 90 rolling
 | Analog Devices | [AI/ML Research Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/AI-ML-Research-Intern--Physical-Intelligence--PhD-_R269545) | Boston, MA, San Jose, CA | — | 2026-12-15 |  |
 | Baxter International | [Software Systems Engineer Intern](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Software-Systems-Engineer_JR-214592-1) | Raleigh, NC | **Dec 22 (3d)** | 2026-12-15 |  |
 | Baxter International | [R&D Software Intern](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1) | Raleigh, NC | **Dec 22 (3d)** | 2026-12-15 |  |
-| Baxter International | [Commercial Analytics Intern](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1) | Deerfield, IL | — | 2026-12-15 |  |
+| Baxter International | [Commercial Analytics Intern](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1) | Deerfield, IL | **Dec 22 (3d)** | 2026-12-15 |  |
 | Bloom Energy | [Procurement Data Analyst Intern](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1) | San Jose, CA | Jan 22 (34d) | 2026-12-15 |  |
 | Constellation Brands | [Engineering Intern](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/San-Antonio-Texas/Intern--Engineering_R-41686) | San Antonio, TX | — | 2026-12-15 |  |
 | Costco | [Costco Digital Services Intern - Payment Services](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11053) | Issaquah, WA | — | 2026-12-15 |  |
@@ -589,8 +596,8 @@ Updated 2026-12-19 · 2204 roles · 132 with a stated deadline · 90 rolling
 | Skydio | [Wireless Software Engineer Intern](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639/application?embed=true) | San Mateo, CA | — | 2026-12-15 |  |
 | Snap | [Software Engineer Intern - Summer 2027](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) | LA, NYC, Bellevue, WA, Sunnyvale, CA | — | 2026-12-15 |  |
 | Snap | [Machine Learning Engineer Intern](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI) | LA, Bellevue, WA, Sunnyvale, CA | — | 2026-12-15 |  |
-| T-Mobile | [AI Engineering Intern - IntentCX AI Agents Team](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639) | Bellevue, WA | — | 2026-12-15 |  |
-| T-Mobile | [AI Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737) | Bellevue, WA | — | 2026-12-15 |  |
+| T-Mobile | [AI Engineering Intern - IntentCX AI Agents Team](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639) | Bellevue, WA | **Dec 22 (3d)** | 2026-12-15 |  |
+| T-Mobile | [AI Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737) | Bellevue, WA | **Dec 22 (3d)** | 2026-12-15 |  |
 | Toll Brothers | [Applied AI Engineer Intern](https://jobs-tollbrothers.icims.com/jobs/26869/job?mobile=true&needsRedirect=false) | Fort Washington, PA | — | 2026-12-15 |  |
 | Toll Brothers | [Software Engineer Intern](https://jobs-tollbrothers.icims.com/jobs/26870/job?mobile=true&needsRedirect=false) | Fort Washington, PA | — | 2026-12-15 |  |
 | Touro University | [GST Graduate Assistant Intern - Media](https://tcuscareers-touro.icims.com/jobs/14159/job?mobile=true&needsRedirect=false) | NYC | — | 2026-12-15 |  |
@@ -1030,7 +1037,7 @@ Updated 2026-12-19 · 2204 roles · 132 with a stated deadline · 90 rolling
 | Nike | [Computational Materials Innovation Intern - Apparel - Innovation](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE-Inc-Nike-Computational-Materials-Innovation--Apparel--Innovation--Graduate-Internship_R-97647) | Beaverton, OR | — | 2026-11-28 |  |
 | Sallie Mae | [Data Lifecycle and Governance Intern](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Data-Lifecycle-and-Governance-Intern_R26_000697) | Newark, DE | — | 2026-11-28 |  |
 | State Street | [Data Engineering & Product Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274) | Boston, MA | Dec 31 (12d) | 2026-11-28 |  |
-| State Street | [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272) | Boston, MA | ~~Dec 4~~ passed, still listed | 2026-11-28 |  |
+| State Street | [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272) | Boston, MA | Dec 31 (12d) | 2026-11-28 |  |
 | State Street | [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1) | Boston, MA | ~~Dec 4~~ passed, still listed | 2026-11-28 |  |
 | State Street | [Data Engineering & Product Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276) | Quincy, MA | Dec 31 (12d) | 2026-11-28 |  |
 | State Street | [AI Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273) | Cambridge, MA | Dec 31 (12d) | 2026-11-28 |  |
@@ -1040,7 +1047,7 @@ Updated 2026-12-19 · 2204 roles · 132 with a stated deadline · 90 rolling
 | Marvell | [AI Infrastructure Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829) | Santa Clara, CA | — | 2026-11-28 |  |
 | Nelnet | [Data Analytics Intern](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---Data-Analytics_R23367) | Lincoln, NE | — | 2026-11-28 |  |
 | State Street | [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801236) | Quincy, MA | Dec 31 (12d) | 2026-11-28 |  |
-| State Street | [Full Stack Development Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232) | Quincy, MA | ~~Dec 4~~ passed, still listed | 2026-11-28 |  |
+| State Street | [Full Stack Development Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232) | Quincy, MA | Dec 31 (12d) | 2026-11-28 |  |
 | State Street | [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238) | Quincy, MA | ~~Dec 4~~ passed, still listed | 2026-11-28 |  |
 | State Street | [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241) | Quincy, MA | **Dec 25 (6d)** | 2026-11-28 |  |
 | State Street | [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235) | Quincy, MA | **Dec 25 (6d)** | 2026-11-28 |  |
