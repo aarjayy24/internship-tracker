@@ -1,6 +1,6 @@
 # Open Summer 2027 internships matching your filters
 
-Updated 2026-12-20 · 2211 roles · 139 with a stated deadline · 90 rolling
+Updated 2026-12-20 · 2211 roles · 140 with a stated deadline · 90 rolling
 
 **Apply by:** the posting's stated deadline · _rolling_ = reviewed as applications arrive, apply early · _—_ = no deadline stated (most big-tech internships), treat as rolling.
 
@@ -365,7 +365,7 @@ Updated 2026-12-20 · 2211 roles · 139 with a stated deadline · 90 rolling
 | Proofpoint | [Software Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1) | Sunnyvale, CA | — | 2026-12-19 |  |
 | Santander | [Data & Analytics Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) | Boston, MA | Dec 29 (9d) | 2026-12-19 |  |
 | GE Vernova | [Decarbonization Analyst Intern - Scope 3 Category, SBTi](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2) | Washington, DC, Cambridge, UK | Jan 8 (19d) | 2026-12-19 |  |
-| GE Vernova | [Decarbonization Analyst Intern - Scope 3 Category, SBTi](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-1) | Washington, DC, Cambridge, UK | — | 2026-12-19 |  |
+| GE Vernova | [Decarbonization Analyst Intern - Scope 3 Category, SBTi](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-1) | Washington, DC, Cambridge, UK | Jan 8 (19d) | 2026-12-19 |  |
 | Corning | [Software Engineer Intern](https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors) | Fairport, NY | — | 2026-12-18 |  |
 | Vertiv | [Technical Innovation Intern](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279288) | Columbus, OH | — | 2026-12-18 |  |
 | E Ink | [Epaper Display Co-op](https://recruiting.ultipro.com/EIN1000EINK/JobBoard/a41773f4-adab-4192-88a9-8bc27fbad529/OpportunityDetail?opportunityId=b43fd832-7c8b-4e60-8fde-f28c07d4212a) | Billerica, MA | — | 2026-12-18 |  |

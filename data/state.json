@@ -1,8 +1,11 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 48,
-"greenhouse:xai": 47
+"ashby:cursor": 49,
+"greenhouse:xai": 48,
+"workday:adobe": 1,
+"workday:intel": 1,
+"workday:nvidia": 1
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -5143,7 +5146,7 @@
 "url": "https://aerotech.applytojob.com/apply/OFIYSpO0HW/Software-Engineering-Internship-Or-Coop-2027"
 },
 "simplify:aerovironment:071ff8ba-0296-491c-bb56-3965a546e2af": {
-"checked": "2026-12-11",
+"checked": "2026-12-20",
 "company": "AeroVironment",
 "deadline": null,
 "first_seen": "2026-12-11",
@@ -13350,7 +13353,7 @@
 "url": "https://barr.wd1.myworkdayjobs.com/barrcareers/job/Salt-Lake-City-UT/Internship---GIS-Specialist--Hybrid-_R-102305-1"
 },
 "simplify:barr:8fa29852-0880-499e-bf0e-1891690bd635": {
-"checked": "2026-12-12",
+"checked": "2026-12-20",
 "company": "Barr",
 "deadline": null,
 "first_seen": "2026-12-12",
@@ -22419,7 +22422,9 @@
 "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Full-Stack-Engineer_R-41600"
 },
 "simplify:constellation brands:414ac674-9573-461e-bd55-227342d45991": {
+"checked": "2026-12-20",
 "company": "Constellation Brands",
+"deadline": null,
 "first_seen": "2026-12-15",
 "first_seen_ts": 1797301438.1323984,
 "flags": [],
@@ -22429,6 +22434,7 @@
 "San Antonio, TX"
 ],
 "posted_ts": 1797206400,
+"rolling": false,
 "src": "simplify",
 "title": "Engineering Intern",
 "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/San-Antonio-Texas/Intern--Engineering_R-41686"
@@ -32532,7 +32538,9 @@
 "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050026-1"
 },
 "simplify:ge vernova:7fceecb7-8049-4f56-b545-8ac2de8c8235": {
+"checked": "2026-12-20",
 "company": "GE Vernova",
+"deadline": "2027-01-08",
 "first_seen": "2026-12-19",
 "first_seen_ts": 1797684872.654928,
 "flags": [],
@@ -32543,6 +32551,7 @@
 "Cambridge, UK"
 ],
 "posted_ts": 1796774400,
+"rolling": false,
 "src": "simplify",
 "title": "Decarbonization Analyst Intern - Scope 3 Category, SBTi",
 "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-1"
@@ -42007,7 +42016,9 @@
 "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Engineering---Intern--Bachelor-s_JR0286834"
 },
 "simplify:intel:de7d18db-afb8-4e69-8417-27f1e7e0b274": {
+"checked": "2026-12-20",
 "company": "Intel",
+"deadline": null,
 "first_seen": "2026-12-16",
 "first_seen_ts": 1797414156.9359381,
 "flags": [],
@@ -42017,6 +42028,7 @@
 "Hillsboro, OR"
 ],
 "posted_ts": 1797292800,
+"rolling": false,
 "src": "simplify",
 "title": "Agentic AI Graduate Intern - Data Science & Analytics",
 "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044"
@@ -47630,7 +47642,9 @@
 "url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011"
 },
 "simplify:kontoor brands:c152a68f-5a1f-42d2-a12c-98c5cfa0b76b": {
+"checked": "2026-12-20",
 "company": "Kontoor Brands",
+"deadline": null,
 "first_seen": "2026-12-18",
 "first_seen_ts": 1797632998.9613888,
 "flags": [],
@@ -47640,6 +47654,7 @@
 "Greensboro, NC"
 ],
 "posted_ts": 1797552000,
+"rolling": false,
 "src": "simplify",
 "title": "Data & Analytics Intern - Analytics & Data Governance",
 "url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006"
@@ -68961,7 +68976,7 @@
 "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Milwaukee-Wisconsin-United-States/Intern--Information-Technology_R26-5374-1"
 },
 "simplify:rockwell automation:81705cb3-3207-47c1-8ad7-1e199da95254": {
-"checked": "2026-12-06",
+"checked": "2026-12-20",
 "company": "Rockwell Automation",
 "deadline": null,
 "first_seen": "2026-11-28",
@@ -81639,7 +81654,7 @@
 "url": "https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true"
 },
 "simplify:the aerospace corporation:3c5aa30b-a574-4c60-b5bb-5d75268f2945": {
-"checked": "2026-12-13",
+"checked": "2026-12-20",
 "company": "The Aerospace Corporation",
 "deadline": null,
 "first_seen": "2026-10-22",
@@ -87579,7 +87594,7 @@
 "url": "https://uasys.wd5.myworkdayjobs.com/uasys/job/Fayetteville-AR/Student-Cloud-Data-Integration-and-Infrastructure-Analytics---Hourly_R0094768-1"
 },
 "simplify:university of arkansas:613121a0-b6ea-469c-bf10-9bb507ad6f4c": {
-"checked": "2026-12-13",
+"checked": "2026-12-20",
 "company": "University of Arkansas",
 "deadline": null,
 "first_seen": "2026-11-13",
