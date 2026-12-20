@@ -1,11 +1,10 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 49,
-"greenhouse:xai": 48,
-"workday:adobe": 1,
-"workday:intel": 1,
-"workday:nvidia": 1
+"ashby:cursor": 50,
+"greenhouse:xai": 49,
+"microsoft": 1,
+"workday:intel": 2
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -4440,14 +4439,14 @@
 "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6510"
 },
 "simplify:7-eleven:c7ab76aa-55a7-4283-bba4-e4f368c17bd5": {
-"checked": "2026-11-10",
+"checked": "2026-12-20",
 "company": "7-Eleven",
 "deadline": null,
 "first_seen": "2026-11-10",
 "first_seen_ts": 1794284356.629568,
 "flags": [],
 "key": "7-eleven|data engineer intern",
-"last_seen": "2026-11-11",
+"last_seen": "2026-12-20",
 "locations": [
 "Irving, TX"
 ],
@@ -9825,7 +9824,7 @@
 "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/USA-Home-Office---WR/Linux-Software-Development-Intern_J000704399"
 },
 "simplify:aptiv:af4c13fb-d5b5-4e8e-a1b6-5fa1aacbf330": {
-"checked": "2026-12-13",
+"checked": "2026-12-20",
 "company": "Aptiv",
 "deadline": null,
 "first_seen": "2026-10-21",
@@ -19457,7 +19456,9 @@
 "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---Pay-Platform_JR-191446"
 },
 "simplify:carmax:7b952c20-6bff-4c79-875a-285380a9c49a": {
+"checked": "2026-12-20",
 "company": "CarMax",
+"deadline": null,
 "first_seen": "2026-12-12",
 "first_seen_ts": 1797071551.664626,
 "flags": [],
@@ -19467,12 +19468,15 @@
 "Atlanta, GA"
 ],
 "posted_ts": 1796947200,
+"rolling": false,
 "src": "simplify",
 "title": "Technology Intern",
 "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Atlanta/CarMax-Auto-Finance--Technology-Intern_JR-191466"
 },
 "simplify:carmax:adde9f92-2d26-4bc3-aaa4-c05971d05d30": {
+"checked": "2026-12-20",
 "company": "CarMax",
+"deadline": null,
 "first_seen": "2026-12-12",
 "first_seen_ts": 1797071551.6646364,
 "flags": [],
@@ -19482,6 +19486,7 @@
 "Richmond, VA"
 ],
 "posted_ts": 1796947200,
+"rolling": false,
 "src": "simplify",
 "title": "Software Engineering & AI Intern",
 "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447"
@@ -34510,7 +34515,7 @@
 "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439"
 },
 "simplify:general motors:51f8bc81-fb4a-4a5c-90e5-46bcc29060d5": {
-"checked": "2026-12-13",
+"checked": "2026-12-20",
 "company": "General Motors",
 "deadline": null,
 "first_seen": "2026-10-15",
@@ -34546,7 +34551,7 @@
 "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---AI-ML-Engineer--Autonomous-Vehicle-ML-Infrastructure_JR-202622410"
 },
 "simplify:general motors:5bd58f05-8a17-476f-a4c0-656a474b97fd": {
-"checked": "2026-12-12",
+"checked": "2026-12-20",
 "company": "General Motors",
 "deadline": null,
 "first_seen": "2026-10-15",
@@ -40988,7 +40993,7 @@
 "url": "https://itw.wd5.myworkdayjobs.com/external/job/Appleton-822-Comm/Software-Engineering-Intern---PWS_JR9516"
 },
 "simplify:illinois tool works:38ce67af-7cd9-46cd-86b7-8f0fce858a9d": {
-"checked": "2026-12-13",
+"checked": "2026-12-20",
 "company": "Illinois Tool Works",
 "deadline": null,
 "first_seen": "2026-11-12",
@@ -55915,7 +55920,7 @@
 "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Salt-Lake-City-UT-UT17/Software-Engineering-Intern---2027-Internship-Program_R70950"
 },
 "simplify:motorola solutions:40f272f0-0fd5-47cf-9442-284ef60ed9c8": {
-"checked": "2026-12-13",
+"checked": "2026-12-20",
 "company": "Motorola Solutions",
 "deadline": null,
 "first_seen": "2026-11-12",
@@ -61267,7 +61272,7 @@
 "url": "https://interpublic.wd5.myworkdayjobs.com/omc/job/New-York-New-York-United-States-of-America/Research-Intern_R17283"
 },
 "simplify:omnicom group:da79a98f-4b0b-4c9d-b32d-5a8de230fbec": {
-"checked": "2026-12-13",
+"checked": "2026-12-20",
 "company": "Omnicom Group",
 "deadline": null,
 "first_seen": "2026-11-10",
@@ -77879,9 +77884,9 @@
 "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272"
 },
 "simplify:state street:467d5f13-7617-4683-a767-6f2732f8a20b": {
-"checked": "2026-11-29",
+"checked": "2026-12-20",
 "company": "State Street",
-"deadline": "2026-12-04",
+"deadline": "2026-12-31",
 "first_seen": "2026-11-28",
 "first_seen_ts": 1795854638.412061,
 "flags": [],
@@ -80596,7 +80601,9 @@
 "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Hunyuan-Multimodal-Algorithm-Researcher-Intern-Omni-Modal---_R107051-1"
 },
 "simplify:tencent:6e53b9de-07c4-4545-b612-707fca641b88": {
+"checked": "2026-12-20",
 "company": "Tencent",
+"deadline": null,
 "first_seen": "2026-12-20",
 "first_seen_ts": 1797731936.5760064,
 "flags": [],
@@ -80606,6 +80613,7 @@
 "LA"
 ],
 "posted_ts": 1782558022,
+"rolling": false,
 "src": "simplify",
 "title": "Game Research & Development Intern - Engine Research",
 "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Los-Angeles/Game-Research---Development-Intern--Engine-Research_R107344-1"
@@ -80647,7 +80655,9 @@
 "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458"
 },
 "simplify:tencent:ba133a6e-7d68-423a-a0ab-6235909272c2": {
+"checked": "2026-12-20",
 "company": "Tencent",
+"deadline": null,
 "first_seen": "2026-12-20",
 "first_seen_ts": 1797731936.5759885,
 "flags": [],
@@ -80657,12 +80667,15 @@
 "LA"
 ],
 "posted_ts": 1783167005,
+"rolling": false,
 "src": "simplify",
 "title": "Game Research & Development Intern - Engine Research",
 "url": "https://tencent.wd1.myworkdayjobs.com/Lightspeed/job/US-California-Los-Angeles/Game-Research---Development-Intern--Engine-Research_R107344"
 },
 "simplify:tencent:ebfbd4aa-1575-4433-ae61-19d71eac1f5d": {
+"checked": "2026-12-20",
 "company": "Tencent",
+"deadline": null,
 "first_seen": "2026-12-20",
 "first_seen_ts": 1797731936.5759995,
 "flags": [],
@@ -80672,6 +80685,7 @@
 "Bellevue, WA"
 ],
 "posted_ts": 1783165926,
+"rolling": false,
 "src": "simplify",
 "title": "Game Research & Development Intern - Engine Research",
 "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-Washington-Bellevue/Game-Research---Development-Intern--Engine-Research_R107363-1"
@@ -87612,7 +87626,7 @@
 "url": "https://uasys.wd5.myworkdayjobs.com/uasys/job/Little-Rock/COSMOS---Graduate-Research-Assistant--ML-AI-_R0053896"
 },
 "simplify:university of arkansas:68a407b4-f609-4594-8c72-301c689dcbe6": {
-"checked": "2026-12-13",
+"checked": "2026-12-20",
 "company": "University of Arkansas",
 "deadline": null,
 "first_seen": "2026-10-15",
