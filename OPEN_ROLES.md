@@ -1,6 +1,6 @@
 # Open Summer 2027 internships matching your filters
 
-Updated 2026-12-20 · 2206 roles · 139 with a stated deadline · 90 rolling
+Updated 2026-12-20 · 2211 roles · 139 with a stated deadline · 90 rolling
 
 **Apply by:** the posting's stated deadline · _rolling_ = reviewed as applications arrive, apply early · _—_ = no deadline stated (most big-tech internships), treat as rolling.
 
@@ -340,7 +340,7 @@ Updated 2026-12-20 · 2206 roles · 139 with a stated deadline · 90 rolling
 | NVIDIA | [NVIDIA 2027 Internships: Software Engineering](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 | NVIDIA | [NVIDIA 2027 Internships: Deep Learning](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 
-## Everyone else (1952)
+## Everyone else (1957)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
@@ -464,6 +464,7 @@ Updated 2026-12-20 · 2206 roles · 139 with a stated deadline · 90 rolling
 | Red Bull | [Data Analytics & CRM Intern - Data Analytics & CRM](https://jobs.smartrecruiters.com/RedBull/744000167524309) | Harrison, NJ | — | 2026-12-17 |  |
 | Red Bull | [RBII Team Analysis Intern](https://jobs.smartrecruiters.com/RedBull/744000167520410) | Morristown, NJ | — | 2026-12-17 |  |
 | Samsung Research America | [Summer Intern - Speech Research - Voice Isolation](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983715002) | Mountain View, CA | — | 2026-12-17 |  |
+| TerraPower | [AI Developer Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) | Bellevue, WA | — | 2026-12-17 |  |
 | CoServ | [GIS Real Estate Intern](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=05a8a005-97ff-4cff-90f6-91941ecb6bdd) | Corinth, TX | — | 2026-12-17 |  |
 | Barracuda Networks | [Data Engineer Intern](https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false) | Campbell, CA | — | 2026-12-17 |  |
 | NetraDyne | [AI Research & Engineering Intern](https://www.netradyne.com/company/careers?gh_jid=4763270005) | San Diego, CA | — | 2026-12-17 |  |
@@ -542,6 +543,7 @@ Updated 2026-12-20 · 2206 roles · 139 with a stated deadline · 90 rolling
 | AMETEK | [AI Automation Intern](https://jobs.ametek.com/job/Orange-AI-Automation-Intern-CA-92865/1420689600/?ats=successfactors) | Orange, CA, Irvine, CA | — | 2026-12-15 |  |
 | Tahoe Therapeutics | [Machine Learning Research Intern](https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/apply) | South SF | — | 2026-12-15 |  |
 | WSP | [GIS Intern](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26961) | Lakewood, CO | — | 2026-12-15 |  |
+| WSP | [Data Science Intern](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074) | Exton, PA | — | 2026-12-15 |  |
 | WSP | [GIS Intern](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-28698) | Lakewood, CO | — | 2026-12-15 |  |
 | WSP | [Advanced Energy Intern](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-29952) | Clifton Park, NY | — | 2026-12-15 |  |
 | Air Space Intelligence | [Software Engineer Intern](https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?embed=true) | Boston, MA | — | 2026-12-15 |  |
@@ -1155,6 +1157,7 @@ Updated 2026-12-20 · 2206 roles · 139 with a stated deadline · 90 rolling
 | Southern Farm Bureau Life Insurance | [Applications Development Co-op](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=c3ad5eba-757e-447a-957b-a5ab8fb34c7b) | Jackson, MS | — | 2026-11-21 |  |
 | Southern Farm Bureau Life Insurance | [Data Engineer Intern](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=87bde30a-d527-4d94-880d-db1a93afa941) | Jackson, MS | — | 2026-11-21 |  |
 | Southern Farm Bureau Life Insurance | [Data Analytics Intern](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=e9883574-85bb-4903-94ff-0dd07f24aedf) | Jackson, MS | — | 2026-11-21 |  |
+| Calamos Investments | [Information Technology Research Development Intern](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=8ba1e4ff-1ee1-46ab-b93f-9a4e4b6eb487) | Naperville, IL | — | 2026-11-21 |  |
 | Calamos Investments | [Data Science Intern](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=eb5cd89f-4e14-4b46-ab4d-f68f12bf61af) | Naperville, IL, Chicago, IL | — | 2026-11-21 |  |
 | SSR | [GIS Intern](https://pickleball2995.rec.pro.ukg.net/smi1011ssri/JobBoard/6c2be1d2-d622-4447-ad94-13b6b3d9d57a/OpportunityDetail?opportunityId=2892cf81-2f87-4811-9cba-04287da0d2e2) | Nashville, TN | — | 2026-11-21 |  |
 | Jewelers Mutual Group | [Behavioral Analytics Intern](https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=ee5ca626-0eea-4cb4-95ce-735ab0ebca6e) | Raleigh, NC | — | 2026-11-21 |  |
@@ -1232,6 +1235,7 @@ Updated 2026-12-20 · 2206 roles · 139 with a stated deadline · 90 rolling
 | NeuroSpark | [AI Inference & Training Framework Engineer Intern](https://ats.rippling.com/neurospark/jobs/349c061d-1b7b-4876-acf0-57f53c7263ea) | Santa Clara, CA | — | 2026-11-17 |  |
 | Forterra | [Software Engineer Intern](https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395) | Winter Park, FL, Durham, NC, East Palo Alto, CA, Clarksburg, | — | 2026-11-17 |  |
 | Minitab | [Software Engineer Intern](https://job-boards.greenhouse.io/minitab/jobs/8200708003) | State College, PA | — | 2026-11-17 |  |
+| Atalanta | [Forward Deployed Engineer Intern](https://jobs.ashbyhq.com/atalanta/f7625af9-5408-44bd-a707-7f4519ca41d8/application?embed=true) | Washington, DC | — | 2026-11-17 |  |
 | Reliable Robotics | [Displays Software Engineer Intern](https://jobs.ashbyhq.com/reliable-robotics/6112c488-7072-4ce3-8c0f-645faa0e7cf9/application?embed=true) | Mountain View, CA | — | 2026-11-17 |  |
 | Terranova | [AI Intern](https://jobs.ashbyhq.com/terranova/b6ce03c4-07b6-45e1-94e9-24b3ec17d942/application?embed=true) | Berkeley, CA | — | 2026-11-17 |  |
 | Federal Home Loan Bank of Des Moines | [IT Back Office Co-op](https://wd5.myworkdaysite.com/recruiting/vhr_fhlbdm/careers/job/Des-Moines/IT-Back-Office-Co-Op_REQ00697) | Des Moines, IA | — | 2026-11-17 |  |
@@ -1539,6 +1543,7 @@ Updated 2026-12-20 · 2206 roles · 139 with a stated deadline · 90 rolling
 | Walmart | [Corporate Market Strategy Data Science Intern](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/R-2690844--USA--Corporate-Intern---Market-Strategy-Data-Science-Intern_R-2690844) | Bentonville, AR | — | 2026-10-29 |  |
 | L3Harris Technologies | [Software Engineer Intern](https://jobs.l3harris.com/job/Carlsbad-Software-Engineering-Intern-(Carlsbad,-CA)-CA-92009/1444689600/?ats=successfactors) | Carlsbad, CA | — | 2026-10-29 |  |
 | Berkshire Hathaway Energy | [Data Systems Intern](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005970) | Bridgeport, WV | — | 2026-10-29 |  |
+| Garda Capital Partners | [Software Engineer Intern - C#](https://job-boards.greenhouse.io/gardacp/jobs/6238021004) | Wayzata, MN | — | 2026-10-29 |  |
 | Boston Dynamics | [VLA Research Intern](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317) | Waltham, MA | — | 2026-10-29 |  |
 | Federal Home Loan Bank of Indianapolis | [MPP Data Analytics Intern](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/MPP-Data-Analytics-Intern_R641) | Indianapolis, IN | — | 2026-10-29 |  |
 | HP Inc. | [Software Engineer Intern - Connectivity](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--Connectivity---HP-IQ_UNI4812-1) | SF | — | 2026-10-29 |  |
