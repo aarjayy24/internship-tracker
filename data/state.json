@@ -1,12 +1,11 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 51,
-"greenhouse:xai": 50,
-"microsoft": 2,
-"workday:adobe": 1,
-"workday:intel": 3,
-"workday:nvidia": 1
+"ashby:cursor": 52,
+"greenhouse:xai": 51,
+"workday:adobe": 2,
+"workday:intel": 4,
+"workday:nvidia": 2
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -3789,7 +3788,7 @@
 "first_seen_ts": 1791935892.6894765,
 "flags": [],
 "key": "microsoft|research intern machine learning for biology and healthcare",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Cambridge, MA, US"
 ],
@@ -3807,7 +3806,7 @@
 "first_seen_ts": 1791935892.6894698,
 "flags": [],
 "key": "microsoft|research intern machine learning and statistics",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Cambridge, MA, US",
 "Redmond, WA, US"
@@ -3826,7 +3825,7 @@
 "first_seen_ts": 1792115036.9311683,
 "flags": [],
 "key": "microsoft|research intern efficient ai software systems",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -3844,7 +3843,7 @@
 "first_seen_ts": 1792177155.7450764,
 "flags": [],
 "key": "microsoft|research intern machine learning at msr nyc",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "New York, NY, US",
 "Cambridge, MA, US"
@@ -3863,7 +3862,7 @@
 "first_seen_ts": 1792177155.7450855,
 "flags": [],
 "key": "microsoft|research intern msr ai interaction and learning",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US",
 "New York, NY, US"
@@ -3936,7 +3935,7 @@
 "first_seen_ts": 1793224094.1459584,
 "flags": [],
 "key": "microsoft|research intern machine learning and optimization redmond",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -3954,7 +3953,7 @@
 "first_seen_ts": 1793283863.3960807,
 "flags": [],
 "key": "microsoft|applied scientist internship opportunities turing",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -3972,7 +3971,7 @@
 "first_seen_ts": 1793847079.5050924,
 "flags": [],
 "key": "microsoft|research intern research in software engineering ml systems agents",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -3990,7 +3989,7 @@
 "first_seen_ts": 1794019869.4863596,
 "flags": [],
 "key": "microsoft|research intern ai human systems",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "New York, NY, US",
 "Cambridge, MA, US"
@@ -4009,7 +4008,7 @@
 "first_seen_ts": 1794264009.2212873,
 "flags": [],
 "key": "microsoft|research intern next generation ai agents",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4027,7 +4026,7 @@
 "first_seen_ts": 1794614123.0338235,
 "flags": [],
 "key": "microsoft|research intern ai coding agents",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4045,7 +4044,7 @@
 "first_seen_ts": 1795056316.1929512,
 "flags": [],
 "key": "microsoft|research intern self improving secure ai agents microsoft research",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4063,7 +4062,7 @@
 "first_seen_ts": 1795056316.1929445,
 "flags": [],
 "key": "microsoft|research intern computer vision and deep learning",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4081,7 +4080,7 @@
 "first_seen_ts": 1795056316.1929364,
 "flags": [],
 "key": "microsoft|research intern ai software systems",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4099,7 +4098,7 @@
 "first_seen_ts": 1795137532.091691,
 "flags": [],
 "key": "microsoft|research intern deep learning group",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4117,7 +4116,7 @@
 "first_seen_ts": 1795137532.0916862,
 "flags": [],
 "key": "microsoft|research intern ai safety alignment and post training",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US",
 "Mountain View, CA, US"
@@ -4136,7 +4135,7 @@
 "first_seen_ts": 1795137532.0916803,
 "flags": [],
 "key": "microsoft|research intern ai machine learning numerics efficiency",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US",
 "Mountain View, CA, US"
@@ -4155,7 +4154,7 @@
 "first_seen_ts": 1795216080.0117586,
 "flags": [],
 "key": "microsoft|research intern ai machine learning numerics efficiency",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Mountain View, CA, US",
 "Redmond, WA, US"
@@ -4174,7 +4173,7 @@
 "first_seen_ts": 1795233366.4072993,
 "flags": [],
 "key": "microsoft|research intern ai system architecture modeling and performance",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Hillsboro, OR, US"
 ],
@@ -4210,7 +4209,7 @@
 "first_seen_ts": 1795671056.9283257,
 "flags": [],
 "key": "microsoft|research intern machine learning for biology and healthcare",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4228,7 +4227,7 @@
 "first_seen_ts": 1796374807.91077,
 "flags": [],
 "key": "microsoft|research intern ai for digital fabrication models materials and machines",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4246,7 +4245,7 @@
 "first_seen_ts": 1796690808.3496194,
 "flags": [],
 "key": "microsoft|software engineer intern opportunities for university students coreai redmond wa",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4264,7 +4263,7 @@
 "first_seen_ts": 1796429774.1499248,
 "flags": [],
 "key": "microsoft|research intern ai system architecture modeling and performance",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US",
 "Hillsboro, OR, US"
@@ -4283,7 +4282,7 @@
 "first_seen_ts": 1796960536.730027,
 "flags": [],
 "key": "microsoft|research intern compiler and runtime optimization of llm inference",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Mountain View, CA, US",
 "Redmond, WA, US"
@@ -4302,7 +4301,7 @@
 "first_seen_ts": 1797371856.8298414,
 "flags": [],
 "key": "microsoft|research intern ai gpu optimization for inference",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4320,7 +4319,7 @@
 "first_seen_ts": 1797469441.6756105,
 "flags": [],
 "key": "microsoft|research intern efficient ai",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4338,7 +4337,7 @@
 "first_seen_ts": 1797643945.034542,
 "flags": [],
 "key": "microsoft|research intern ai systems architecture codesign",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "locations": [
 "Mountain View, CA, US",
 "Redmond, WA, US"
@@ -25530,7 +25529,7 @@
 "url": "https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Austin/Internship-in-Technology---Software-Engineer_2026-9022"
 },
 "simplify:dimensional fund advisors:98860377-289a-4a03-8249-583c9cb042ca": {
-"checked": "2026-12-14",
+"checked": "2026-12-21",
 "company": "Dimensional Fund Advisors",
 "deadline": null,
 "first_seen": "2026-09-28",
@@ -43011,7 +43010,9 @@
 "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668489"
 },
 "simplify:invenergy:6ebfbc0e-b927-485a-a78e-033f9f5e92bf": {
+"checked": "2026-12-21",
 "company": "Invenergy",
+"deadline": null,
 "first_seen": "2026-12-15",
 "first_seen_ts": 1797301438.1323442,
 "flags": [],
@@ -43021,6 +43022,7 @@
 "Chicago, IL"
 ],
 "posted_ts": 1797206400,
+"rolling": false,
 "src": "simplify",
 "title": "Applied AI Intern - Enterprise Analytics & AI",
 "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1"
@@ -46935,7 +46937,9 @@
 "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337-1"
 },
 "simplify:kla:8ea8449e-7d42-45a1-9dfb-0e7edf63463a": {
+"checked": "2026-12-21",
 "company": "KLA",
+"deadline": null,
 "first_seen": "2026-12-15",
 "first_seen_ts": 1797301438.1325042,
 "flags": [],
@@ -46946,6 +46950,7 @@
 "Phoenix, AZ"
 ],
 "posted_ts": 1797206400,
+"rolling": false,
 "src": "simplify",
 "title": "Software Engineer Intern - Tooling Analytics & Automation",
 "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517-1"
@@ -47289,7 +47294,7 @@
 "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Algorithm-Engineering-Intern--GPU-CUDA-_2642044-2"
 },
 "simplify:kla:e9dd4853-1f57-4862-bf10-e3ff163f805b": {
-"checked": "2026-12-07",
+"checked": "2026-12-21",
 "company": "KLA",
 "deadline": null,
 "first_seen": "2026-11-28",
@@ -50189,7 +50194,7 @@
 "url": "https://job-boards.greenhouse.io/lumbermens/jobs/5474346008"
 },
 "simplify:lumentum:2d4366bb-aa7e-4018-877a-29d631e3f8b6": {
-"checked": "2026-12-06",
+"checked": "2026-12-21",
 "company": "Lumentum",
 "deadline": null,
 "first_seen": "2026-11-22",
@@ -56986,7 +56991,7 @@
 "url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate--Year-Round--Intern--Geospatial-Data-Science-Modeling-and-Analysis_R14510"
 },
 "simplify:national laboratory of the rockies:b07a5da6-2c9f-4bf1-bf90-18ffff8232ae": {
-"checked": "2026-12-13",
+"checked": "2026-12-21",
 "company": "National Laboratory of the Rockies",
 "deadline": null,
 "first_seen": "2026-10-15",
@@ -65231,7 +65236,9 @@
 "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093"
 },
 "simplify:proofpoint:bd7ada29-f71e-424e-8370-4d26909b6805": {
+"checked": "2026-12-21",
 "company": "Proofpoint",
+"deadline": null,
 "first_seen": "2026-12-19",
 "first_seen_ts": 1797643945.039865,
 "flags": [],
@@ -65241,6 +65248,7 @@
 "Sunnyvale, CA"
 ],
 "posted_ts": 1797552000,
+"rolling": false,
 "src": "simplify",
 "title": "Software Engineer Intern",
 "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1"
