@@ -1,11 +1,12 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 52,
-"greenhouse:xai": 51,
-"workday:adobe": 2,
-"workday:intel": 4,
-"workday:nvidia": 2
+"ashby:cursor": 53,
+"greenhouse:xai": 52,
+"microsoft": 1,
+"workday:adobe": 3,
+"workday:intel": 5,
+"workday:nvidia": 3
 },
 "jobs": {
 "amazon:amazon:10517567": {
