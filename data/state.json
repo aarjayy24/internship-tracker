@@ -1,11 +1,12 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 56,
-"greenhouse:xai": 55,
-"workday:adobe": 6,
-"workday:intel": 8,
-"workday:nvidia": 6
+"ashby:cursor": 57,
+"greenhouse:xai": 56,
+"microsoft": 1,
+"workday:adobe": 7,
+"workday:intel": 9,
+"workday:nvidia": 7
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -16318,6 +16319,24 @@
 "title": "Artificial Intelligence / Machine Learning: Foundation Models Intern",
 "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154759734"
 },
+"simplify:bosch home comfort:6394e734-b8c7-4b0c-a130-8ae9f99b46b1": {
+"checked": "2026-12-22",
+"company": "Bosch Home Comfort",
+"deadline": null,
+"first_seen": "2026-12-22",
+"first_seen_ts": 1797961206.2713916,
+"flags": [],
+"key": "bosch home comfort|software engineer intern agentic ai platform",
+"last_seen": "2026-12-22",
+"locations": [
+"Sunnyvale, CA"
+],
+"posted_ts": 1797948077,
+"rolling": false,
+"src": "simplify",
+"title": "Software Engineer Intern - Agentic AI Platform",
+"url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854"
+},
 "simplify:bosch home comfort:70e11cf6-be53-4c1f-8e95-190ba3f5a91d": {
 "checked": "2026-12-18",
 "company": "Bosch Home Comfort",
@@ -27068,7 +27087,7 @@
 "url": "https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Software-Engineer-Intern--Summer-2027-_R16294"
 },
 "simplify:drivetime:ebb1e212-e617-4401-b8c1-187cf3be6bd3": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "DriveTime",
 "deadline": null,
 "first_seen": "2026-10-13",
@@ -28010,6 +28029,24 @@
 "src": "simplify",
 "title": "Software Engineer Intern",
 "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-Intern/216251"
+},
+"simplify:element biosciences:c25d28e1-efc5-48f1-a32a-2301221e190c": {
+"checked": "2026-12-22",
+"company": "Element Biosciences",
+"deadline": null,
+"first_seen": "2026-12-22",
+"first_seen_ts": 1797961206.2713811,
+"flags": [],
+"key": "element biosciences|ai intern",
+"last_seen": "2026-12-22",
+"locations": [
+"San Diego, CA"
+],
+"posted_ts": 1797602279,
+"rolling": false,
+"src": "simplify",
+"title": "AI Intern",
+"url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004"
 },
 "simplify:element biosciences:f86f7e91-c53b-4d47-bfae-2ce5ce9424ad": {
 "checked": "2026-12-22",
@@ -34137,7 +34174,9 @@
 "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-AI-and-Estimation-Intern_RQ232867"
 },
 "simplify:general dynamics information technology:e8128063-88d9-4a44-afbe-5df9ecebc8eb": {
+"checked": "2026-12-22",
 "company": "General Dynamics Information Technology",
+"deadline": null,
 "first_seen": "2026-12-21",
 "first_seen_ts": 1797891368.7595394,
 "flags": [],
@@ -34147,6 +34186,7 @@
 "Falls Church, VA"
 ],
 "posted_ts": 1797811200,
+"rolling": false,
 "src": "simplify",
 "title": "Data Analytics Associate Intern",
 "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1"
@@ -47851,7 +47891,7 @@
 "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-2"
 },
 "simplify:kla:f22c7fd2-abd5-49d5-b01e-ab45c4b89dc4": {
-"checked": "2026-12-11",
+"checked": "2026-12-22",
 "company": "KLA",
 "deadline": null,
 "first_seen": "2026-12-11",
