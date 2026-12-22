@@ -1,12 +1,11 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 55,
-"greenhouse:xai": 54,
-"microsoft": 3,
-"workday:adobe": 5,
-"workday:intel": 7,
-"workday:nvidia": 5
+"ashby:cursor": 56,
+"greenhouse:xai": 55,
+"workday:adobe": 6,
+"workday:intel": 8,
+"workday:nvidia": 6
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -3782,14 +3781,14 @@
 "url": "https://apply.careers.microsoft.com/careers/job/1970393557037859"
 },
 "microsoft:microsoft:1970393557040333": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Microsoft",
 "deadline": null,
 "first_seen": "2026-10-13",
 "first_seen_ts": 1791935892.6894765,
 "flags": [],
 "key": "microsoft|research intern machine learning for biology and healthcare",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Cambridge, MA, US"
 ],
@@ -3800,14 +3799,14 @@
 "url": "https://apply.careers.microsoft.com/careers/job/1970393557040333"
 },
 "microsoft:microsoft:1970393557040502": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Microsoft",
 "deadline": null,
 "first_seen": "2026-10-13",
 "first_seen_ts": 1791935892.6894698,
 "flags": [],
 "key": "microsoft|research intern machine learning and statistics",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Cambridge, MA, US",
 "Redmond, WA, US"
@@ -3826,7 +3825,7 @@
 "first_seen_ts": 1792115036.9311683,
 "flags": [],
 "key": "microsoft|research intern efficient ai software systems",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -3844,7 +3843,7 @@
 "first_seen_ts": 1792177155.7450764,
 "flags": [],
 "key": "microsoft|research intern machine learning at msr nyc",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "New York, NY, US",
 "Cambridge, MA, US"
@@ -3863,7 +3862,7 @@
 "first_seen_ts": 1792177155.7450855,
 "flags": [],
 "key": "microsoft|research intern msr ai interaction and learning",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US",
 "New York, NY, US"
@@ -3936,7 +3935,7 @@
 "first_seen_ts": 1793224094.1459584,
 "flags": [],
 "key": "microsoft|research intern machine learning and optimization redmond",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -3954,7 +3953,7 @@
 "first_seen_ts": 1793283863.3960807,
 "flags": [],
 "key": "microsoft|applied scientist internship opportunities turing",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -3972,7 +3971,7 @@
 "first_seen_ts": 1793847079.5050924,
 "flags": [],
 "key": "microsoft|research intern research in software engineering ml systems agents",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -3990,7 +3989,7 @@
 "first_seen_ts": 1794019869.4863596,
 "flags": [],
 "key": "microsoft|research intern ai human systems",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "New York, NY, US",
 "Cambridge, MA, US"
@@ -4002,14 +4001,14 @@
 "url": "https://apply.careers.microsoft.com/careers/job/1970393557056017"
 },
 "microsoft:microsoft:1970393557070079": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Microsoft",
 "deadline": null,
 "first_seen": "2026-11-09",
 "first_seen_ts": 1794264009.2212873,
 "flags": [],
 "key": "microsoft|research intern next generation ai agents",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4027,7 +4026,7 @@
 "first_seen_ts": 1794614123.0338235,
 "flags": [],
 "key": "microsoft|research intern ai coding agents",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4045,7 +4044,7 @@
 "first_seen_ts": 1795056316.1929512,
 "flags": [],
 "key": "microsoft|research intern self improving secure ai agents microsoft research",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4063,7 +4062,7 @@
 "first_seen_ts": 1795056316.1929445,
 "flags": [],
 "key": "microsoft|research intern computer vision and deep learning",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4081,7 +4080,7 @@
 "first_seen_ts": 1795056316.1929364,
 "flags": [],
 "key": "microsoft|research intern ai software systems",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4099,7 +4098,7 @@
 "first_seen_ts": 1795137532.091691,
 "flags": [],
 "key": "microsoft|research intern deep learning group",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4117,7 +4116,7 @@
 "first_seen_ts": 1795137532.0916862,
 "flags": [],
 "key": "microsoft|research intern ai safety alignment and post training",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US",
 "Mountain View, CA, US"
@@ -4136,7 +4135,7 @@
 "first_seen_ts": 1795137532.0916803,
 "flags": [],
 "key": "microsoft|research intern ai machine learning numerics efficiency",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US",
 "Mountain View, CA, US"
@@ -4155,7 +4154,7 @@
 "first_seen_ts": 1795216080.0117586,
 "flags": [],
 "key": "microsoft|research intern ai machine learning numerics efficiency",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Mountain View, CA, US",
 "Redmond, WA, US"
@@ -4174,7 +4173,7 @@
 "first_seen_ts": 1795233366.4072993,
 "flags": [],
 "key": "microsoft|research intern ai system architecture modeling and performance",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Hillsboro, OR, US"
 ],
@@ -4210,7 +4209,7 @@
 "first_seen_ts": 1795671056.9283257,
 "flags": [],
 "key": "microsoft|research intern machine learning for biology and healthcare",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4228,7 +4227,7 @@
 "first_seen_ts": 1796374807.91077,
 "flags": [],
 "key": "microsoft|research intern ai for digital fabrication models materials and machines",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4239,14 +4238,14 @@
 "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605"
 },
 "microsoft:microsoft:1970393557114913": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Microsoft",
 "deadline": null,
 "first_seen": "2026-12-08",
 "first_seen_ts": 1796690808.3496194,
 "flags": [],
 "key": "microsoft|software engineer intern opportunities for university students coreai redmond wa",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4264,7 +4263,7 @@
 "first_seen_ts": 1796429774.1499248,
 "flags": [],
 "key": "microsoft|research intern ai system architecture modeling and performance",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US",
 "Hillsboro, OR, US"
@@ -4283,7 +4282,7 @@
 "first_seen_ts": 1796960536.730027,
 "flags": [],
 "key": "microsoft|research intern compiler and runtime optimization of llm inference",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Mountain View, CA, US",
 "Redmond, WA, US"
@@ -4295,14 +4294,14 @@
 "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582"
 },
 "microsoft:microsoft:1970393557138831": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Microsoft",
 "deadline": null,
 "first_seen": "2026-12-15",
 "first_seen_ts": 1797371856.8298414,
 "flags": [],
 "key": "microsoft|research intern ai gpu optimization for inference",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4320,7 +4319,7 @@
 "first_seen_ts": 1797469441.6756105,
 "flags": [],
 "key": "microsoft|research intern efficient ai",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Redmond, WA, US"
 ],
@@ -4338,7 +4337,7 @@
 "first_seen_ts": 1797643945.034542,
 "flags": [],
 "key": "microsoft|research intern ai systems architecture codesign",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Mountain View, CA, US",
 "Redmond, WA, US"
@@ -4348,6 +4347,25 @@
 "src": "microsoft",
 "title": "Research Intern - AI Systems Architecture & Codesign",
 "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508"
+},
+"microsoft:microsoft:1970393557141753": {
+"checked": "2026-12-22",
+"company": "Microsoft",
+"deadline": null,
+"first_seen": "2026-12-22",
+"first_seen_ts": 1797935807.5380528,
+"flags": [],
+"key": "microsoft|research intern msr ai interaction and learning",
+"last_seen": "2026-12-22",
+"locations": [
+"Mountain View, CA, US",
+"Redmond, WA, US"
+],
+"posted_ts": 1797877884,
+"rolling": true,
+"src": "microsoft",
+"title": "Research Intern - MSR AI Interaction and Learning",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557141753"
 },
 "simplify:42dot:8e8c10af-4384-4d41-b1c2-6163b49e50f2": {
 "checked": "2026-12-16",
@@ -4387,7 +4405,7 @@
 "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/ServiceNow-Intern_R26_6017"
 },
 "simplify:7-eleven:20ad05a3-8b59-4e5e-9ba1-e96785a7f6a2": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "7-Eleven",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -4604,7 +4622,7 @@
 "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711"
 },
 "simplify:abbvie:8297e0c6-6043-4aec-9bde-190b6d01bcae": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "AbbVie",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -5388,7 +5406,7 @@
 "url": "https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Dayton-OH/T-D-Performance-and-Reliability-Engineering-Intern--Summer-2027-_R1064841"
 },
 "simplify:aevius labs:dc947ab9-8c33-459e-a9c0-cda0637fb5a5": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Aevius Labs",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -5579,7 +5597,7 @@
 "url": "https://aig.wd1.myworkdayjobs.com/en-US/early_careers/job/GA-Atlanta/XMLNAME-2027-Early-Careers--Summer-Intern--Data-Office---United-States--Atlanta--GA--Charlotte--NC--Parsippany--NJ--Jersey-City--NJ---New-York--NY_JR2603655"
 },
 "simplify:air space intelligence:21968b22-6b4d-4f80-882e-31988d6ef5ef": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Air Space Intelligence",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -5921,7 +5939,7 @@
 "url": "https://corporatejobs-alaskaair.icims.com/jobs/21286/job?mobile=true&needsRedirect=false"
 },
 "simplify:alexander group:76e7b3ce-5770-4702-a2c7-7c27386fbe73": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Alexander Group",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -8685,7 +8703,7 @@
 "url": "https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors"
 },
 "simplify:ametek:2e667874-147e-40bc-a266-2cf266805e01": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "AMETEK",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -8722,7 +8740,7 @@
 "url": "https://jobs.ametek.com/job/Houston-AI-&-Analytics-Intern-TX-77064/1454377600/?ats=successfactors"
 },
 "simplify:ametek:e575bfa5-7d0b-442d-9faf-8f9c5c8cdc1a": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "AMETEK",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -9322,7 +9340,7 @@
 "url": "https://ats.rippling.com/apexanalytix-careers/jobs/40e4727d-e132-4de0-89ba-b4fdbd5860a7"
 },
 "simplify:apex analytix:afd4987e-9c53-4de1-940b-7d8976f8ad68": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "APEX Analytix",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -9790,7 +9808,7 @@
 "url": "https://jobs.lever.co/Aprio/85d3d741-99dc-4a73-8837-951c9ddf646c/apply"
 },
 "simplify:aptima:01992d36-3007-4894-bac2-d41be31ace5d": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Aptima",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -9808,7 +9826,7 @@
 "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662"
 },
 "simplify:aptima:9088bc56-a67d-4af7-b70d-296cb0a309b1": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Aptima",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -9826,7 +9844,7 @@
 "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689641"
 },
 "simplify:aptima:e6ec9ed0-2c4f-4a36-af6e-723004a20170": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Aptima",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -10188,7 +10206,7 @@
 "url": "https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Originations-Portal-IT-Intern_R26_1135"
 },
 "simplify:archwell health:1e6c4b95-4222-44bc-a5e3-dcdf14a96969": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "ArchWell Health",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -10584,7 +10602,7 @@
 "url": "https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2"
 },
 "simplify:ascend learning:8450f47c-0f03-4ab0-8f8a-90fd5c4e6302": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Ascend Learning",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -11268,7 +11286,7 @@
 "url": "https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Medina-Minnesota/Project-Engineering-Intern---Digital-Grid-Management---Summer-2027_R9457"
 },
 "simplify:aspida:34ff4e79-d270-4369-979d-3510fea68b0e": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Aspida",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -11286,7 +11304,7 @@
 "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4478111"
 },
 "simplify:asrc federal:0dd08472-8e6d-40b2-a603-f7ae829b72bd": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "ASRC Federal",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -11304,7 +11322,7 @@
 "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31988"
 },
 "simplify:asrc federal:167f171d-d8e0-46f1-bb24-9c8b0eeaac89": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "ASRC Federal",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -11322,7 +11340,7 @@
 "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31982"
 },
 "simplify:asrc federal:82085b93-5be2-47e5-9fb1-ca777476850b": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "ASRC Federal",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -11887,7 +11905,7 @@
 "url": "https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35132"
 },
 "simplify:atlas copco group:05b0006f-73a4-4598-ba16-9a46de45bb01": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Atlas Copco Group",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -14309,7 +14327,7 @@
 "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750"
 },
 "simplify:biomarin:94646868-eec3-4ebb-96ab-f7d0410181da": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "BioMarin",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -15179,7 +15197,7 @@
 "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Boeing-Engineering---Technology-Innovation-Graduate-Researcher-Program--Software-Engineering-Artificial-Intelligence-Intern_JR2026523687"
 },
 "simplify:bombardier:474935b8-5590-43d8-97af-6de0bdbec297": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Bombardier",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -15197,7 +15215,7 @@
 "url": "https://jobs.bombardier.com/job/Wichita-Software-Engineering-Intern-(Year-round)-KS-67209/1459029933/?ats=successfactors"
 },
 "simplify:bombardier:c5bcaff5-1302-4347-b789-f3393583e183": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Bombardier",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -21602,7 +21620,7 @@
 "url": "https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/49276"
 },
 "simplify:city of greeley:0a607131-011d-4e84-a812-c3f3428f765f": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "City of Greeley",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -21872,7 +21890,7 @@
 "url": "https://careers.consumersenergy.com/job/MULTIPLE-LOCATIONS-InternCo-Op-Learning-&-Development-(Data-Visualization)-MI/1441130200/?ats=successfactors"
 },
 "simplify:cnx resources:ea3276d3-f792-4e5b-8b8b-74aeba4f0842": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "CNX Resources",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -22413,7 +22431,7 @@
 "url": "https://jobs.lever.co/cfsenergy/912d6878-25dd-4bdc-8df8-8f7002999619/apply"
 },
 "simplify:commonwealth of massachusetts:41c6050c-2983-41d4-96ce-856156d0e766": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Commonwealth of Massachusetts",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -23650,7 +23668,7 @@
 "url": "https://corteva.wd5.myworkdayjobs.com/corteva/job/Indianapolis-Indiana-United-States/Agentic-AI-Engineer-Intern_248210W"
 },
 "simplify:coserv:b8a54b88-9910-4166-a059-feed9edfad49": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "CoServ",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -23938,7 +23956,7 @@
 "url": "https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11013"
 },
 "simplify:costco:4d8f9571-33af-425a-ac56-a181f57096b6": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Costco",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -29824,7 +29842,9 @@
 "url": "https://apply.workable.com/evolv-technology/j/164E81E772/apply"
 },
 "simplify:ewing marion kauffman foundation:acf497fd-44ef-4349-8cc0-1d3ff4d3825d": {
+"checked": "2026-12-22",
 "company": "Ewing Marion Kauffman Foundation",
+"deadline": null,
 "first_seen": "2026-12-15",
 "first_seen_ts": 1797301438.1324883,
 "flags": [],
@@ -29834,6 +29854,7 @@
 "Kansas City, MO"
 ],
 "posted_ts": 1797206400,
+"rolling": false,
 "src": "simplify",
 "title": "Data & AI Analyst Intern",
 "url": "https://kauffman.wd1.myworkdayjobs.com/External/job/Headquarters/Data---AI-Analyst-Intern_R215"
@@ -30330,7 +30351,7 @@
 "url": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Reston-VA/Campus---Technology-Program-Intern_JR2810"
 },
 "simplify:farm credit bank of texas:0675d97c-b26c-431e-bdde-defc83f8f5d2": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Farm Credit Bank of Texas",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -31219,7 +31240,7 @@
 "url": "https://fnbcorp.wd501.myworkdayjobs.com/FNBCORP/job/Pittsburgh-PA/Summer-2027-Retail-Administration-Analytics-Intern_2026-02039"
 },
 "simplify:first national bank:acaafa81-6155-4e77-8d56-dc8aac3847d6": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "First National Bank",
 "deadline": null,
 "first_seen": "2026-09-28",
@@ -31473,7 +31494,7 @@
 "url": "https://firstnational.wd12.myworkdayjobs.com/fnbocareers/job/Omaha---FN-Tower/Summer-2027---Technology-Intern_R-20261653"
 },
 "simplify:foot locker:10c74ba9-2e7e-4c4c-8be0-02b62e984bcf": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Foot Locker",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -31491,7 +31512,7 @@
 "url": "https://careers.footlocker.com/jobs/76327?icims=1&lang=en-us"
 },
 "simplify:foot locker:1d5f5092-a907-48f6-9191-02de6cf96e5d": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Foot Locker",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -31509,7 +31530,7 @@
 "url": "https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us"
 },
 "simplify:foot locker:f1a3df70-4295-4283-9d7a-8dfcf541f0b5": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Foot Locker",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -34224,7 +34245,7 @@
 "url": "https://careers-gdms.icims.com/jobs/75971/job?mobile=true&needsRedirect=false"
 },
 "simplify:general dynamics mission systems:165e9fb7-c7e4-415b-9a02-b8e47102f235": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "General Dynamics Mission Systems",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -35106,7 +35127,7 @@
 "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575"
 },
 "simplify:general motors:91251409-4b30-4f80-a849-57426b7a2c9c": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "General Motors",
 "deadline": null,
 "first_seen": "2026-10-09",
@@ -35142,7 +35163,7 @@
 "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Autonomous-Driving-Software-Engineer--Bachelor-s---Master-s-_JR-202622064"
 },
 "simplify:general motors:93b4a798-697c-42d2-a104-cda1bb152b83": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "General Motors",
 "deadline": "2027-01-04",
 "first_seen": "2026-10-03",
@@ -37168,7 +37189,7 @@
 "url": "https://guardianlife.wd5.myworkdayjobs.com/guardian-life-careers/job/New-York/XMLNAME-2027-Guardian-Summer-Intern--Digital---Technology---Data-Engineering_R000110202"
 },
 "simplify:guardify:7639233c-2a1c-48d6-a81e-6e1c91a5253b": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Guardify",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -37786,7 +37807,7 @@
 "url": "https://careers-here.icims.com/jobs/83731/job?mobile=true&needsRedirect=false"
 },
 "simplify:here technologies:f205314c-8132-4e1f-9ede-049da67436f8": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "HERE Technologies",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -37976,7 +37997,7 @@
 "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/San-Jose-California-United-States-of-America/Cloud-Developer-Intern_1214950"
 },
 "simplify:hewlett packard enterprise:69d6ccc7-ad4b-42d6-ad99-56d14805e531": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Hewlett Packard Enterprise",
 "deadline": null,
 "first_seen": "2026-10-06",
@@ -38183,7 +38204,7 @@
 "url": "https://careers.hfsinclair.com/job/Dallas-Reporting-&-Analytics-Intern-TX-75219/1430067400/?ats=successfactors"
 },
 "simplify:hiarc:104cf78a-8e73-4acf-a6c7-102dc284d3db": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "HiArc",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -39778,7 +39799,7 @@
 "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119494"
 },
 "simplify:hoyoverse:3fb26f07-010e-4bee-a7c3-f7ffe02b8fe3": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "HoYoverse",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -41364,7 +41385,7 @@
 "url": "https://job-boards.greenhouse.io/iex-interns/jobs/8210998"
 },
 "simplify:illinois housing development authority:6634e5c1-fa2e-4c1e-a289-425c2da54669": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Illinois Housing Development Authority",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -42522,7 +42543,7 @@
 "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/AI-Solution-Architect-Graduate-Intern_JR0287530"
 },
 "simplify:interactive brokers:6ac6ac76-4b36-4c96-a094-9c4b9a9d9bb7": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Interactive Brokers",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -42540,7 +42561,7 @@
 "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2135"
 },
 "simplify:interactive brokers:ffb89946-a69b-44d2-9a2e-70a20c4af016": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Interactive Brokers",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -44872,7 +44893,7 @@
 "url": "https://careers.jhuapl.edu/jobs/59784?icims=1"
 },
 "simplify:johns hopkins applied physics laboratory:0a5bde00-d285-4715-81c4-e742164158aa": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Johns Hopkins Applied Physics Laboratory",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -45840,7 +45861,7 @@
 "url": "https://jsx.wd503.myworkdayjobs.com/JSX_Careers/job/Dallas-Headquarters/Commercial-Intern_R-100729"
 },
 "simplify:judi health:5e81a85a-92fb-4a58-8c19-201f3218a793": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Judi Health",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -48589,7 +48610,7 @@
 "url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Remote_United-States/Intern---Financial-Analytics---Technology_2630761"
 },
 "simplify:lactalis:b62054bb-d54a-4c86-aa85-7ba825641c48": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Lactalis",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -48625,7 +48646,7 @@
 "url": "https://jobs.ashbyhq.com/laminar-jobs/b8bf92af-a213-4f50-a22c-4a2413c4ab87/application?embed=true"
 },
 "simplify:landmark credit union:c1f2a906-b157-4430-a8b2-6f744c7e5059": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Landmark Credit Union",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -48643,7 +48664,7 @@
 "url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382"
 },
 "simplify:lands' end:245eb5c5-6cf1-41d3-a119-bf68736a8883": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Lands' End",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -48949,7 +48970,7 @@
 "url": "https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1"
 },
 "simplify:legence:7135478b-7b4d-4917-add7-7092fdbdd059": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Legence",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -50294,7 +50315,7 @@
 "url": "https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Lowes-Charlotte-Technology-Hub-3505/Software-Engineer---Undergrad-Internship---Summer-2027_JR-02623576"
 },
 "simplify:lowe's:6ef197b4-1ae6-4a42-a81e-80e6283959fd": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Lowe's",
 "deadline": null,
 "first_seen": "2026-10-08",
@@ -51319,7 +51340,7 @@
 "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Milwaukee-WI/Data-Engineering-Intern-OR-Student-Co-Op_JR0000037453-1"
 },
 "simplify:marmon holdings:121cb70d-ed8d-4cdc-a57b-2169a6b814bc": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Marmon Holdings",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -51337,7 +51358,7 @@
 "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Hartselle-AL/Data-Scientist-Intern_JR0000047387"
 },
 "simplify:marmon holdings:2d3bc366-3d90-4883-b140-eb315b1d2186": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Marmon Holdings",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -51409,7 +51430,7 @@
 "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1"
 },
 "simplify:marmon holdings:ccd409c8-bde0-4f95-9027-e15f55ea8e47": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Marmon Holdings",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -52243,7 +52264,7 @@
 "url": "https://careers.medpace.com/jobs/13558?icims=1&lang=en-us"
 },
 "simplify:medpace:40527535-5926-4b27-b543-bc2d6a7f468b": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Medpace",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -54940,7 +54961,7 @@
 "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/omtWAfw5?nl=1&nl=1&fr=false"
 },
 "simplify:metropolitan transportation authority:ceac94ba-0df2-496e-ad3c-b3d76650ae87": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Metropolitan Transportation Authority",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -55953,7 +55974,7 @@
 "url": "https://job-boards.greenhouse.io/minitab/jobs/8200708003"
 },
 "simplify:mistral ai:a5968f64-0370-4af4-bd95-bf605c8acdb7": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Mistral AI",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -58451,7 +58472,7 @@
 "url": "https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1/application?embed=true"
 },
 "simplify:netjets:34ff10fd-2e06-4f7c-8ed9-41ee2bc9966b": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "NetJets",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -58469,7 +58490,7 @@
 "url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors"
 },
 "simplify:netjets:7ed400ec-9d78-440b-98cb-adab10610cdf": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "NetJets",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -63106,7 +63127,7 @@
 "url": "https://careers.na.panasonic.com/jobs/50772?icims=1"
 },
 "simplify:panasonic holdings:f318c7ae-005b-4286-a465-f34c659dde23": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Panasonic Holdings",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -63307,7 +63328,7 @@
 "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/AI-ML-Engineering-Intern-Summer-2027_R188194"
 },
 "simplify:parsons:64994a10-7a52-4808-b7b9-40c15e254d93": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Parsons",
 "deadline": null,
 "first_seen": "2026-10-09",
@@ -65946,7 +65967,7 @@
 "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527158"
 },
 "simplify:propio language services:7643efaa-b9a2-446e-aadd-0ba933290fe5": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Propio Language Services",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -65964,7 +65985,7 @@
 "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4587542"
 },
 "simplify:propio language services:a84e8cb5-1171-45e8-a133-8323d1f26d4c": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Propio Language Services",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -67600,7 +67621,7 @@
 "url": "https://realtyincome.wd108.myworkdayjobs.com/realty_income_careers/job/San-Diego-California/Technology-Intern---Multiple-Opportunities_R-100339"
 },
 "simplify:red bull:69b3138b-10dd-42af-92ec-ce6a76f52cae": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Red Bull",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -68521,7 +68542,7 @@
 "url": "https://job-boards.greenhouse.io/rfsmart/jobs/5407206008"
 },
 "simplify:rfa engineering:e3b4edb3-1567-41cb-a6a5-4eef063bf850": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "RFA Engineering",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -75867,7 +75888,7 @@
 "url": "https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680"
 },
 "simplify:siemens:1240b9a1-b20a-474c-93b3-bc805dd50529": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Siemens",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -76305,7 +76326,7 @@
 "url": "https://jobs.jobvite.com/sikichcareers/job/oGOPAfwD?nl=1&nl=1&fr=false"
 },
 "simplify:silna health:87e38f04-df38-4ddd-85d6-829828cda7fa": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Silna Health",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -76503,7 +76524,7 @@
 "url": "https://jobs.ashbyhq.com/skyband%20systems/1e68c6d9-c810-418d-9171-f2a23f013d06/application?embed=true"
 },
 "simplify:skydio:1bacc6db-04d9-47aa-a2ed-bfaf28da58af": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Skydio",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -78457,7 +78478,7 @@
 "url": "https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=dffb5d69-1f21-45e3-8929-c8a4746e349a"
 },
 "simplify:starkey:f4094e96-b8f9-4b75-8e74-29f2a8c38657": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Starkey",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -81178,7 +81199,7 @@
 "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009"
 },
 "simplify:tahoe therapeutics:967005eb-f830-4e31-9967-34d42c0c806e": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Tahoe Therapeutics",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -81501,7 +81522,7 @@
 "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36194-2"
 },
 "simplify:teledyne:5af13882-4022-4a51-8828-29a2ff89a39c": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Teledyne",
 "deadline": null,
 "first_seen": "2026-09-28",
@@ -84020,7 +84041,7 @@
 "url": "https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21155"
 },
 "simplify:the state bar of california:c9e50930-7db7-4d2e-aa11-1c5d5fe2ef56": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "The State Bar of California",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -84363,7 +84384,7 @@
 "url": "https://tiaa.wd1.myworkdayjobs.com/Search/job/Charlotte-NC-USA/XMLNAME-2027-Early-Talent-Internship--TIAA-Enterprise-Analytics_R261000118-2"
 },
 "simplify:tiffany & co.:2074752d-1b8d-48fd-ad70-5c0f295423ea": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Tiffany & Co.",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -84417,7 +84438,7 @@
 "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207"
 },
 "simplify:tiffany & co.:fc810922-6caa-48e5-9bce-2f5b97ac7053": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Tiffany & Co.",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -86612,7 +86633,7 @@
 "url": "https://tel.wd3.myworkdayjobs.com/tel-careers/job/Chaska/Software-Engineer-2027-Summer-Intern_R26-01573"
 },
 "simplify:toll brothers:84b77d7a-10d6-45f0-bbf6-f0203ccf011d": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Toll Brothers",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -86630,7 +86651,7 @@
 "url": "https://jobs-tollbrothers.icims.com/jobs/26869/job?mobile=true&needsRedirect=false"
 },
 "simplify:toll brothers:8e24bae5-f4f5-45b7-9318-69c3198cdc85": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Toll Brothers",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -86720,7 +86741,7 @@
 "url": "https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19763"
 },
 "simplify:touro university:a1ae64d8-da16-4b6d-baf0-6b7f4969aab6": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Touro University",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -88155,7 +88176,7 @@
 "first_seen_ts": 1790812543.9791486,
 "flags": [],
 "key": "tyler technologies|software development intern summer 2027",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Yarmouth, ME",
 "Orono, ME",
@@ -89425,7 +89446,7 @@
 "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Application-Development--PA-_182757"
 },
 "simplify:vanguard:7221b5ee-e8cc-4524-8eaa-271123e68f19": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Vanguard",
 "deadline": null,
 "first_seen": "2026-10-03",
@@ -91821,7 +91842,7 @@
 "url": "https://jobs.ashbyhq.com/warp-sciences/addb09af-18ab-4aa1-a7b5-861f8485e9a9/application?embed=true"
 },
 "simplify:warp sciences:c59e33ea-a3c4-40e6-837a-f97c5ace7bd2": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Warp Sciences",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -93963,7 +93984,7 @@
 "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764"
 },
 "simplify:whisker:78d9e657-2b31-4bd4-8979-c81a3f30000f": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Whisker",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -94467,7 +94488,7 @@
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99829"
 },
 "simplify:wsp:1413bde4-80fe-442c-b37e-eaf80c3b797e": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "WSP",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -94503,7 +94524,7 @@
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27043"
 },
 "simplify:wsp:ca626a98-542b-4241-9acc-57ca4397e66c": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "WSP",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -94521,7 +94542,7 @@
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-28698"
 },
 "simplify:wsp:ef6d12da-5c94-4dc2-b452-955fce887ee0": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "WSP",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -94539,7 +94560,7 @@
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-29952"
 },
 "simplify:wsp:f28407d6-37e5-4b06-a576-4fa678c7f7d1": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "WSP",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -95140,7 +95161,7 @@
 "url": "https://jobs.ashbyhq.com/xterra%20ai/bc481f5a-3365-4048-8533-0c7728db512b/application?embed=true"
 },
 "simplify:york space systems:03f0c2fd-48e2-4db7-b47d-cb2a450e4868": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "York Space Systems",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -95158,7 +95179,7 @@
 "url": "https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/4902"
 },
 "simplify:york space systems:248b8658-79c4-46ef-9956-986bdac990f3": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "York Space Systems",
 "deadline": null,
 "first_seen": "2026-12-15",
