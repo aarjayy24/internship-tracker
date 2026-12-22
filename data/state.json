@@ -1,12 +1,11 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 57,
-"greenhouse:xai": 56,
-"microsoft": 1,
-"workday:adobe": 7,
-"workday:intel": 9,
-"workday:nvidia": 7
+"ashby:cursor": 58,
+"greenhouse:xai": 57,
+"workday:adobe": 8,
+"workday:intel": 10,
+"workday:nvidia": 8
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -2773,6 +2772,24 @@
 "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
 "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008"
 },
+"greenhouse:waymo:8508232": {
+"checked": "2026-12-22",
+"company": "Waymo",
+"deadline": null,
+"first_seen": "2026-12-22",
+"first_seen_ts": 1797978393.8872786,
+"flags": [],
+"key": "waymo|2027 summer intern ms phd machine learning intern",
+"last_seen": "2026-12-22",
+"locations": [
+"Mountain View, California"
+],
+"posted_ts": 1797967598.0,
+"rolling": false,
+"src": "greenhouse:waymo",
+"title": "2027 Summer Intern,  MS/PhD, Machine Learning Intern",
+"url": "https://careers.withwaymo.com/jobs?gh_jid=8508232"
+},
 "greenhouse:xai:5255111007": {
 "checked": "2026-11-27",
 "company": "xAI",
@@ -4751,6 +4768,24 @@
 "title": "AI/ML Computational Scientist Intern",
 "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863"
 },
+"simplify:accuweather:a1e9501a-dc7e-4cf2-a7d7-d83fffc44608": {
+"checked": "2026-12-22",
+"company": "AccuWeather",
+"deadline": null,
+"first_seen": "2026-12-22",
+"first_seen_ts": 1797978393.8919694,
+"flags": [],
+"key": "accuweather|forecasting intern",
+"last_seen": "2026-12-22",
+"locations": [
+"Wichita, KS"
+],
+"posted_ts": 1797967672,
+"rolling": false,
+"src": "simplify",
+"title": "Forecasting Intern",
+"url": "https://job-boards.greenhouse.io/accuweather/jobs/8509792"
+},
 "simplify:ace hardware:bff9a492-ed06-4a94-8f0d-75a782dcefd8": {
 "checked": "2026-10-28",
 "company": "Ace Hardware",
@@ -5214,6 +5249,21 @@
 "title": "Autonomy & Robotics Engineer Intern",
 "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8556"
 },
+"simplify:aerovironment:27490a2c-75f8-4995-a05f-f8fb7ef98e9a": {
+"company": "AeroVironment",
+"first_seen": "2026-12-22",
+"first_seen_ts": 1797978393.8919833,
+"flags": [],
+"key": "aerovironment|software engineering intern underwater robotics",
+"last_seen": "2026-12-22",
+"locations": [
+"Pottstown, PA"
+],
+"posted_ts": 1797897600,
+"src": "simplify",
+"title": "Software Engineering Intern - Underwater Robotics",
+"url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626"
+},
 "simplify:aerovironment:34237b64-67e9-4cd9-be04-b033bc4dfe90": {
 "checked": "2026-12-15",
 "company": "AeroVironment",
@@ -5328,7 +5378,7 @@
 "first_seen_ts": 1790573041.9953258,
 "flags": [],
 "key": "aerovironment|autonomy robotics engineer intern",
-"last_seen": "2026-10-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Moorpark, CA"
 ],
@@ -5386,6 +5436,21 @@
 "src": "simplify",
 "title": "Software Engineer Intern",
 "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Software-Engineering-Intern_8611"
+},
+"simplify:aerovironment:f82a9f29-9d04-4082-8584-c886e1f91265": {
+"company": "AeroVironment",
+"first_seen": "2026-12-22",
+"first_seen_ts": 1797978393.8919802,
+"flags": [],
+"key": "aerovironment|software engineer intern",
+"last_seen": "2026-12-22",
+"locations": [
+"Simi Valley, CA"
+],
+"posted_ts": 1797897600,
+"src": "simplify",
+"title": "Software Engineer Intern",
+"url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620"
 },
 "simplify:aes:77dcf2a7-167d-441e-87cb-ad11e7f55bba": {
 "checked": "2026-11-03",
@@ -14317,7 +14382,7 @@
 "first_seen_ts": 1797632998.961314,
 "flags": [],
 "key": "biogen|real world data analytics intern",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-22",
 "locations": [
 "Remote in USA"
 ],
@@ -23125,6 +23190,24 @@
 "src": "simplify",
 "title": "Software Engineer Intern",
 "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335"
+},
+"simplify:copart:b7365614-9857-472e-b53b-657eaf52dbe3": {
+"checked": "2026-12-22",
+"company": "Copart",
+"deadline": null,
+"first_seen": "2026-12-22",
+"first_seen_ts": 1797978393.891973,
+"flags": [],
+"key": "copart|strategic analyst intern",
+"last_seen": "2026-12-22",
+"locations": [
+"Dallas, TX"
+],
+"posted_ts": 1797897600,
+"rolling": false,
+"src": "simplify",
+"title": "Strategic Analyst Intern",
+"url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446"
 },
 "simplify:copart:c0e32206-7044-4342-9623-9b10a5010afe": {
 "checked": "2026-12-18",
@@ -33518,7 +33601,7 @@
 "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Multimodal-AI---Lab-Automation_202612-130830"
 },
 "simplify:genentech:d72ef854-5d8a-4205-a93f-da37847c5782": {
-"checked": "2026-12-15",
+"checked": "2026-12-22",
 "company": "Genentech",
 "deadline": "2026-12-28",
 "first_seen": "2026-12-15",
@@ -37656,7 +37739,7 @@
 "first_seen_ts": 1790573041.9929292,
 "flags": [],
 "key": "hd supply|artificial intelligence and data science intern artificial intelligence data science",
-"last_seen": "2026-10-05",
+"last_seen": "2026-12-22",
 "locations": [
 "Atlanta, GA"
 ],
@@ -41532,6 +41615,24 @@
 "title": "Software Engineer Intern",
 "url": "https://itw.wd5.myworkdayjobs.com/external/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356"
 },
+"simplify:illinois tool works:89284ad4-64a5-4511-8de6-b7f81fabba79": {
+"checked": "2026-12-22",
+"company": "Illinois Tool Works",
+"deadline": null,
+"first_seen": "2026-12-22",
+"first_seen_ts": 1797978393.8919454,
+"flags": [],
+"key": "illinois tool works|software development intern",
+"last_seen": "2026-12-22",
+"locations": [
+"Florida"
+],
+"posted_ts": 1797966686,
+"rolling": false,
+"src": "simplify",
+"title": "Software Development Intern",
+"url": "https://careers.itw.com/global/en/job/JR11781"
+},
 "simplify:illinois tool works:94a72a59-20ae-4fcc-a654-f08453eb1a00": {
 "checked": "2026-12-17",
 "company": "Illinois Tool Works",
@@ -41585,6 +41686,37 @@
 "src": "simplify",
 "title": "Software Engineer Intern - Application Software",
 "url": "https://careers.itw.com/global/en/job/JR10491"
+},
+"simplify:illinois tool works:c383e0a7-a677-4277-bae2-f8c9e484b5ec": {
+"company": "Illinois Tool Works",
+"first_seen": "2026-12-22",
+"first_seen_ts": 1797978393.8919668,
+"flags": [],
+"key": "illinois tool works|software development intern",
+"last_seen": "2026-12-22",
+"locations": [
+"Pennsylvania",
+"Delaware",
+"Washington, DC",
+"Vermont",
+"Connecticut",
+"Florida",
+"New Hampshire",
+"South Carolina",
+"Georgia",
+"Virginia",
+"Rhode Island",
+"NYC",
+"Maryland",
+"Massachusetts",
+"North Carolina",
+"New Jersey",
+"Louisiana"
+],
+"posted_ts": 1797897600,
+"src": "simplify",
+"title": "Software Development Intern",
+"url": "https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781"
 },
 "simplify:illumio:5bd02a56-3f5c-4870-94a4-f361d51200c9": {
 "checked": "2026-12-17",
@@ -49149,6 +49281,21 @@
 "src": "simplify",
 "title": "Data Engineer Intern",
 "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00195576"
+},
+"simplify:leidos:24fb4ac0-dc76-485b-8995-3655af4dd6e2": {
+"company": "Leidos",
+"first_seen": "2026-12-22",
+"first_seen_ts": 1797978393.8919523,
+"flags": [],
+"key": "leidos|ai automation development intern assessment authorization",
+"last_seen": "2026-12-22",
+"locations": [
+"Remote in USA"
+],
+"posted_ts": 1797897600,
+"src": "simplify",
+"title": "AI/Automation Development Intern - Assessment & Authorization",
+"url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781"
 },
 "simplify:leidos:343cb6b0-d922-492a-a64f-cc6b1d26b6d0": {
 "checked": "2026-12-06",
@@ -68689,6 +68836,21 @@
 "title": "AI and Automation Intern",
 "url": "https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081"
 },
+"simplify:rio tinto:9818149e-4c13-4685-a7db-a5bb956076bf": {
+"company": "Rio Tinto",
+"first_seen": "2026-12-22",
+"first_seen_ts": 1797978393.8919601,
+"flags": [],
+"key": "rio tinto|data engineer intern",
+"last_seen": "2026-12-22",
+"locations": [
+"Superior, AZ"
+],
+"posted_ts": 1797897600,
+"src": "simplify",
+"title": "Data Engineer Intern",
+"url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032"
+},
 "simplify:riot games:106335e4-8b55-4297-a586-7b5a6c2cde1c": {
 "checked": "2026-12-20",
 "company": "Riot Games",
@@ -69470,6 +69632,21 @@
 "src": "simplify",
 "title": "Digital Pathology Intern",
 "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern--Digital-Pathology_202611-130718"
+},
+"simplify:roche:78fb45a7-77bb-489d-bec1-0423bd729932": {
+"company": "Roche",
+"first_seen": "2026-12-22",
+"first_seen_ts": 1797978393.8919566,
+"flags": [],
+"key": "roche|north america data support intern",
+"last_seen": "2026-12-22",
+"locations": [
+"Branchburg, NJ"
+],
+"posted_ts": 1797897600,
+"src": "simplify",
+"title": "North America Data Support Intern",
+"url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848"
 },
 "simplify:roche:cdbf022a-351c-415b-9363-c101fb564977": {
 "company": "Roche",
@@ -81525,6 +81702,23 @@
 "title": "Graduate Leadership Program Commercial Banking Intern",
 "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/US-Graduate-Leadership-Program--Commercial-Banking_R_1508612"
 },
+"simplify:td synnex:519dc640-aa79-40bf-9493-b8933be99d27": {
+"company": "TD Synnex",
+"first_seen": "2026-12-22",
+"first_seen_ts": 1797978393.8919766,
+"flags": [],
+"key": "td synnex|ai pioneer internship",
+"last_seen": "2026-12-22",
+"locations": [
+"Greenville, SC",
+"Gilbert, AZ",
+"Clearwater, FL"
+],
+"posted_ts": 1797897600,
+"src": "simplify",
+"title": "AI Pioneer Internship",
+"url": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324"
+},
 "simplify:te connectivity:8aff9184-5cc8-4994-994f-c6d82b5cb3cb": {
 "checked": "2026-12-06",
 "company": "TE Connectivity",
@@ -92024,6 +92218,24 @@
 "src": "simplify",
 "title": "Intern",
 "url": "https://careers.withwaymo.com/jobs?gh_jid=8174099"
+},
+"simplify:waymo:1194b3b5-4292-4617-8107-f1f47667c442": {
+"checked": "2026-12-22",
+"company": "Waymo",
+"deadline": null,
+"first_seen": "2026-12-22",
+"first_seen_ts": 1797978393.8919632,
+"flags": [],
+"key": "waymo|machine learning intern",
+"last_seen": "2026-12-22",
+"locations": [
+"Mountain View, CA"
+],
+"posted_ts": 1797967598,
+"rolling": false,
+"src": "simplify",
+"title": "Machine Learning Intern",
+"url": "https://careers.withwaymo.com/jobs?gh_jid=8508232"
 },
 "simplify:waymo:19c7b543-2d89-4211-ad23-5362ec281971": {
 "checked": "2026-11-10",
