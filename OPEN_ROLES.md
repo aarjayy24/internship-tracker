@@ -1,6 +1,6 @@
 # Open Summer 2027 internships matching your filters
 
-Updated 2026-12-23 · 2231 roles · 128 with a stated deadline · 86 rolling
+Updated 2026-12-23 · 2244 roles · 131 with a stated deadline · 87 rolling
 
 **Apply by:** the posting's stated deadline · _rolling_ = reviewed as applications arrive, apply early · _—_ = no deadline stated (most big-tech internships), treat as rolling.
 
@@ -60,8 +60,8 @@ Updated 2026-12-23 · 2231 roles · 128 with a stated deadline · 86 rolling
 | Jan 1 (9d) | Microsoft | [Research Intern - Algorithms Group - Generative Modeling](https://apply.careers.microsoft.com/careers/job/1970393557043740) | Redmond, WA |
 | Jan 1 (9d) | Robinhood | [Software Engineer Intern - iOS](https://boards.greenhouse.io/robinhood/jobs/8417735) | Menlo Park, CA |
 | Jan 1 (9d) | S&P Global | [Summer Intern - Index Design](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2) | Dallas, TX |
-| Jan 1 (9d) | Western Governors University | [Software Product Intern](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378) | Salt Lake City, UT |
 | Jan 1 (9d) | SPS Commerce | [Software Engineer Intern](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) | Minneapolis, MN |
+| Jan 1 (9d) | Western Governors University | [Software Product Intern](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378) | Salt Lake City, UT |
 | Jan 3 (11d) | General Motors | [AI Acceleration Engineering Intern](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048) | Warren, MI |
 | Jan 4 (12d) | ASML | [Diagnostics and Data Intelligence Intern - Diagnostics and Data Intelligence](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195) | Austin, TX |
 | Jan 4 (12d) | Genentech | [Summer Intern - Structure & Simulation, AIDD](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Structure---Simulation--AIDD-_202612-131333) | South SF |
@@ -330,21 +330,33 @@ Updated 2026-12-23 · 2231 roles · 128 with a stated deadline · 86 rolling
 | NVIDIA | [NVIDIA 2027 Internships: Software Engineering](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 | NVIDIA | [NVIDIA 2027 Internships: Deep Learning](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 
-## Everyone else (1976)
+## Everyone else (1989)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
+| Penta Group | [Media Intelligence Intern](https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a/apply) | Remote in USA | — | 2026-12-23 |  |
+| INTERA | [Environmental Science Intern - Data Management & Technology](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187) | Richland, WA | — | 2026-12-23 |  |
+| Port Authority NY NJ | [Roadside Tolling and Data Analytics Intern](https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false) | NYC | — | 2026-12-23 |  |
+| NetApp | [AI Intern](https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/?ats=successfactors) | San Jose, CA | — | 2026-12-23 |  |
+| Samsung Research America | [Research Intern - Agentic Browser Research Engineer](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002) | Mountain View, CA | — | 2026-12-23 |  |
+| Engelhart | [Quantitative Research Intern](https://job-boards.greenhouse.io/engelhart/jobs/8267059) | Houston, TX | — | 2026-12-23 |  |
+| Qube Research & Technologies | [Quantitative Research Intern](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) | Houston, TX | rolling | 2026-12-23 |  |
 | CACI | [Configuration Control/Data Management Co-op - Spring & Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005) | Danbury, CT | — | 2026-12-23 |  |
 | United Educators | [Data Engineer Intern](https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007) | Bethesda, MD | — | 2026-12-23 |  |
 | QuEra Computing | [Applied AI Engineer Intern](https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008) | Boston, MA | — | 2026-12-23 |  |
 | SPS Commerce | [Software Engineer Intern](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) | Minneapolis, MN | Jan 1 (9d) | 2026-12-23 |  |
+| Viavi Solutions | [Software Engineering Co-op](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457) | Bothell, WA | — | 2026-12-23 |  |
+| Neurocrine Biosciences | [Omnichannel Analytics Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582) | San Diego, CA | — | 2026-12-23 |  |
+| Neurocrine Biosciences | [R&D IT Analyst & Applied AI Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599) | San Diego, CA | — | 2026-12-23 |  |
+| Neurocrine Biosciences | [Clinical Solutions Data Engineering Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597) | San Diego, CA | — | 2026-12-23 |  |
+| Motorola Solutions | [Data Scientist Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914) | Schaumburg, IL | — | 2026-12-23 |  |
 | Synopsys | [Agentic AI for Digital Implementation Intern](https://synopsys.avature.net/careers/JobDetail/20153) | Sunnyvale, CA | — | 2026-12-23 |  |
 | Synopsys | [AI Intern](https://synopsys.avature.net/careers/JobDetail/20168) | Sunnyvale, CA | — | 2026-12-23 |  |
 | Infleqtion | [Quantum Software Intern](https://apply.workable.com/infleqtion/j/EB77DE8198/apply) | Chicago, IL | — | 2026-12-23 |  |
 | Port Authority NY NJ | [Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery](https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false) | NYC | — | 2026-12-23 |  |
 | CYLNDR Studios | [Junior Developer Intern](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153) | Durham, NC, NYC | — | 2026-12-23 |  |
 | Amentum | [Software Engineer Intern](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117) | Huntsville, AL | — | 2026-12-23 |  |
-| Bloom Energy | [System Test Engineering Software Intern](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946) | Fremont, CA | — | 2026-12-23 |  |
+| Bloom Energy | [System Test Engineering Software Intern](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946) | Fremont, CA | Feb 1 (40d) | 2026-12-23 |  |
 | Faith Technologies | [Digital Analyst Intern](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Digital-Analyst-Intern_R13511-1) | Menasha, WI | — | 2026-12-23 |  |
 | Faith Technologies | [AI Engineer Intern](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516) | Menasha, WI | — | 2026-12-23 |  |
 | Faith Technologies | [Data Engineering Intern](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513) | Menasha, WI | — | 2026-12-23 |  |
@@ -378,7 +390,7 @@ Updated 2026-12-23 · 2231 roles · 128 with a stated deadline · 86 rolling
 | Copart | [Strategic Analyst Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446) | Dallas, TX | — | 2026-12-22 |  |
 | Illinois Tool Works | [Software Development Intern](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781) | Pennsylvania, Delaware, Washington, DC, Vermont, Connecticut | — | 2026-12-22 |  |
 | Leidos | [AI/Automation Development Intern - Assessment & Authorization](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781) | Remote in USA | — | 2026-12-22 |  |
-| Rio Tinto | [Data Engineer Intern](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032) | Superior, AZ | — | 2026-12-22 |  |
+| Rio Tinto | [Data Engineer Intern](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032) | Superior, AZ | Jan 15 (23d) | 2026-12-22 |  |
 | Roche | [North America Data Support Intern](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848) | Branchburg, NJ | — | 2026-12-22 |  |
 | TD Synnex | [AI Pioneer Internship](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324) | Greenville, SC, Gilbert, AZ, Clearwater, FL | — | 2026-12-22 |  |
 | Bessemer Trust | [Software Engineer Intern](https://myjobs.adp.com/bessemer/job/5001244571500) | Woodbridge Township, NJ | — | 2026-12-22 |  |
@@ -419,7 +431,7 @@ Updated 2026-12-23 · 2231 roles · 128 with a stated deadline · 86 rolling
 | Genentech | [Summer Intern - Structure & Simulation, AIDD](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Structure---Simulation--AIDD-_202612-131333) | South SF | Jan 4 (12d) | 2026-12-21 |  |
 | Genentech | [AI for Drug Discovery Intern - Small Molecule Team](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1) | South SF | Jan 4 (12d) | 2026-12-21 |  |
 | General Dynamics Information Technology | [Data Analytics Associate Intern](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1) | Falls Church, VA | — | 2026-12-21 |  |
-| Insulet | [Product Analytics Intern](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171) | Texas, Florida, Remote in UK, Remote in Mexico, Lisbon, Port | — | 2026-12-21 |  |
+| Insulet | [Product Analytics Intern](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171) | Texas, Florida, Remote in UK, Remote in Mexico, Lisbon, Port | Mar 31 (98d) | 2026-12-21 |  |
 | State Street | [Software Engineer/AI Engineering Technology Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) | Boston, MA, Quincy, MA | Dec 31 (8d) | 2026-12-21 |  |
 | Equipment & Controls | [Data & AI Analytics Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522062) | Lawrence, PA | — | 2026-12-21 |  |
 | Tencent | [Game Research & Development Intern - Engine Research](https://tencent.wd1.myworkdayjobs.com/Lightspeed/job/US-California-Los-Angeles/Game-Research---Development-Intern--Engine-Research_R107344) | LA | — | 2026-12-20 |  |
@@ -1025,6 +1037,7 @@ Updated 2026-12-23 · 2231 roles · 128 with a stated deadline · 86 rolling
 | Coco Robotics | [ML Engineer Intern](https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a/application?embed=true) | LA | — | 2026-12-01 |  |
 | Conning | [Investment Data Analyst Intern](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136) | Hartford, CT | — | 2026-12-01 |  |
 | Dairyland Power Cooperative | [Software Engineer Intern](https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Software-Engineering_JR101118) | La Crosse, WI | — | 2026-12-01 |  |
+| Jonas Software | [Software Engineer Intern](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Software-Engineer---Intern_R55584) | Remote in USA | — | 2026-12-01 |  |
 | KLA | [Engineering AI Analytics for Robotics Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387) | Milpitas, CA | — | 2026-12-01 |  |
 | Netic | [Software Engineer Intern](https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1/application?embed=true) | SF | — | 2026-12-01 |  |
 | RaceTrac | [Software Developer Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044) | Atlanta, GA | — | 2026-12-01 |  |
@@ -2067,7 +2080,7 @@ Updated 2026-12-23 · 2231 roles · 128 with a stated deadline · 86 rolling
 | Universal Health Services | [Software Engineer Intern - Data Analytics](https://jobs.uhsinc.com/jobs/367247?icims=1) | King of Prussia, PA | — | 2026-09-28 |  |
 | TikTok | [Ecosystem Analyst Intern - TikTok LIVE](https://lifeattiktok.com/search/7678985103851407669) | LA | — | 2026-09-28 |  |
 | First National Bank | [Enterprise Data Governance Intern - Data Quality and Governance](https://fnbcorp.wd501.myworkdayjobs.com/FNBCORP/job/Pittsburgh-PA/Summer-2027-Enterprise-Data-Governance-Intern_2026-01835-1) | Pittsburgh, PA | — | 2026-09-28 |  |
-| HD Supply | [Artificial Intelligence and Data Science Intern - Artificial Intelligence & Data Science](https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Graduate-Intern--Artificial-Intelligence---Data-Science---Summer-2027_R26004952) | Atlanta, GA | ~~Oct 5~~ passed, still listed | 2026-09-28 |  |
+| HD Supply | [Artificial Intelligence and Data Science Intern - Artificial Intelligence & Data Science](https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Graduate-Intern--Artificial-Intelligence---Data-Science---Summer-2027_R26004952) | Atlanta, GA | Jan 15 (23d) | 2026-09-28 |  |
 | Southern Star Central Gas Pipeline | [GIS Analyst Intern](https://careers-sscgp.icims.com/jobs/3036/job?mobile=true&needsRedirect=false) | Owensboro, KY | — | 2026-09-28 |  |
 | Kinder Morgan | [Information Technology Intern - Application Development](https://careers.kindermorgan.com/jobs/6032?icims=1) | Houston, TX | — | 2026-09-28 |  |
 | Eulerity | [Backend Developer Intern](https://job-boards.greenhouse.io/eulerity/jobs/4709040006) | NYC | — | 2026-09-28 |  |
