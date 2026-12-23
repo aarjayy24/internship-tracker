@@ -1,8 +1,12 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 60,
-"greenhouse:xai": 59
+"ashby:cursor": 61,
+"greenhouse:xai": 60,
+"microsoft": 1,
+"workday:adobe": 1,
+"workday:intel": 1,
+"workday:nvidia": 1
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -17530,7 +17534,7 @@
 "url": "https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Champaign-IL/Software-Engineering-Intern_JR-051449"
 },
 "simplify:brunswick:5083f980-f378-47f2-9737-61eb9fbeeac0": {
-"checked": "2026-12-15",
+"checked": "2026-12-23",
 "company": "Brunswick",
 "deadline": null,
 "first_seen": "2026-10-15",
@@ -18556,6 +18560,21 @@
 "src": "simplify",
 "title": "Software Development/Engineer Intern",
 "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_332894-1"
+},
+"simplify:caci:7000d1c2-04f0-43d2-937f-4bc88f9e958d": {
+"company": "CACI",
+"first_seen": "2026-12-23",
+"first_seen_ts": 1798043672.874795,
+"flags": [],
+"key": "caci|configuration control data management co op spring summer 2027",
+"last_seen": "2026-12-23",
+"locations": [
+"Danbury, CT"
+],
+"posted_ts": 1798040172,
+"src": "simplify",
+"title": "Configuration Control/Data Management Co-op - Spring & Summer 2027",
+"url": "https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005"
 },
 "simplify:caci:7da58a7a-c917-40b7-8ace-58c86f1c5a19": {
 "checked": "2026-12-18",
@@ -29527,6 +29546,24 @@
 "title": "Midstream Services Intern",
 "url": "https://job-boards.greenhouse.io/eqtcorporation/jobs/5459572008"
 },
+"simplify:eqt corporation:7c27acfa-500e-4243-8cb8-7573204264a0": {
+"checked": "2026-12-23",
+"company": "EQT Corporation",
+"deadline": null,
+"first_seen": "2026-12-23",
+"first_seen_ts": 1798043672.8747568,
+"flags": [],
+"key": "eqt corporation|production services intern",
+"last_seen": "2026-12-23",
+"locations": [
+"Canonsburg, PA"
+],
+"posted_ts": 1790893973,
+"rolling": false,
+"src": "simplify",
+"title": "Production Services Intern",
+"url": "https://job-boards.greenhouse.io/eqtcorporation/jobs/5424754008"
+},
 "simplify:equifax:5d1b7629-e234-4106-9f15-07fca21aa8a3": {
 "checked": "2026-10-14",
 "company": "Equifax",
@@ -30492,7 +30529,9 @@
 "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516"
 },
 "simplify:faith technologies:fe0db99d-61fa-402c-8cf8-e0d2df0d44d3": {
+"checked": "2026-12-23",
 "company": "Faith Technologies",
+"deadline": null,
 "first_seen": "2026-12-23",
 "first_seen_ts": 1797993738.2336035,
 "flags": [],
@@ -30502,6 +30541,7 @@
 "Menasha, WI"
 ],
 "posted_ts": 1797897600,
+"rolling": false,
 "src": "simplify",
 "title": "Data Engineering Intern",
 "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513"
@@ -56315,7 +56355,7 @@
 "first_seen_ts": 1790725517.195215,
 "flags": [],
 "key": "moderna|biometrics intern",
-"last_seen": "2026-10-23",
+"last_seen": "2026-12-23",
 "locations": [
 "Cambridge, MA"
 ],
@@ -67051,6 +67091,24 @@
 "src": "simplify",
 "title": "Technology Intern",
 "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8870423002"
+},
+"simplify:quera computing:a0a02532-ec0f-424b-9525-a75261511079": {
+"checked": "2026-12-23",
+"company": "QuEra Computing",
+"deadline": null,
+"first_seen": "2026-12-23",
+"first_seen_ts": 1798043672.8747885,
+"flags": [],
+"key": "quera computing|applied ai engineer intern",
+"last_seen": "2026-12-23",
+"locations": [
+"Boston, MA"
+],
+"posted_ts": 1798031824,
+"rolling": false,
+"src": "simplify",
+"title": "Applied AI Engineer Intern",
+"url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008"
 },
 "simplify:quest analytics:2d118061-4df0-42b0-bb7c-a4062ea46dd1": {
 "checked": "2026-12-17",
@@ -78531,6 +78589,24 @@
 "title": "Software Engineer Intern",
 "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001398"
 },
+"simplify:sps commerce:858cc8e0-9d59-420c-83fa-7b2401761216": {
+"checked": "2026-12-23",
+"company": "SPS Commerce",
+"deadline": "2027-01-01",
+"first_seen": "2026-12-23",
+"first_seen_ts": 1798043672.8747838,
+"flags": [],
+"key": "sps commerce|software engineer intern",
+"last_seen": "2026-12-23",
+"locations": [
+"Minneapolis, MN"
+],
+"posted_ts": 1797984000,
+"rolling": false,
+"src": "simplify",
+"title": "Software Engineer Intern",
+"url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1"
+},
 "simplify:sps commerce:d06ed8ee-1dcb-4cf2-bdce-6525454cddc4": {
 "checked": "2026-12-18",
 "company": "SPS Commerce",
@@ -82028,6 +82104,21 @@
 "title": "Large Model Algorithm Researcher Intern",
 "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458-1"
 },
+"simplify:tencent:2a67fd79-f2d6-4631-b700-19f70e2cba65": {
+"company": "Tencent",
+"first_seen": "2026-12-23",
+"first_seen_ts": 1798043672.8747685,
+"flags": [],
+"key": "tencent|researcher intern",
+"last_seen": "2026-12-23",
+"locations": [
+"Palo Alto, CA"
+],
+"posted_ts": 1797897600,
+"src": "simplify",
+"title": "Researcher Intern",
+"url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Researcher-Intern_R108545"
+},
 "simplify:tencent:5d7f71ac-5019-4377-9a96-d95b20a6befe": {
 "checked": "2026-12-21",
 "company": "Tencent",
@@ -82063,6 +82154,21 @@
 "src": "simplify",
 "title": "Game Research & Development Intern - Engine Research",
 "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Los-Angeles/Game-Research---Development-Intern--Engine-Research_R107344-1"
+},
+"simplify:tencent:7054a4f7-debc-4bd9-90c1-4aa94588b98f": {
+"company": "Tencent",
+"first_seen": "2026-12-23",
+"first_seen_ts": 1798043672.8747747,
+"flags": [],
+"key": "tencent|researcher intern",
+"last_seen": "2026-12-23",
+"locations": [
+"Palo Alto, CA"
+],
+"posted_ts": 1797897600,
+"src": "simplify",
+"title": "Researcher Intern",
+"url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Researcher-Intern_R108545-1"
 },
 "simplify:tencent:9102f3b7-93b5-45dc-a78f-663455e6e36d": {
 "checked": "2026-12-22",
@@ -88961,6 +89067,24 @@
 "src": "simplify",
 "title": "Software Engineer Intern",
 "url": "https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575421"
+},
+"simplify:united educators:ed86cfbf-d3f7-485a-bdf2-6e86427d28d3": {
+"checked": "2026-12-23",
+"company": "United Educators",
+"deadline": null,
+"first_seen": "2026-12-23",
+"first_seen_ts": 1798043672.8747783,
+"flags": [],
+"key": "united educators|data engineer intern",
+"last_seen": "2026-12-23",
+"locations": [
+"Bethesda, MD"
+],
+"posted_ts": 1798033489,
+"rolling": false,
+"src": "simplify",
+"title": "Data Engineer Intern",
+"url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007"
 },
 "simplify:united imaging healthcare:a7fdcf81-9496-4d4f-9b33-ede81d1e3d72": {
 "checked": "2026-12-22",
