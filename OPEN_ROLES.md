@@ -1,6 +1,6 @@
 # Open Summer 2027 internships matching your filters
 
-Updated 2026-12-24 · 2203 roles · 124 with a stated deadline · 86 rolling
+Updated 2026-12-24 · 2207 roles · 124 with a stated deadline · 86 rolling
 
 **Apply by:** the posting's stated deadline · _rolling_ = reviewed as applications arrive, apply early · _—_ = no deadline stated (most big-tech internships), treat as rolling.
 
@@ -65,12 +65,14 @@ Updated 2026-12-24 · 2203 roles · 124 with a stated deadline · 86 rolling
 | Jan 7 (14d) | Booz Allen | [Systems Engineer Intern - University](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Colorado-Springs-CO/University---2027-Summer-Games-Systems-Engineer-Intern---Colorado-Springs--CO_R0248368) | Colorado Springs, CO |
 | Jan 7 (14d) | Trimble | [AI Developer Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/AI-Developer-Intern_R58195) | Dayton, OH |
 
-## ⭐ Top companies (253)
+## ⭐ Top companies (255)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
-| Adobe | [GTM AI Product Management Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) | San Jose, CA | — | 2026-12-24 |  |
 | Adobe | [GTM AI Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) | San Jose, CA | — | 2026-12-24 |  |
+| Adobe | [GTM AI Product Management Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) | San Jose, CA | — | 2026-12-24 |  |
+| Adobe | [2027 Intern - GTM AI Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) | San Jose | — | 2026-12-24 |  |
+| Adobe | [2027 Intern - GTM AI Product Management Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) | San Jose | — | 2026-12-24 |  |
 | Tesla | [Cell Engineer Intern - Cell Qualification, Fleet Analysis](https://www.tesla.com/careers/search/job/293429) | Palo Alto, CA | — | 2026-12-23 |  |
 | Tesla | [Software Engineer Intern - Integration Tools](https://www.tesla.com/careers/search/job/293543) | Palo Alto, CA | — | 2026-12-22 |  |
 | Microsoft | [Research Intern - MSR AI Interaction and Learning](https://apply.careers.microsoft.com/careers/job/1970393557141753) | Mountain View, CA, US, Redmond, WA, US | rolling | 2026-12-22 |  |
@@ -323,10 +325,12 @@ Updated 2026-12-24 · 2203 roles · 124 with a stated deadline · 86 rolling
 | NVIDIA | [NVIDIA 2027 Internships: Software Engineering](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 | NVIDIA | [NVIDIA 2027 Internships: Deep Learning](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 
-## Everyone else (1950)
+## Everyone else (1952)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
+| Consumers Credit Union | [Enterprise Data Solutions Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec) | Lake Forest, IL | — | 2026-12-24 |  |
+| CLO Virtual Fashion | [R&D Intern](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply) | United States | — | 2026-12-24 |  |
 | Vallourec | [Data Analyst Intern](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b) | Houston, TX | — | 2026-12-24 |  |
 | Cincinnati Financial | [Data Science Intern](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063) | Fairfield, OH | — | 2026-12-24 |  |
 | Metropolitan Transportation Authority | [Ridership Analysis Modeling Intern](https://jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT?nl=1&nl=1&fr=false) | NYC | — | 2026-12-24 |  |
@@ -334,9 +338,9 @@ Updated 2026-12-24 · 2203 roles · 124 with a stated deadline · 86 rolling
 | KIPP DC | [Data Analyst Intern](https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027) | Washington, DC | — | 2026-12-24 |  |
 | OceanX | [Data & AI Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301295004) | NYC | — | 2026-12-24 |  |
 | OceanX | [Ocean Data Applications Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301906004) | NYC | — | 2026-12-24 |  |
-| Weave | [Data Engineer Intern](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?embed=true) | Lehi, UT | — | 2026-12-24 |  |
 | Genentech | [Intern - Multiple Teams](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079) | South SF | — | 2026-12-24 |  |
 | Silna Health | [AI Deployment Analyst Intern](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true) | NYC | — | 2026-12-24 |  |
+| Weave | [Data Engineer Intern](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?embed=true) | Lehi, UT | — | 2026-12-24 |  |
 | Penta Group | [Media Intelligence Intern](https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a/apply) | Remote in USA | — | 2026-12-23 |  |
 | INTERA | [Environmental Science Intern - Data Management & Technology](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187) | Richland, WA | — | 2026-12-23 |  |
 | Port Authority NY NJ | [Roadside Tolling and Data Analytics Intern](https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false) | NYC | — | 2026-12-23 |  |
