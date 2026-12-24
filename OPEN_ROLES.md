@@ -1,6 +1,6 @@
 # Open Summer 2027 internships matching your filters
 
-Updated 2026-12-24 · 2217 roles · 125 with a stated deadline · 86 rolling
+Updated 2026-12-24 · 2230 roles · 125 with a stated deadline · 87 rolling
 
 **Apply by:** the posting's stated deadline · _rolling_ = reviewed as applications arrive, apply early · _—_ = no deadline stated (most big-tech internships), treat as rolling.
 
@@ -326,20 +326,26 @@ Updated 2026-12-24 · 2217 roles · 125 with a stated deadline · 86 rolling
 | NVIDIA | [NVIDIA 2027 Internships: Software Engineering](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 | NVIDIA | [NVIDIA 2027 Internships: Deep Learning](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 
-## Everyone else (1962)
+## Everyone else (1975)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
+| Kaiser Permanente | [Data Analytics Intern](https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655) | Tustin, CA | — | 2026-12-24 |  |
+| Public Service Enterprise Group | [IT Intern - EAPS Integration](https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors) | Newark, NJ | — | 2026-12-24 |  |
+| Evolve Technology | [Applied Scientist Intern - CV & Sensor Fusion](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply) | Waltham, MA | — | 2026-12-24 |  |
+| Summit Credit Union | [Software/Application Engineer Intern](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6) | Cottage Grove, WI | — | 2026-12-24 |  |
+| Summit Credit Union | [Data Analyst Intern](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351) | Cottage Grove, WI | — | 2026-12-24 |  |
 | Consumers Credit Union | [Enterprise Data Solutions Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec) | Lake Forest, IL | — | 2026-12-24 |  |
 | CLO Virtual Fashion | [R&D Intern](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply) | United States | — | 2026-12-24 |  |
-| Guardant Health | [Performance Analytics Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2) | Palo Alto, CA | — | 2026-12-24 |  |
-| Guardant Health | [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1) | Palo Alto, CA | — | 2026-12-24 |  |
-| Guardant Health | [Web Applications Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1) | Palo Alto, CA | — | 2026-12-24 |  |
-| Guardant Health | [Software Engineer Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1) | Palo Alto, CA | — | 2026-12-24 |  |
-| Guardant Health | [Machine Learning Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1) | Palo Alto, CA | — | 2026-12-24 |  |
-| Guardant Health | [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1) | Palo Alto, CA | — | 2026-12-24 |  |
 | Guardant Health | [AI/Data Science Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1) | Palo Alto, CA | — | 2026-12-24 |  |
 | Guardant Health | [Machine Learning Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Machine-Learning-Intern_R-101683-1) | Palo Alto, CA | — | 2026-12-24 |  |
+| Guardant Health | [Machine Learning Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1) | Palo Alto, CA | — | 2026-12-24 |  |
+| Guardant Health | [Software Engineer Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1) | Palo Alto, CA | — | 2026-12-24 |  |
+| Guardant Health | [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1) | Palo Alto, CA | — | 2026-12-24 |  |
+| Guardant Health | [Web Applications Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1) | Palo Alto, CA | — | 2026-12-24 |  |
+| Guardant Health | [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1) | Palo Alto, CA | — | 2026-12-24 |  |
+| Guardant Health | [Performance Analytics Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2) | Palo Alto, CA | — | 2026-12-24 |  |
+| Hewlett Packard Enterprise | [Technology Solutions Intern](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137) | Sunnyvale, CA | — | 2026-12-24 |  |
 | Vallourec | [Data Analyst Intern](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b) | Houston, TX | — | 2026-12-24 |  |
 | Cincinnati Financial | [Data Science Intern](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063) | Fairfield, OH | — | 2026-12-24 |  |
 | Metropolitan Transportation Authority | [Ridership Analysis Modeling Intern](https://jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT?nl=1&nl=1&fr=false) | NYC | — | 2026-12-24 |  |
@@ -350,7 +356,13 @@ Updated 2026-12-24 · 2217 roles · 125 with a stated deadline · 86 rolling
 | Genentech | [Intern - Multiple Teams](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079) | South SF | — | 2026-12-24 |  |
 | Silna Health | [AI Deployment Analyst Intern](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true) | NYC | — | 2026-12-24 |  |
 | Weave | [Data Engineer Intern](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?embed=true) | Lehi, UT | — | 2026-12-24 |  |
+| Sunoco | [Scheduling Intern](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Newtown-Square-Pennsylvania/Intern---Scheduling_JR_2610003874-1) | Newtown Square, PA | — | 2026-12-24 |  |
+| Sunoco | [Data Analytics Intern](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics_JR_2610003384-1) | Dallas, TX | — | 2026-12-24 |  |
+| Sunoco | [Data Analytics Intern](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics---UNB_JR_2610003377-1) | Dallas, TX | — | 2026-12-24 |  |
+| Brooklyn Public Library | [Web Applications Intern - Web Applications](https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438) | Brooklyn, NY | — | 2026-12-24 |  |
 | Shield AI | [Summer Intern - Human Machine Teaming](https://jobs.ashbyhq.com/shield/52dfdcb9-e279-49de-97d0-08b7cc33179e/application?embed=true) | Arlington County, Arlington, VA | — | 2026-12-24 |  |
+| Lithium Americas | [Data Analyst Intern](https://lithiumamericas.wd108.myworkdayjobs.com/External_Careers_SG/job/Reno-Business-Office/Data-Analyst-Intern_JR100113) | Reno, NV | — | 2026-12-24 |  |
+| Lansing Board of Water & Light | [Geographical Information System Intern](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--GIS_JR100506) | Lansing, MI | — | 2026-12-24 |  |
 | Penta Group | [Media Intelligence Intern](https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a/apply) | Remote in USA | — | 2026-12-23 |  |
 | INTERA | [Environmental Science Intern - Data Management & Technology](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187) | Richland, WA | — | 2026-12-23 |  |
 | Port Authority NY NJ | [Roadside Tolling and Data Analytics Intern](https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false) | NYC | — | 2026-12-23 |  |
@@ -1068,6 +1080,7 @@ Updated 2026-12-24 · 2217 roles · 125 with a stated deadline · 86 rolling
 | Servco | [Summer Intern - Digital Solutions](https://servco.wd5.myworkdayjobs.com/Servco_Careers/job/Honolulu/XMLNAME-2027-Summer-Intern---Digital-Solutions_R4075) | Honolulu, HI | — | 2026-11-28 |  |
 | The Toro Company | [Data Science Intern](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932) | Bloomington, MN | — | 2026-11-28 |  |
 | University of Texas at Austin | [Analytics Intern](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Analytics-Intern--Texas-Institute-for-Electronics_R_00050136) | Austin, TX | — | 2026-11-28 |  |
+| ZOLL Medical | [Software Engineer Intern](https://zoll.wd5.myworkdayjobs.com/en-US/ZOLLMedicalCorp/job/Chelmsford-MA/Software-Engineering-Intern_R20923) | Chelmsford, MA | rolling | 2026-11-28 |  |
 | GlobalFoundries | [AI-Enabled Device Modeling Intern](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-Device-Modeling-Intern--Summer-2027-_JR-2604437) | Malta, NY | — | 2026-11-28 |  |
 | GlobalFoundries | [Fab Systems Setup & Routing Intern](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Electrical-Test-Engineering-Intern--Summer-2027-_JR-2604641) | Essex Junction, VT | — | 2026-11-28 |  |
 | The Aerospace Corporation | [Software Systems Engineer and Acquisition Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Systems-Engineer-and-Acquisition-Grad-Intern_R017175) | Chantilly, VA, El Segundo, CA | — | 2026-11-28 |  |
