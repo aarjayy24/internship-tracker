@@ -1,11 +1,11 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 69,
-"greenhouse:xai": 68,
-"workday:adobe": 1,
-"workday:intel": 1,
-"workday:nvidia": 1
+"ashby:cursor": 70,
+"greenhouse:xai": 69,
+"workday:adobe": 2,
+"workday:intel": 2,
+"workday:nvidia": 2
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -10455,7 +10455,7 @@
 "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000160961018"
 },
 "simplify:arizona state university:5055f3a1-8816-4390-a4a1-437461953487": {
-"checked": "2026-12-17",
+"checked": "2026-12-25",
 "company": "Arizona State University",
 "deadline": null,
 "first_seen": "2026-10-27",
@@ -11031,7 +11031,7 @@
 "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship--Imaging-product-engineer_J-00355220"
 },
 "simplify:asml:4a2eb25e-1d4e-4d87-9383-b215c204f25b": {
-"checked": "2026-12-17",
+"checked": "2026-12-25",
 "company": "ASML",
 "deadline": "2027-01-11",
 "first_seen": "2026-12-17",
@@ -11067,7 +11067,7 @@
 "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Data---AI--Controls_J-00357861"
 },
 "simplify:asml:509a5b70-21c3-4e5a-b201-8d49361382bb": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "ASML",
 "deadline": "2027-01-01",
 "first_seen": "2026-12-10",
@@ -14331,7 +14331,7 @@
 "first_seen_ts": 1797909701.4442105,
 "flags": [],
 "key": "bessemer trust|software engineer intern",
-"last_seen": "2026-12-23",
+"last_seen": "2026-12-25",
 "locations": [
 "Woodbridge Township, NJ"
 ],
@@ -14376,6 +14376,24 @@
 "src": "simplify",
 "title": "Software \u2013 Controls & Autonomy Intern",
 "url": "https://job-boards.greenhouse.io/summer2027/jobs/4399941009"
+},
+"simplify:betanxt:1feb8a74-c0fa-45cf-b53e-f6a0ecdef880": {
+"checked": "2026-12-25",
+"company": "BetaNXT",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9943438,
+"flags": [],
+"key": "betanxt|product engineering intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Cary, NC"
+],
+"posted_ts": 1798227165,
+"rolling": false,
+"src": "simplify",
+"title": "Product Engineering Intern",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99"
 },
 "simplify:beumer group:5bf8dfe3-4db3-4a58-bae6-a6583727fe02": {
 "checked": "2026-12-24",
@@ -17281,6 +17299,42 @@
 "src": "simplify",
 "title": "Software Engineer Co-op - Application Development",
 "url": "https://job-boards.greenhouse.io/bracebridgecapital/jobs/4745001005"
+},
+"simplify:brady:473641e3-f187-47b7-82c7-53e219979575": {
+"checked": "2026-12-25",
+"company": "Brady",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938488,
+"flags": [],
+"key": "brady|software development intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Milwaukee, WI"
+],
+"posted_ts": 1798211449,
+"rolling": false,
+"src": "simplify",
+"title": "Software Development Intern",
+"url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242066506"
+},
+"simplify:brady:ea31ed9e-2978-4ecc-8aaf-d04d657e17fb": {
+"checked": "2026-12-25",
+"company": "Brady",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938524,
+"flags": [],
+"key": "brady|software development intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Milwaukee, WI"
+],
+"posted_ts": 1798211448,
+"rolling": false,
+"src": "simplify",
+"title": "Software Development Intern",
+"url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800"
 },
 "simplify:brain co.:3336f385-0b66-4e71-af69-42c243613d83": {
 "checked": "2026-10-31",
@@ -22868,6 +22922,24 @@
 "title": "Data Analyst Intern",
 "url": "https://apply.workable.com/connectprep/j/9F465A2E1A/apply"
 },
+"simplify:connectprep:8699d0b9-b532-4c20-9dc0-341d3a195d4d": {
+"checked": "2026-12-25",
+"company": "ConnectPrep",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940739,
+"flags": [],
+"key": "connectprep|data analyst intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Washington"
+],
+"posted_ts": 1798219808,
+"rolling": false,
+"src": "simplify",
+"title": "Data Analyst Intern",
+"url": "https://apply.workable.com/connectprep/j/620BFD5091/apply"
+},
 "simplify:connectprep:8ea7dfa9-2c59-482d-9584-d63a1fd13505": {
 "checked": "2026-11-23",
 "company": "ConnectPrep",
@@ -23755,7 +23827,7 @@
 "url": "https://corningjobs.corning.com/job/Painted-Post-Data-Analytics-Intern-Summer-2027-NY-14870/1426622100/?ats=successfactors"
 },
 "simplify:corsair:05bd5365-2569-4690-997d-fb4dbed11218": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "Corsair",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -23773,7 +23845,7 @@
 "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067"
 },
 "simplify:corsair:174f070d-2e45-4f7a-8afd-30f8632a481c": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "Corsair",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -23791,7 +23863,7 @@
 "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038"
 },
 "simplify:corsair:1959e6c8-365c-409a-9262-0893c1fb0f49": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "Corsair",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -23809,7 +23881,7 @@
 "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069"
 },
 "simplify:corsair:6a346774-dde3-4a51-a606-f760912c9acf": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "Corsair",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -23827,7 +23899,7 @@
 "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047"
 },
 "simplify:corsair:6e8e85a9-629d-4383-a967-a5e3b0a49d18": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "Corsair",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -23845,7 +23917,7 @@
 "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9062"
 },
 "simplify:corsair:811dc095-3d12-49e5-b74d-393724e1bffe": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "Corsair",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -23863,7 +23935,7 @@
 "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068"
 },
 "simplify:corsair:81e5aff1-fee6-4713-a22b-29dfb879bd42": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "Corsair",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -23881,7 +23953,7 @@
 "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042"
 },
 "simplify:corsair:8e63a7f6-73dd-4de6-ba40-4151ac6be73c": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "Corsair",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -23899,7 +23971,7 @@
 "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9063"
 },
 "simplify:corsair:9a173904-5283-448f-a3e2-d5fff0d53b07": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "Corsair",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -23917,7 +23989,7 @@
 "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043"
 },
 "simplify:corsair:9e8602fa-8c9f-4878-bc04-c061f5c164b7": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "Corsair",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -23935,7 +24007,7 @@
 "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9079"
 },
 "simplify:corsair:e1362021-90d4-482b-bf69-5e4114b5f1f5": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "Corsair",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -23953,7 +24025,7 @@
 "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065"
 },
 "simplify:corsair:e42934fc-6381-4fe3-b31f-e223022616d5": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "Corsair",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -27332,6 +27404,24 @@
 "src": "simplify",
 "title": "Media Tech: Product & Engineering Intern",
 "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160652809"
+},
+"simplify:drive medical:f99761a9-d488-4991-bb1b-659b36c98f49": {
+"checked": "2026-12-25",
+"company": "Drive Medical",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9941235,
+"flags": [],
+"key": "drive medical|software engineer 1 intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Somerset, PA"
+],
+"posted_ts": 1798228521,
+"rolling": false,
+"src": "simplify",
+"title": "Software Engineer 1 Intern",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201599881434_101&requisitionId=9201599881434_101"
 },
 "simplify:drivetime:721548ed-6f3b-4fc1-ae29-76461872f99a": {
 "checked": "2026-12-24",
@@ -35441,7 +35531,7 @@
 "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-ML-Engineer--Mapping_JR-202621778"
 },
 "simplify:general motors:4104d34a-1f77-48e8-bc0d-96899f61db22": {
-"checked": "2026-12-17",
+"checked": "2026-12-25",
 "company": "General Motors",
 "deadline": null,
 "first_seen": "2026-10-29",
@@ -36020,6 +36110,24 @@
 "src": "simplify",
 "title": "Software Engineer Intern",
 "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4595665005"
+},
+"simplify:glenmede:76b86393-6db4-4830-83c9-d5fcd956acda": {
+"checked": "2026-12-25",
+"company": "Glenmede",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9941761,
+"flags": [],
+"key": "glenmede|automation and ai co op",
+"last_seen": "2026-12-25",
+"locations": [
+"Philadelphia, PA"
+],
+"posted_ts": 1798228034,
+"rolling": false,
+"src": "simplify",
+"title": "Automation and AI Co-op",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91a10898-d8ce-4d8a-8e43-34624df15cff&jobId=9201325110261_403&requisitionId=9201325110261_403"
 },
 "simplify:global partners:366274e0-e64f-4640-aa6c-e415b2b75d05": {
 "checked": "2026-12-19",
@@ -37446,6 +37554,28 @@
 "title": "Engineering Intern - Data Analyst",
 "url": "https://recruiting2.ultipro.com/GRE1058GRES/JobBoard/45bb5d77-f6b4-402a-ab83-43464bee8ea0/OpportunityDetail?opportunityId=63980dd2-ba31-4338-b0a6-2556736485a1"
 },
+"simplify:great west casualty company:f619c168-45fa-4d3a-9a8a-fe4bb7b94244": {
+"checked": "2026-12-25",
+"company": "Great West Casualty Company",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940581,
+"flags": [],
+"key": "great west casualty company|systems developer intern it",
+"last_seen": "2026-12-25",
+"locations": [
+"Iowa",
+"South Dakota",
+"Minnesota",
+"Nebraska",
+"South Sioux City, NE"
+],
+"posted_ts": 1798214821,
+"rolling": false,
+"src": "simplify",
+"title": "Systems Developer Intern - IT",
+"url": "https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001229888106"
+},
 "simplify:greenheck group:bd094d2e-e3dd-4cb1-a4d5-cdd8021d5ea8": {
 "checked": "2026-10-19",
 "company": "Greenheck Group",
@@ -38050,6 +38180,24 @@
 "title": "Software Engineer Intern",
 "url": "https://jobs.ashbyhq.com/hadrian-automation/2b0423c6-947d-4226-8d23-90743bd5e63e/application?embed=true"
 },
+"simplify:halff:047af043-7c30-4b03-bb0a-dc5a87c557c8": {
+"checked": "2026-12-25",
+"company": "Halff",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.993845,
+"flags": [],
+"key": "halff|gis intern infrastructure management data analytics",
+"last_seen": "2026-12-25",
+"locations": [
+"Austin, TX"
+],
+"posted_ts": 1798211608,
+"rolling": false,
+"src": "simplify",
+"title": "GIS Intern - Infrastructure Management & Data Analytics",
+"url": "https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=bb116813-c2e9-47be-84d2-28f11e8d2088"
+},
 "simplify:handshake:b6d632d9-d720-428f-b6e4-599f9905ce5f": {
 "checked": "2026-12-24",
 "company": "Handshake",
@@ -38067,6 +38215,24 @@
 "src": "simplify",
 "title": "Software Engineer Intern",
 "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true"
+},
+"simplify:harmonic:c22536ce-0921-49eb-9e6c-97dacee9a93d": {
+"checked": "2026-12-25",
+"company": "Harmonic",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.994333,
+"flags": [],
+"key": "harmonic|software engineer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"San Jose, CA"
+],
+"posted_ts": 1798227454,
+"rolling": false,
+"src": "simplify",
+"title": "Software Engineer Intern",
+"url": "https://egmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Harmonic/job/260188"
 },
 "simplify:harvard companies:6d9381cc-2655-4404-851d-efb28660dba7": {
 "checked": "2026-12-05",
@@ -38376,6 +38542,42 @@
 "src": "simplify",
 "title": "Software Engineer Intern",
 "url": "https://jobs.ashbyhq.com/heliux/ff2b6f4b-00d0-4afe-b4f5-2dbf443409ef/application?embed=true"
+},
+"simplify:hendrickson:401ad7a8-cab5-40b2-a491-d1b6fc3003fc": {
+"checked": "2026-12-25",
+"company": "Hendrickson",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.993924,
+"flags": [],
+"key": "hendrickson|artificial intelligence engineering intern co op",
+"last_seen": "2026-12-25",
+"locations": [
+"Woodridge, IL"
+],
+"posted_ts": 1798213386,
+"rolling": false,
+"src": "simplify",
+"title": "Artificial Intelligence Engineering Intern Co-op",
+"url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227495906"
+},
+"simplify:hendrickson:56aa4008-3337-454e-a89c-08d6a2bea17f": {
+"checked": "2026-12-25",
+"company": "Hendrickson",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938998,
+"flags": [],
+"key": "hendrickson|machine learning co op",
+"last_seen": "2026-12-25",
+"locations": [
+"Canton, OH"
+],
+"posted_ts": 1798213389,
+"rolling": false,
+"src": "simplify",
+"title": "Machine Learning Co-op",
+"url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106"
 },
 "simplify:henry ford health:a166b813-81bc-4e1d-ac14-cb827b65978b": {
 "checked": "2026-12-21",
@@ -38878,6 +39080,42 @@
 "src": "simplify",
 "title": "Software Engineering Intern",
 "url": "https://jobs.dayforcehcm.com/en-US/twentysixd/KMCAREERSITE/jobs/10123"
+},
+"simplify:hidden level:6dd1551e-5be7-470c-88d7-67e6b2f00e6e": {
+"checked": "2026-12-25",
+"company": "Hidden Level",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.994329,
+"flags": [],
+"key": "hidden level|embedded software engineer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Syracuse, NY"
+],
+"posted_ts": 1798227740,
+"rolling": false,
+"src": "simplify",
+"title": "Embedded Software Engineer Intern",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1"
+},
+"simplify:hidden level:af61c11e-85db-45bd-bcd0-019476e316fe": {
+"checked": "2026-12-25",
+"company": "Hidden Level",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.994185,
+"flags": [],
+"key": "hidden level|full stack software engineer intern summer 2027",
+"last_seen": "2026-12-25",
+"locations": [
+"Syracuse, NY"
+],
+"posted_ts": 1798227741,
+"rolling": false,
+"src": "simplify",
+"title": "Full Stack Software Engineer Intern - Summer 2027",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1"
 },
 "simplify:highgate:1641054b-4682-4012-95fb-6d5cf73457ca": {
 "checked": "2026-09-29",
@@ -40022,7 +40260,7 @@
 "url": "https://hmhw.wd12.myworkdayjobs.com/hmh_careers/job/Houston-TX/AI---Automation-Development-Intern_JR102458"
 },
 "simplify:hntb:b3b71649-a25a-490b-a1a2-3111106344f9": {
-"checked": "2026-12-17",
+"checked": "2026-12-25",
 "company": "HNTB",
 "deadline": null,
 "first_seen": "2026-10-29",
@@ -41425,6 +41663,60 @@
 "title": "Software Data Engineer Intern",
 "url": "https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1"
 },
+"simplify:ia:489aec7e-79ee-4b50-b088-edb9d113b989": {
+"checked": "2026-12-25",
+"company": "iA",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.99404,
+"flags": [],
+"key": "ia|data analyst intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Binghamton, NY"
+],
+"posted_ts": 1798212582,
+"rolling": false,
+"src": "simplify",
+"title": "Data Analyst Intern",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936379928_1&requisitionId=9200936379928_1"
+},
+"simplify:ia:ef1821f1-ff84-4c42-908e-885d23070024": {
+"checked": "2026-12-25",
+"company": "iA",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940364,
+"flags": [],
+"key": "ia|software data engineer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Indianapolis, IN"
+],
+"posted_ts": 1798212582,
+"rolling": false,
+"src": "simplify",
+"title": "Software Data Engineer Intern",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1&requisitionId=9200936413732_1"
+},
+"simplify:ia:ef97ab8c-1e31-4d9f-b053-fd135f3ba46e": {
+"checked": "2026-12-25",
+"company": "iA",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940326,
+"flags": [],
+"key": "ia|software development engineer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Binghamton, NY"
+],
+"posted_ts": 1798212582,
+"rolling": false,
+"src": "simplify",
+"title": "Software Development Engineer Intern",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1"
+},
 "simplify:iat insurance group:ab6d1cf4-f0b7-43c9-be13-a1185c95297f": {
 "checked": "2026-12-24",
 "company": "IAT Insurance Group",
@@ -41460,6 +41752,436 @@
 "src": "simplify",
 "title": "Data & Integration Intern",
 "url": "https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Milwaukee-WI/Data---Integration-Internship_JR100404"
+},
+"simplify:ibm:09b5bee1-e167-4a3e-a60a-e452fa9686d3": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939651,
+"flags": [],
+"key": "ibm|application developer intern oracle",
+"last_seen": "2026-12-25",
+"locations": [
+"Baton Rouge, LA"
+],
+"posted_ts": 1798213332,
+"rolling": false,
+"src": "simplify",
+"title": "Application Developer Intern - Oracle",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815"
+},
+"simplify:ibm:19300c5b-34d6-48c0-87aa-17f7f5788b73": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939802,
+"flags": [],
+"key": "ibm|ai foundations research intern research scientist",
+"last_seen": "2026-12-25",
+"locations": [
+"Cambridge, MA",
+"San Jose, CA",
+"Yorktown Heights, NY"
+],
+"posted_ts": 1798213310,
+"rolling": false,
+"src": "simplify",
+"title": "AI Foundations Research Intern - Research Scientist",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827"
+},
+"simplify:ibm:210ba796-d5b4-4afe-ad54-0c88769e9479": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939764,
+"flags": [],
+"key": "ibm|data engineer intern ai analytics",
+"last_seen": "2026-12-25",
+"locations": [
+"Baton Rouge, LA"
+],
+"posted_ts": 1798213321,
+"rolling": false,
+"src": "simplify",
+"title": "Data Engineer Intern - AI & Analytics",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818"
+},
+"simplify:ibm:2a9c09c1-58d5-49a2-8b2b-3525a9930975": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940014,
+"flags": [],
+"key": "ibm|data engineer intern ai analytics",
+"last_seen": "2026-12-25",
+"locations": [
+"Monroe, LA"
+],
+"posted_ts": 1798213259,
+"rolling": false,
+"src": "simplify",
+"title": "Data Engineer Intern - AI & Analytics",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=129628"
+},
+"simplify:ibm:35db6aaf-29f0-4e83-becd-b410e6f031b1": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939325,
+"flags": [],
+"key": "ibm|power firmware developer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Austin, TX",
+"Rochester, MN"
+],
+"posted_ts": 1798213373,
+"rolling": false,
+"src": "simplify",
+"title": "Power Firmware Developer Intern",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788"
+},
+"simplify:ibm:3bd68da7-347e-4e5e-b896-f73879fab7ac": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939942,
+"flags": [],
+"key": "ibm|software developer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Austin, TX",
+"San Jose, CA",
+"Durham, NC",
+"Lowell, MA"
+],
+"posted_ts": 1798213297,
+"rolling": false,
+"src": "simplify",
+"title": "Software Developer Intern",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497"
+},
+"simplify:ibm:4b547dc5-16f8-4577-a9c8-53493cad2971": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939492,
+"flags": [],
+"key": "ibm|ai foundations research intern software engineer",
+"last_seen": "2026-12-25",
+"locations": [
+"Cambridge, MA",
+"San Jose, CA",
+"Yorktown Heights, NY"
+],
+"posted_ts": 1798213350,
+"rolling": false,
+"src": "simplify",
+"title": "AI Foundations Research Intern - Software Engineer",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307"
+},
+"simplify:ibm:5c2594d9-d523-48e4-908b-598df09eaeac": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939446,
+"flags": [],
+"key": "ibm|quantum control distributed runtime intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Cambridge, MA",
+"Yorktown Heights, NY"
+],
+"posted_ts": 1798213360,
+"rolling": false,
+"src": "simplify",
+"title": "Quantum Control Distributed Runtime Intern",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145"
+},
+"simplify:ibm:5fed1fb8-6afd-459d-b2ee-5136f3273970": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939191,
+"flags": [],
+"key": "ibm|quantum data scientist intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Yorktown Heights, NY"
+],
+"posted_ts": 1798213381,
+"rolling": false,
+"src": "simplify",
+"title": "Quantum Data Scientist Intern",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776"
+},
+"simplify:ibm:656a5e50-802f-4874-b5fb-6ae7e1d4a050": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939978,
+"flags": [],
+"key": "ibm|back end developer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Poughkeepsie, NY"
+],
+"posted_ts": 1798213296,
+"rolling": false,
+"src": "simplify",
+"title": "Back End Developer Intern",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137106"
+},
+"simplify:ibm:6971d524-7d9e-4185-b786-f7f697366c90": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939609,
+"flags": [],
+"key": "ibm|application developer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Buffalo, NY"
+],
+"posted_ts": 1798213357,
+"rolling": false,
+"src": "simplify",
+"title": "Application Developer Intern",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797"
+},
+"simplify:ibm:7e033411-77af-4e04-a912-be78b63d299a": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939573,
+"flags": [],
+"key": "ibm|ai software engineer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"San Jose, CA",
+"Durham, NC",
+"NYC",
+"Poughkeepsie, NY"
+],
+"posted_ts": 1798213353,
+"rolling": false,
+"src": "simplify",
+"title": "AI Software Engineer Intern",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214"
+},
+"simplify:ibm:7f5cb897-7eb1-4785-aa82-3320ac8304a6": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.993988,
+"flags": [],
+"key": "ibm|back end developer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Poughkeepsie, NY"
+],
+"posted_ts": 1798213289,
+"rolling": false,
+"src": "simplify",
+"title": "Back End Developer Intern",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137086"
+},
+"simplify:ibm:831ae0d0-2efb-450d-be02-c7294771f31c": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939911,
+"flags": [],
+"key": "ibm|application developer intern oracle",
+"last_seen": "2026-12-25",
+"locations": [
+"Baton Rouge, LA"
+],
+"posted_ts": 1798213265,
+"rolling": false,
+"src": "simplify",
+"title": "Application Developer Intern - Oracle",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128790"
+},
+"simplify:ibm:8687b11c-e996-4759-a2e0-188343d27e84": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940093,
+"flags": [],
+"key": "ibm|microarchitecture software intern ai accelerators research",
+"last_seen": "2026-12-25",
+"locations": [
+"Yorktown Heights, NY"
+],
+"posted_ts": 1798213201,
+"rolling": false,
+"src": "simplify",
+"title": "Microarchitecture / Software Intern - AI Accelerators Research",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416"
+},
+"simplify:ibm:8c032098-5297-4a97-b4ab-9fe21d468972": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939537,
+"flags": [],
+"key": "ibm|quantum algorithms and quantum machine learning intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Chicago, IL"
+],
+"posted_ts": 1798213342,
+"rolling": false,
+"src": "simplify",
+"title": "Quantum Algorithms and Quantum Machine Learning Intern",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433"
+},
+"simplify:ibm:988f4376-0587-48cf-8f4a-c6b530522449": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940052,
+"flags": [],
+"key": "ibm|quantum performance and demonstrations intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Cambridge, MA",
+"San Jose, CA",
+"Yorktown Heights, NY"
+],
+"posted_ts": 1798213214,
+"rolling": false,
+"src": "simplify",
+"title": "Quantum Performance and Demonstrations Intern",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133798"
+},
+"simplify:ibm:e25a7788-0092-4eb6-b9d2-0a979e232a8c": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939408,
+"flags": [],
+"key": "ibm|quantum error correction theory intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Yorktown Heights, NY"
+],
+"posted_ts": 1798213338,
+"rolling": false,
+"src": "simplify",
+"title": "Quantum Error Correction Theory Intern",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910"
+},
+"simplify:ibm:e8eee0eb-fa42-491d-97ca-47c81b2ad85b": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938915,
+"flags": [],
+"key": "ibm|data engineer intern data services",
+"last_seen": "2026-12-25",
+"locations": [
+"Baton Rouge, LA"
+],
+"posted_ts": 1798213366,
+"rolling": false,
+"src": "simplify",
+"title": "Data Engineer Intern - Data Services",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824"
+},
+"simplify:ibm:f47587ca-0e2f-4efe-91b0-175dd824d1ed": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938958,
+"flags": [],
+"key": "ibm|ai foundations research co op",
+"last_seen": "2026-12-25",
+"locations": [
+"Yorktown Heights, NY"
+],
+"posted_ts": 1798213364,
+"rolling": false,
+"src": "simplify",
+"title": "AI Foundations Research Co-op",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=138632"
+},
+"simplify:ibm:f47728e6-9778-409d-94f1-abf75132e40b": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939692,
+"flags": [],
+"key": "ibm|back end developer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Poughkeepsie, NY"
+],
+"posted_ts": 1798213309,
+"rolling": false,
+"src": "simplify",
+"title": "Back End Developer Intern",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876"
+},
+"simplify:ibm:fdea9f81-fb6b-4246-99fd-aefb472ffcf8": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939842,
+"flags": [],
+"key": "ibm|quantum data analyst intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Cambridge, MA",
+"San Jose, CA",
+"Yorktown Heights, NY"
+],
+"posted_ts": 1798213259,
+"rolling": false,
+"src": "simplify",
+"title": "Quantum Data Analyst Intern",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431"
+},
+"simplify:ibm:fe198d10-e692-42f5-a469-cbec1b64929c": {
+"checked": "2026-12-25",
+"company": "IBM",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939728,
+"flags": [],
+"key": "ibm|back end developer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Poughkeepsie, NY"
+],
+"posted_ts": 1798213316,
+"rolling": false,
+"src": "simplify",
+"title": "Back End Developer Intern",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137095"
 },
 "simplify:ibotta:8ead9143-b68f-49cb-8f40-309f4206c39a": {
 "checked": "2026-12-22",
@@ -42620,7 +43342,7 @@
 "url": "https://apply.workable.com/infleqtion/j/EB77DE8198/apply"
 },
 "simplify:infleqtion:f2c170d2-4a72-45cf-bdb0-2f4a6bcc56ff": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "Infleqtion",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -44063,6 +44785,24 @@
 "title": "AI Scientist Intern",
 "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536"
 },
+"simplify:intuitive machines:b21d5ab2-945b-4230-9e2e-83ed83f605d5": {
+"checked": "2026-12-25",
+"company": "Intuitive Machines",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938555,
+"flags": [],
+"key": "intuitive machines|flight software intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Houston, TX"
+],
+"posted_ts": 1798211087,
+"rolling": false,
+"src": "simplify",
+"title": "Flight Software Intern",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=9207519357554_295&requisitionId=9207519357554_295"
+},
 "simplify:intuitive surgical:071e0048-7016-4a0a-989c-88bfc9b5f3bd": {
 "checked": "2026-12-02",
 "company": "Intuitive Surgical",
@@ -44513,6 +45253,24 @@
 "title": "Quantitative Research Intern",
 "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/New-York-New-York/Quantitative-Strategies-Research-Intern_R-15803-1"
 },
+"simplify:investment company institute:d6cc9acf-c284-4e4b-9e02-1c45ca2c3932": {
+"checked": "2026-12-25",
+"company": "Investment Company Institute",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940448,
+"flags": [],
+"key": "investment company institute|software development crm engineer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Washington, DC"
+],
+"posted_ts": 1798215219,
+"rolling": false,
+"src": "simplify",
+"title": "Software Development & CRM Engineer Intern",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2"
+},
 "simplify:investure:bf85cba2-9249-4820-8686-36a12f612763": {
 "checked": "2026-12-18",
 "company": "Investure",
@@ -44603,6 +45361,24 @@
 "src": "simplify",
 "title": "Market Data Analyst Intern",
 "url": "https://job-boards.greenhouse.io/studentinternships/jobs/4454673009"
+},
+"simplify:itc holdings:eb27b396-f231-4b00-829e-b769810079e7": {
+"checked": "2026-12-25",
+"company": "ITC Holdings",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9943402,
+"flags": [],
+"key": "itc holdings|gis intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Novi, MI"
+],
+"posted_ts": 1798227189,
+"rolling": false,
+"src": "simplify",
+"title": "GIS Intern",
+"url": "https://edqo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/501223"
 },
 "simplify:itron:02902ce1-e453-4b13-95d6-e35d14fa4d60": {
 "checked": "2026-10-24",
@@ -44935,7 +45711,7 @@
 "url": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Quantitative-Developer-Intern--Summer-2027---New-York-_JR100608"
 },
 "simplify:jain global:7279833d-80f1-47a8-a643-9f4ca1885c6b": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "Jain Global",
 "deadline": null,
 "first_seen": "2026-10-19",
@@ -48456,7 +49232,7 @@
 "url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-1"
 },
 "simplify:kla:d616702b-373c-41d2-b942-fd20781975e9": {
-"checked": "2026-12-17",
+"checked": "2026-12-25",
 "company": "KLA",
 "deadline": null,
 "first_seen": "2026-12-04",
@@ -50485,6 +51261,96 @@
 "title": "Data Analyst Intern",
 "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA-Alderman/Data-Analyst-Intern_R119377"
 },
+"simplify:lg energy solution vertech:7d22c010-314e-43fa-afad-c56b97140091": {
+"checked": "2026-12-25",
+"company": "LG Energy Solution Vertech",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938247,
+"flags": [],
+"key": "lg energy solution vertech|bess analyst co op",
+"last_seen": "2026-12-25",
+"locations": [
+"Westborough, MA"
+],
+"posted_ts": 1798211884,
+"rolling": false,
+"src": "simplify",
+"title": "BESS Analyst Co-op",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855906070_1&requisitionId=9201855906070_1"
+},
+"simplify:lg energy solution vertech:8df773ef-0752-4afb-9e1b-a6f1d6de2a12": {
+"checked": "2026-12-25",
+"company": "LG Energy Solution Vertech",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938405,
+"flags": [],
+"key": "lg energy solution vertech|product analyst co op",
+"last_seen": "2026-12-25",
+"locations": [
+"Westborough, MA"
+],
+"posted_ts": 1798211882,
+"rolling": false,
+"src": "simplify",
+"title": "Product Analyst Co-op",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856284397_1&requisitionId=9201856284397_1"
+},
+"simplify:lg energy solution vertech:c23a5d7b-ce7f-4a79-8ad8-f04a162a63ea": {
+"checked": "2026-12-25",
+"company": "LG Energy Solution Vertech",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938326,
+"flags": [],
+"key": "lg energy solution vertech|fleet performance co op",
+"last_seen": "2026-12-25",
+"locations": [
+"Westborough, MA"
+],
+"posted_ts": 1798211884,
+"rolling": false,
+"src": "simplify",
+"title": "Fleet Performance Co-op",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855928831_1&requisitionId=9201855928831_1"
+},
+"simplify:lg energy solution vertech:c6f84c87-5684-4911-b14e-a79cb92c470f": {
+"checked": "2026-12-25",
+"company": "LG Energy Solution Vertech",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938285,
+"flags": [],
+"key": "lg energy solution vertech|data quality co op",
+"last_seen": "2026-12-25",
+"locations": [
+"Westborough, MA"
+],
+"posted_ts": 1798211883,
+"rolling": false,
+"src": "simplify",
+"title": "Data Quality Co-op",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855994081_1&requisitionId=9201855994081_1"
+},
+"simplify:lg energy solution vertech:fee62854-a223-4446-90f0-b4af2a412ea1": {
+"checked": "2026-12-25",
+"company": "LG Energy Solution Vertech",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938207,
+"flags": [],
+"key": "lg energy solution vertech|data science co op",
+"last_seen": "2026-12-25",
+"locations": [
+"Westborough, MA"
+],
+"posted_ts": 1798211884,
+"rolling": false,
+"src": "simplify",
+"title": "Data Science Co-op",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855999810_1&requisitionId=9201855999810_1"
+},
 "simplify:liberty mutual:534bdae1-bb74-415c-bd75-9263c3eecc59": {
 "checked": "2026-10-06",
 "company": "Liberty Mutual",
@@ -51038,6 +51904,258 @@
 "src": "simplify",
 "title": "Data Engineer Intern - Multiple Teams",
 "url": "https://liveoakbancshares.wd1.myworkdayjobs.com/en-US/Live_Oak/job/Wilmington-NC/Summer-2027-Intern--Data-Engineering_R-002634"
+},
+"simplify:lockheed martin:1e0634ab-a75b-474d-89e0-0245c66f538a": {
+"checked": "2026-12-25",
+"company": "Lockheed Martin",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9941063,
+"flags": [],
+"key": "lockheed martin|cyber software engineer intern space",
+"last_seen": "2026-12-25",
+"locations": [
+"Herndon, VA"
+],
+"posted_ts": 1798228479,
+"rolling": false,
+"src": "simplify",
+"title": "Cyber Software Engineer Intern - Space",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996477642584"
+},
+"simplify:lockheed martin:2543bd40-62da-4721-a4d2-d49c9c9e2c27": {
+"checked": "2026-12-25",
+"company": "Lockheed Martin",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.99415,
+"flags": [],
+"key": "lockheed martin|software engineer intern space",
+"last_seen": "2026-12-25",
+"locations": [
+"Huntsville, AL"
+],
+"posted_ts": 1798228523,
+"rolling": false,
+"src": "simplify",
+"title": "Software Engineer Intern - Space",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996477783255"
+},
+"simplify:lockheed martin:4e424935-3e5b-46fc-930f-d16c00e3feb3": {
+"checked": "2026-12-25",
+"company": "Lockheed Martin",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9941528,
+"flags": [],
+"key": "lockheed martin|software engineer intern space",
+"last_seen": "2026-12-25",
+"locations": [
+"Littleton, CO"
+],
+"posted_ts": 1798228476,
+"rolling": false,
+"src": "simplify",
+"title": "Software Engineer Intern - Space",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996477854794"
+},
+"simplify:lockheed martin:74dc1603-8f53-4199-80d3-0f211964ba2c": {
+"checked": "2026-12-25",
+"company": "Lockheed Martin",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.994139,
+"flags": [],
+"key": "lockheed martin|software engineer intern technical space",
+"last_seen": "2026-12-25",
+"locations": [
+"Herndon, VA"
+],
+"posted_ts": 1798228478,
+"rolling": false,
+"src": "simplify",
+"title": "Software Engineer Intern - Technical, Space",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996477645556"
+},
+"simplify:lockheed martin:79b4d6c7-3264-4098-b5d2-22fb3d18077b": {
+"checked": "2026-12-25",
+"company": "Lockheed Martin",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9941428,
+"flags": [],
+"key": "lockheed martin|software engineer intern rms core",
+"last_seen": "2026-12-25",
+"locations": [
+"Orlando, FL"
+],
+"posted_ts": 1798228475,
+"rolling": false,
+"src": "simplify",
+"title": "Software Engineer Intern - RMS Core",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996478761923"
+},
+"simplify:lockheed martin:8f9eaa80-affa-444b-82f3-94a6b03565ba": {
+"checked": "2026-12-25",
+"company": "Lockheed Martin",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9941154,
+"flags": [],
+"key": "lockheed martin|research engineer intern technical advanced technology labs",
+"last_seen": "2026-12-25",
+"locations": [
+"Eagan, MN"
+],
+"posted_ts": 1798228488,
+"rolling": false,
+"src": "simplify",
+"title": "Research Engineer Intern - Technical, Advanced Technology Labs",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996477473620"
+},
+"simplify:lockheed martin:91bdf7c3-c566-4835-a4e5-2c5ea891e404": {
+"checked": "2026-12-25",
+"company": "Lockheed Martin",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9941468,
+"flags": [],
+"key": "lockheed martin|software engineer intern rms core",
+"last_seen": "2026-12-25",
+"locations": [
+"Orlando, FL"
+],
+"posted_ts": 1798228474,
+"rolling": false,
+"src": "simplify",
+"title": "Software Engineer Intern - RMS Core",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996478758564"
+},
+"simplify:lockheed martin:9729293c-2900-498c-a362-e48f4a061e30": {
+"checked": "2026-12-25",
+"company": "Lockheed Martin",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940948,
+"flags": [],
+"key": "lockheed martin|software engineer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Archbald, PA"
+],
+"posted_ts": 1798228577,
+"rolling": false,
+"src": "simplify",
+"title": "Software Engineer Intern",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996478257928"
+},
+"simplify:lockheed martin:b5280d63-518a-4482-b34f-885cc0fb72d0": {
+"checked": "2026-12-25",
+"company": "Lockheed Martin",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9941351,
+"flags": [],
+"key": "lockheed martin|software intern technical rms sikorsky core",
+"last_seen": "2026-12-25",
+"locations": [
+"Jupiter, FL"
+],
+"posted_ts": 1798228490,
+"rolling": false,
+"src": "simplify",
+"title": "Software Intern - Technical, RMS Sikorsky Core",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996478410895"
+},
+"simplify:lockheed martin:c55372e1-7afb-4bda-be30-85236f0a05ce": {
+"checked": "2026-12-25",
+"company": "Lockheed Martin",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.99411,
+"flags": [],
+"key": "lockheed martin|computer vision summer intern space",
+"last_seen": "2026-12-25",
+"locations": [
+"Littleton, CO"
+],
+"posted_ts": 1798228483,
+"rolling": false,
+"src": "simplify",
+"title": "Computer Vision Summer Intern - Space",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996478412396"
+},
+"simplify:lockheed martin:dfddacca-fbd4-4b94-896d-3c6960aab96e": {
+"checked": "2026-12-25",
+"company": "Lockheed Martin",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9941196,
+"flags": [],
+"key": "lockheed martin|software engineer intern simulation rms core",
+"last_seen": "2026-12-25",
+"locations": [
+"Orlando, FL"
+],
+"posted_ts": 1798228565,
+"rolling": false,
+"src": "simplify",
+"title": "Software Engineer Intern - Simulation, RMS Core",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996478289395"
+},
+"simplify:lockheed martin:e2ca2135-6d8b-40f8-bf39-defba60718e1": {
+"checked": "2026-12-25",
+"company": "Lockheed Martin",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9941304,
+"flags": [],
+"key": "lockheed martin|engineering intern rms core",
+"last_seen": "2026-12-25",
+"locations": [
+"Mt Laurel Township, NJ"
+],
+"posted_ts": 1798228486,
+"rolling": false,
+"src": "simplify",
+"title": "Engineering Intern - RMS Core",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996478131488"
+},
+"simplify:lockheed martin:e7ff6fd1-3328-47d4-a027-35ed555bbf83": {
+"checked": "2026-12-25",
+"company": "Lockheed Martin",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9941273,
+"flags": [],
+"key": "lockheed martin|cyber software engineer intern space",
+"last_seen": "2026-12-25",
+"locations": [
+"Herndon, VA"
+],
+"posted_ts": 1798228477,
+"rolling": false,
+"src": "simplify",
+"title": "Cyber Software Engineer Intern - Space",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996477645419"
+},
+"simplify:lockheed martin:ebf025b4-6031-4aa7-a036-944573ae9d12": {
+"checked": "2026-12-25",
+"company": "Lockheed Martin",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.994099,
+"flags": [],
+"key": "lockheed martin|software engineer intern space",
+"last_seen": "2026-12-25",
+"locations": [
+"Huntsville, AL"
+],
+"posted_ts": 1798228524,
+"rolling": false,
+"src": "simplify",
+"title": "Software Engineer Intern - Space",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996477783263"
 },
 "simplify:logiqal:18a5b607-afda-4651-8127-866b02920c87": {
 "checked": "2026-12-04",
@@ -52084,6 +53202,24 @@
 "src": "simplify",
 "title": "AI Intern - AI",
 "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Boston-Massachusetts/Summer-Intern-2027---AI_JR26081682"
+},
+"simplify:mapei:74796a5d-8fae-49c2-a0f2-76dffba75fb6": {
+"checked": "2026-12-25",
+"company": "Mapei",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9941802,
+"flags": [],
+"key": "mapei|analytics specialist intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Deerfield Beach, FL"
+],
+"posted_ts": 1798228033,
+"rolling": false,
+"src": "simplify",
+"title": "Analytics Specialist Intern",
+"url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868"
 },
 "simplify:marathon petroleum:adf0a40d-85b8-4712-bc55-164c7686e667": {
 "checked": "2026-10-07",
@@ -59556,6 +60692,24 @@
 "title": "Software Engineering Co-op - Software Engineering",
 "url": "https://job-boards.greenhouse.io/nyisocoops/jobs/5236034007"
 },
+"simplify:new york life insurance company:e1b4ef5d-aa85-44fa-9e5b-f1394aa527a6": {
+"checked": "2026-12-25",
+"company": "New York Life Insurance Company",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9943368,
+"flags": [],
+"key": "new york life insurance company|ibm i developer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Tampa, FL"
+],
+"posted_ts": 1798227257,
+"rolling": false,
+"src": "simplify",
+"title": "IBM i Developer Intern",
+"url": "https://newyorklife.eightfold.ai/careers/job/45406361"
+},
 "simplify:new york mets:6be1a997-592a-4fed-98f8-f00887837e03": {
 "checked": "2026-12-18",
 "company": "New York Mets",
@@ -59629,7 +60783,7 @@
 "url": "https://job-boards.greenhouse.io/nex/jobs/5421056008"
 },
 "simplify:nexstar:799f65e2-6d08-4494-8cd4-9c90e93a80e7": {
-"checked": "2026-12-17",
+"checked": "2026-12-25",
 "company": "Nexstar",
 "deadline": null,
 "first_seen": "2026-10-27",
@@ -60708,6 +61862,24 @@
 "src": "simplify",
 "title": "Technology Intern - Software Engineering",
 "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Chicago-IL/Technology-Intern---Software-Engineering_R160832-1"
+},
+"simplify:northrop grumman federal credit union:1b52a9ce-ac6b-4155-84d0-a68c56231cea": {
+"checked": "2026-12-25",
+"company": "Northrop Grumman Federal Credit Union",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.994167,
+"flags": [],
+"key": "northrop grumman federal credit union|data analyst intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Gardena, CA"
+],
+"posted_ts": 1798228278,
+"rolling": false,
+"src": "simplify",
+"title": "Data Analyst Intern",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23"
 },
 "simplify:northrop grumman:03dcc6a0-7074-41ed-b801-a60f6116f591": {
 "checked": "2026-11-03",
@@ -62475,6 +63647,61 @@
 "src": "simplify",
 "title": "Data Intern - Data",
 "url": "https://theocc.wd5.myworkdayjobs.com/careers/job/Chicago---125-S-Franklin/Summer-Intern---Data_REQ-4844"
+},
+"simplify:oceaneering:0042203d-2722-4f5c-a90d-d69dc0d9f3e8": {
+"checked": "2026-12-25",
+"company": "Oceaneering",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9941564,
+"flags": [],
+"key": "oceaneering|c robotics algorithm developer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Austin, TX"
+],
+"posted_ts": 1798228338,
+"rolling": false,
+"src": "simplify",
+"title": "C++ Robotics Algorithm Developer Intern",
+"url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713"
+},
+"simplify:oceaneering:a3f74540-fa24-4933-a9a2-d398684ffa52": {
+"checked": "2026-12-25",
+"company": "Oceaneering",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9941635,
+"flags": [],
+"key": "oceaneering|software engineer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Hanover, MD"
+],
+"posted_ts": 1798228335,
+"rolling": false,
+"src": "simplify",
+"title": "Software Engineer Intern",
+"url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11988"
+},
+"simplify:oceaneering:af3acc3f-c274-4751-86be-5a9e2e53cd5d": {
+"checked": "2026-12-25",
+"company": "Oceaneering",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.99416,
+"flags": [],
+"key": "oceaneering|c software intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Austin, TX",
+"Lafayette, LA"
+],
+"posted_ts": 1798228340,
+"rolling": false,
+"src": "simplify",
+"title": "C++ Software Intern",
+"url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11514"
 },
 "simplify:oceanx:8ef84402-a65d-404d-b7bb-abb4e7c6e9e1": {
 "checked": "2026-12-24",
@@ -64845,6 +66072,25 @@
 "title": "Data Engineer Intern - Summer 2027",
 "url": "https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253304"
 },
+"simplify:pennengineering:6b18f431-7f94-42a9-ae10-f06cbdd5cd4f": {
+"checked": "2026-12-25",
+"company": "PennEngineering",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939146,
+"flags": [],
+"key": "pennengineering|ai data intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Danboro, PA",
+"United States"
+],
+"posted_ts": 1798213385,
+"rolling": false,
+"src": "simplify",
+"title": "AI & Data Intern",
+"url": "https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406"
+},
 "simplify:pennon:00e996c2-3ff2-4ab7-865c-cc7b7670f628": {
 "checked": "2026-12-22",
 "company": "Pennon",
@@ -65575,6 +66821,24 @@
 "title": "Safety (HSEQ) Intern",
 "url": "https://phigroup.wd12.myworkdayjobs.com/phihealthcareers/job/Tempe-AZ/Safety-Intern_REQ002619"
 },
+"simplify:phi aviation:9a865b4e-9307-408e-98d1-91633ce9cefd": {
+"checked": "2026-12-25",
+"company": "PHI Aviation",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9941025,
+"flags": [],
+"key": "phi aviation|hseq intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Lafayette, LA"
+],
+"posted_ts": 1781827200,
+"rolling": false,
+"src": "simplify",
+"title": "HSEQ Intern",
+"url": "https://phigroup.wd12.myworkdayjobs.com/PHIAviationCareers/job/Lafayette-LA/HSEQ-Intern_REQ002034-1"
+},
 "simplify:philadelphia gas works:8e1476b1-8e54-4dd1-819e-be3e25468f5c": {
 "checked": "2026-12-19",
 "company": "Philadelphia Gas Works",
@@ -66175,6 +67439,42 @@
 "src": "simplify",
 "title": "Research & Insights Intern",
 "url": "https://www.playfly.com/careers?gh_jid=4486378009"
+},
+"simplify:plexus:2689fe95-8e9e-418d-924f-c8a0bad5889b": {
+"checked": "2026-12-25",
+"company": "Plexus",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.993794,
+"flags": [],
+"key": "plexus|software engineer intern summer 2027",
+"last_seen": "2026-12-25",
+"locations": [
+"Neenah, WI"
+],
+"posted_ts": 1798209953,
+"rolling": false,
+"src": "simplify",
+"title": "Software Engineer Intern - Summer 2027",
+"url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782"
+},
+"simplify:plexus:96eee485-12ba-4308-86b9-55ce7bb0f8f8": {
+"checked": "2026-12-25",
+"company": "Plexus",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9937835,
+"flags": [],
+"key": "plexus|it data science intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Neenah, WI"
+],
+"posted_ts": 1788220800,
+"rolling": false,
+"src": "simplify",
+"title": "IT Data Science Intern",
+"url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---IT-Data-Science--Summer-2027-_R041586"
 },
 "simplify:pnc financial services:bceab5b7-3998-40bc-a91d-81acecd26776": {
 "checked": "2026-12-18",
@@ -70517,7 +71817,7 @@
 "url": "https://boards.greenhouse.io/robinhood/jobs/8198255"
 },
 "simplify:roblox:909d9e12-b66a-4567-b92e-363a972fd500": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "Roblox",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -70553,7 +71853,7 @@
 "url": "https://careers.roblox.com/jobs/8072713?gh_jid=8072713"
 },
 "simplify:roche:5ba747ea-ca4e-4461-ad60-fbaf626aabe4": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "Roche",
 "deadline": "2026-12-30",
 "first_seen": "2026-12-17",
@@ -73432,6 +74732,24 @@
 "title": "Platform System Engineering Co-op",
 "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Platform-System-Engineering-Co-op--2027----Onsite_01871078"
 },
+"simplify:ruan:a4fc229d-038d-4d44-9884-426b4ca7356a": {
+"checked": "2026-12-25",
+"company": "Ruan",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938366,
+"flags": [],
+"key": "ruan|application development intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Des Moines, IA"
+],
+"posted_ts": 1798211712,
+"rolling": false,
+"src": "simplify",
+"title": "Application Development Intern",
+"url": "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306"
+},
 "simplify:rubrik:d91f917d-b78e-4f11-bcaf-7a10532a3a17": {
 "checked": "2026-12-19",
 "company": "Rubrik",
@@ -74552,7 +75870,7 @@
 "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8163994003"
 },
 "simplify:samsung:4fd33344-221e-4007-bbfb-428722b0c01c": {
-"checked": "2026-12-17",
+"checked": "2026-12-25",
 "company": "Samsung",
 "deadline": "2027-01-30",
 "first_seen": "2026-11-28",
@@ -76223,6 +77541,24 @@
 "title": "Quantitative Research and Trading Intern",
 "url": "https://job-boards.greenhouse.io/sesco/jobs/4284446009"
 },
+"simplify:setpoint medical:e89c6f9b-262c-4356-aacc-a202a8505423": {
+"checked": "2026-12-25",
+"company": "SetPoint Medical",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940872,
+"flags": [],
+"key": "setpoint medical|software firmware engineer intern co op",
+"last_seen": "2026-12-25",
+"locations": [
+"Valencia, Santa Clarita, CA"
+],
+"posted_ts": 1797657348,
+"rolling": false,
+"src": "simplify",
+"title": "Software/Firmware Engineer Intern/Co-op",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318"
+},
 "simplify:seven research:a6f10414-dfbf-4fec-8640-f1df227b5458": {
 "checked": "2026-12-24",
 "company": "Seven Research",
@@ -76294,6 +77630,42 @@
 "src": "simplify",
 "title": "Data Science Intern - Workforce Intelligence",
 "url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df"
+},
+"simplify:shape corp:1500289f-9f9a-446b-803c-3bd8a496a4f7": {
+"checked": "2026-12-25",
+"company": "Shape Corp",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9939282,
+"flags": [],
+"key": "shape corp|digital transformation engineer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Grand Haven, MI"
+],
+"posted_ts": 1798213480,
+"rolling": false,
+"src": "simplify",
+"title": "Digital Transformation Engineer Intern",
+"url": "https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237300900"
+},
+"simplify:shape corp:4eb18ce9-7c12-44ee-a3fb-e69bd2400fff": {
+"checked": "2026-12-25",
+"company": "Shape Corp",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.993936,
+"flags": [],
+"key": "shape corp|computer science engineer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Grand Haven, MI"
+],
+"posted_ts": 1798213480,
+"rolling": false,
+"src": "simplify",
+"title": "Computer Science Engineer Intern",
+"url": "https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237302500"
 },
 "simplify:sharkninja:809e608d-9d89-4cb1-8bfb-6e2225ed1a2d": {
 "checked": "2026-12-24",
@@ -77077,6 +78449,24 @@
 "title": "Partner Intelligence Intern",
 "url": "https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680"
 },
+"simplify:siemens:01eff99c-f5e2-4aff-8677-102d318b3d06": {
+"checked": "2026-12-25",
+"company": "Siemens",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940703,
+"flags": [],
+"key": "siemens|software developer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Burlington, MA"
+],
+"posted_ts": 1798214375,
+"rolling": false,
+"src": "simplify",
+"title": "Software Developer Intern",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531804"
+},
 "simplify:siemens:1240b9a1-b20a-474c-93b3-bc805dd50529": {
 "checked": "2026-12-22",
 "company": "Siemens",
@@ -77095,6 +78485,171 @@
 "title": "Graduate Research and Software Development Intern - Ops-Sw",
 "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/533027"
 },
+"simplify:siemens:1ed6161a-ae2a-4f12-91a3-9861c97e8349": {
+"checked": "2026-12-25",
+"company": "Siemens",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.994054,
+"flags": [],
+"key": "siemens|system simulation and ai driven design engineer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Remote in USA",
+"Princeton, NJ"
+],
+"posted_ts": 1798214998,
+"rolling": false,
+"src": "simplify",
+"title": "System Simulation and AI-driven Design Engineer Intern",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531763"
+},
+"simplify:siemens:1f6994e4-cfef-43ec-baf8-45318248d228": {
+"checked": "2026-12-25",
+"company": "Siemens",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940667,
+"flags": [],
+"key": "siemens|software developer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Burlington, MA"
+],
+"posted_ts": 1798214374,
+"rolling": false,
+"src": "simplify",
+"title": "Software Developer Intern",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925"
+},
+"simplify:siemens:23d12c11-28c4-4676-880b-197c39932640": {
+"checked": "2026-12-25",
+"company": "Siemens",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938731,
+"flags": [],
+"key": "siemens|infrastructure security software engineer intern electronic board systems",
+"last_seen": "2026-12-25",
+"locations": [
+"Remote in USA"
+],
+"posted_ts": 1798213757,
+"rolling": false,
+"src": "simplify",
+"title": "Infrastructure & Security Software Engineer Intern - Electronic Board Systems",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871"
+},
+"simplify:siemens:2a77c46c-e48c-4fc4-b7fe-2a92f58e8994": {
+"checked": "2026-12-25",
+"company": "Siemens",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940214,
+"flags": [],
+"key": "siemens|software development intern lcs",
+"last_seen": "2026-12-25",
+"locations": [
+"Mason, OH"
+],
+"posted_ts": 1798212995,
+"rolling": false,
+"src": "simplify",
+"title": "Software Development Intern - LCS",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/526187"
+},
+"simplify:siemens:389bda62-0cc1-423a-86ec-af6294b5b6b7": {
+"checked": "2026-12-25",
+"company": "Siemens",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938872,
+"flags": [],
+"key": "siemens|software development intern simulation and test solutions",
+"last_seen": "2026-12-25",
+"locations": [
+"Remote in USA"
+],
+"posted_ts": 1798213622,
+"rolling": false,
+"src": "simplify",
+"title": "Software Development Intern - Simulation and Test Solutions",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928"
+},
+"simplify:siemens:504498f0-35f9-4930-aa84-f09741c589ec": {
+"checked": "2026-12-25",
+"company": "Siemens",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938638,
+"flags": [],
+"key": "siemens|software development intern eda",
+"last_seen": "2026-12-25",
+"locations": [
+"Burlington, MA"
+],
+"posted_ts": 1798214124,
+"rolling": false,
+"src": "simplify",
+"title": "Software Development Intern - EDA",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531926"
+},
+"simplify:siemens:7ea3bd3f-fd42-4f03-8d4c-9e675231b4b7": {
+"checked": "2026-12-25",
+"company": "Siemens",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940493,
+"flags": [],
+"key": "siemens|scientific ml for fluid dynamics simulations intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Remote in USA",
+"Princeton, NJ"
+],
+"posted_ts": 1798214998,
+"rolling": false,
+"src": "simplify",
+"title": "Scientific ML for Fluid Dynamics Simulations Intern",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531764"
+},
+"simplify:siemens:9350526b-0742-4b72-9d94-5e5527d2171f": {
+"checked": "2026-12-25",
+"company": "Siemens",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938824,
+"flags": [],
+"key": "siemens|ai software developer intern t i",
+"last_seen": "2026-12-25",
+"locations": [
+"Mason, OH"
+],
+"posted_ts": 1798213621,
+"rolling": false,
+"src": "simplify",
+"title": "AI Software Developer Intern - T&I",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531443"
+},
+"simplify:siemens:b65fb518-d38c-4205-8ed8-0a3098335bd5": {
+"checked": "2026-12-25",
+"company": "Siemens",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940631,
+"flags": [],
+"key": "siemens|software development intern lifecycle collaboration software",
+"last_seen": "2026-12-25",
+"locations": [
+"Troy, MI",
+"Livonia, MI"
+],
+"posted_ts": 1798214374,
+"rolling": false,
+"src": "simplify",
+"title": "Software Development Intern - Lifecycle Collaboration Software",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532096"
+},
 "simplify:siemens:c56751ac-6762-423d-9796-8d62264d5cac": {
 "checked": "2026-11-20",
 "company": "Siemens",
@@ -77112,6 +78667,78 @@
 "src": "simplify",
 "title": "Python Backend Developer Intern - Energy Flexibility Platform",
 "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/526984"
+},
+"simplify:siemens:cc146fb7-88fc-4dfd-b137-1ac27c314d0c": {
+"checked": "2026-12-25",
+"company": "Siemens",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938679,
+"flags": [],
+"key": "siemens|3d tech intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Huntsville, AL"
+],
+"posted_ts": 1798213881,
+"rolling": false,
+"src": "simplify",
+"title": "3D Tech Intern",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532094"
+},
+"simplify:siemens:cecf7676-8614-4d29-a144-bc3e5a9a3677": {
+"checked": "2026-12-25",
+"company": "Siemens",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940178,
+"flags": [],
+"key": "siemens|software developer intern lifecycle collaboration software",
+"last_seen": "2026-12-25",
+"locations": [
+"Mason, OH"
+],
+"posted_ts": 1798212995,
+"rolling": false,
+"src": "simplify",
+"title": "Software Developer Intern - Lifecycle Collaboration Software",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531442"
+},
+"simplify:siemens:d49de9c5-1dbb-4129-a6c5-e4dd4624ae56": {
+"checked": "2026-12-25",
+"company": "Siemens",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.994013,
+"flags": [],
+"key": "siemens|software development intern lcs",
+"last_seen": "2026-12-25",
+"locations": [
+"Mason, OH"
+],
+"posted_ts": 1798212994,
+"rolling": false,
+"src": "simplify",
+"title": "Software Development Intern - LCS",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532095"
+},
+"simplify:siemens:d4ae2a36-323b-405a-87a0-793ae2d4e550": {
+"checked": "2026-12-25",
+"company": "Siemens",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938781,
+"flags": [],
+"key": "siemens|software engineer intern product engineering software",
+"last_seen": "2026-12-25",
+"locations": [
+"Costa Mesa, CA"
+],
+"posted_ts": 1798213620,
+"rolling": false,
+"src": "simplify",
+"title": "Software Engineer Intern - Product Engineering Software",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532917"
 },
 "simplify:sierra nevada corporation:1fe84d82-9e4e-4ab2-a67d-5886a1a51abb": {
 "checked": "2026-11-10",
@@ -78900,6 +80527,42 @@
 "title": "Data Analytics Intern",
 "url": "https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=e9883574-85bb-4903-94ff-0dd07f24aedf"
 },
+"simplify:southern first bank:a3300e46-4857-44d3-8449-101275dd3b98": {
+"checked": "2026-12-25",
+"company": "Southern First Bank",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940286,
+"flags": [],
+"key": "southern first bank|development programming intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Greenville, SC"
+],
+"posted_ts": 1798212835,
+"rolling": false,
+"src": "simplify",
+"title": "Development/Programming Intern",
+"url": "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=8749e045-f524-42bf-8304-317c9a193321"
+},
+"simplify:southern first bank:df129ce9-0001-4dac-97e7-f969c98bad79": {
+"checked": "2026-12-25",
+"company": "Southern First Bank",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940248,
+"flags": [],
+"key": "southern first bank|information technology intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Greenville, SC"
+],
+"posted_ts": 1798212835,
+"rolling": false,
+"src": "simplify",
+"title": "Information Technology Intern",
+"url": "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=d53b46dd-07e8-46c7-99ae-20e7d180d783"
+},
 "simplify:southern star central gas pipeline:a4396e82-b740-45d4-b2ae-a3818521c84a": {
 "checked": "2026-12-24",
 "company": "Southern Star Central Gas Pipeline",
@@ -80462,6 +82125,43 @@
 "src": "simplify",
 "title": "Software Engineer Co-op",
 "url": "https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0"
+},
+"simplify:stellantis:433f8fc1-2cb3-4583-a09d-b7a84e5a65e5": {
+"checked": "2026-12-25",
+"company": "Stellantis",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940782,
+"flags": [],
+"key": "stellantis|planning student program intern data analytics",
+"last_seen": "2026-12-25",
+"locations": [
+"Auburn Hills, MI",
+"Remote in USA"
+],
+"posted_ts": 1798226550,
+"rolling": false,
+"src": "simplify",
+"title": "Planning Student Program Intern - Data Analytics",
+"url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300"
+},
+"simplify:stellantis:72aecd9c-336f-48d7-92fa-9b6eff603910": {
+"checked": "2026-12-25",
+"company": "Stellantis",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940825,
+"flags": [],
+"key": "stellantis|value creation program student intern vcp",
+"last_seen": "2026-12-25",
+"locations": [
+"Auburn Hills, MI"
+],
+"posted_ts": 1798226535,
+"rolling": false,
+"src": "simplify",
+"title": "Value Creation Program Student Intern - VCP",
+"url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001240872200"
 },
 "simplify:stepstone group:93faea04-0671-4105-8b3c-65bd33ef8939": {
 "checked": "2026-12-20",
@@ -82150,7 +83850,7 @@
 "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ383602"
 },
 "simplify:t-mobile:7f656994-e4f3-4bff-a6cf-de5cf50cf204": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "T-Mobile",
 "deadline": null,
 "first_seen": "2026-10-29",
@@ -82603,6 +84303,78 @@
 "src": "simplify",
 "title": "Machine Learning Research Intern",
 "url": "https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/apply"
+},
+"simplify:takeda:31930c75-21c4-460c-a8cf-a5f8336774d0": {
+"checked": "2026-12-25",
+"company": "Takeda",
+"deadline": "2027-01-04",
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938161,
+"flags": [],
+"key": "takeda|quality systems intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Lexington, MA"
+],
+"posted_ts": 1797379200,
+"rolling": false,
+"src": "simplify",
+"title": "Quality Systems Intern",
+"url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Lexington---BIO-OPS/XMLNAME-2027-Summer-Internship-Program--Quality-Systems-Intern_R0193999"
+},
+"simplify:takeda:417b777f-b3c1-493e-ad1c-f062177322c8": {
+"checked": "2026-12-25",
+"company": "Takeda",
+"deadline": "2027-01-09",
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.993812,
+"flags": [],
+"key": "takeda|deviation data analysis and continuous improvement intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Brooklyn Park, MN"
+],
+"posted_ts": 1797897600,
+"rolling": false,
+"src": "simplify",
+"title": "Deviation Data Analysis and Continuous Improvement Intern",
+"url": "https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743"
+},
+"simplify:takeda:aca06bb4-a1c1-4bf1-8bb9-51d7cf8787b3": {
+"checked": "2026-12-25",
+"company": "Takeda",
+"deadline": "2027-01-17",
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938061,
+"flags": [],
+"key": "takeda|process data engineer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Lexington, MA"
+],
+"posted_ts": 1797379200,
+"rolling": false,
+"src": "simplify",
+"title": "Process Data Engineer Intern",
+"url": "https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752"
+},
+"simplify:takeda:eb118b28-47ed-4870-b5fd-3afa67f858bf": {
+"checked": "2026-12-25",
+"company": "Takeda",
+"deadline": "2027-01-17",
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.993801,
+"flags": [],
+"key": "takeda|quality systems improvement intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Lexington, MA"
+],
+"posted_ts": 1797379200,
+"rolling": false,
+"src": "simplify",
+"title": "Quality Systems Improvement Intern",
+"url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Hayden---45-55/XMLNAME-2027-Summer-Internship-Program--Quality-Systems---Data-Analytics-Intern_R0193710"
 },
 "simplify:talos:59e5e5be-d33c-4a69-8687-6d8c9aa4a4e2": {
 "checked": "2026-12-22",
@@ -83197,6 +84969,24 @@
 "src": "simplify",
 "title": "Game Research & Development Intern - Engine Research",
 "url": "https://tencent.wd1.myworkdayjobs.com/Lightspeed/job/US-Washington-Bellevue/Game-Research---Development-Intern--Engine-Research_R107363"
+},
+"simplify:tenet healthcare:c7503790-16c9-4beb-b944-0e7f26ed85e6": {
+"checked": "2026-12-25",
+"company": "Tenet Healthcare",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9941707,
+"flags": [],
+"key": "tenet healthcare|data engineer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Dallas, TX"
+],
+"posted_ts": 1798228254,
+"rolling": false,
+"src": "simplify",
+"title": "Data Engineer Intern",
+"url": "https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291"
 },
 "simplify:tensordyne:0cf86988-ac9e-4a9d-995a-a4afa6ffb171": {
 "checked": "2026-12-02",
@@ -85521,7 +87311,7 @@
 "url": "https://silverlogic.bamboohr.com/careers/36/"
 },
 "simplify:the state bar of california:8da2e2ad-a304-40bd-a173-2f3a020dd8da": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "The State Bar of California",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -88275,6 +90065,25 @@
 "title": "Quantitative Developer Intern",
 "url": "https://www.tower-research.com/open-positions/?gh_jid=8044334"
 },
+"simplify:townebank:9569b440-5082-41c0-b44d-affdeec26ead": {
+"checked": "2026-12-25",
+"company": "TowneBank",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9938598,
+"flags": [],
+"key": "townebank|summer intern data",
+"last_seen": "2026-12-25",
+"locations": [
+"Raleigh, NC",
+"Norfolk, VA"
+],
+"posted_ts": 1798211052,
+"rolling": false,
+"src": "simplify",
+"title": "Summer Intern - Data",
+"url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=dd6878a9-f472-4160-a42f-41af81a44be0"
+},
 "simplify:toyota research institute:00e50906-bfe2-482d-b3ef-ed2e9d51a666": {
 "checked": "2026-12-20",
 "company": "Toyota Research Institute",
@@ -90318,7 +92127,7 @@
 "url": "https://umd.wd1.myworkdayjobs.com/UMCP/job/University-of-Maryland-College-Park/AI-Research-Assistant_JR104812"
 },
 "simplify:university of miami:1c1b890a-2db7-4214-ad0d-1fd62471a080": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "University of Miami",
 "deadline": null,
 "first_seen": "2026-10-31",
@@ -90671,7 +92480,7 @@
 "url": "https://ursamajor.com/careers/?gh_jid=4746827005"
 },
 "simplify:us foods:6b40d21a-c1fb-40c7-867b-c093208634df": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "US Foods",
 "deadline": null,
 "first_seen": "2026-12-05",
@@ -90926,7 +92735,7 @@
 "url": "https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1"
 },
 "simplify:vanguard:21da8578-625e-4937-b949-fcc1669b7dee": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "Vanguard",
 "deadline": null,
 "first_seen": "2026-09-28",
@@ -91088,7 +92897,7 @@
 "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Charlotte-NC/College-to-Corporate-IT-Internship---Application-Development--NC-_177681-1"
 },
 "simplify:vanguard:fb114fa5-9998-4bf6-a24b-a36888f142a8": {
-"checked": "2026-12-18",
+"checked": "2026-12-25",
 "company": "Vanguard",
 "deadline": null,
 "first_seen": "2026-10-03",
@@ -95856,6 +97665,24 @@
 "src": "simplify",
 "title": "Product Software Engineer Intern",
 "url": "https://wk.wd3.myworkdayjobs.com/en-US/External/job/USA---Waltham-MA/Product-Software-Engineer_R0061394"
+},
+"simplify:woodmenlife:14940adb-94de-4cd6-a44e-3c170fdf7deb": {
+"checked": "2026-12-25",
+"company": "WoodmenLife",
+"deadline": null,
+"first_seen": "2026-12-25",
+"first_seen_ts": 1798230132.9940908,
+"flags": [],
+"key": "woodmenlife|software engineer intern",
+"last_seen": "2026-12-25",
+"locations": [
+"Omaha, NE"
+],
+"posted_ts": 1796277600,
+"rolling": false,
+"src": "simplify",
+"title": "Software Engineer Intern",
+"url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3007"
 },
 "simplify:woodward governor:28b10e18-b290-443b-b1ae-dca8536f1cd0": {
 "checked": "2026-11-22",
