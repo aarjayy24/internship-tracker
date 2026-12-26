@@ -1,6 +1,6 @@
 # Open Summer 2027 internships matching your filters
 
-Updated 2026-12-26 · 2458 roles · 131 with a stated deadline · 87 rolling
+Updated 2026-12-26 · 2480 roles · 131 with a stated deadline · 87 rolling
 
 **Apply by:** the posting's stated deadline · _rolling_ = reviewed as applications arrive, apply early · _—_ = no deadline stated (most big-tech internships), treat as rolling.
 
@@ -330,10 +330,14 @@ Updated 2026-12-26 · 2458 roles · 131 with a stated deadline · 87 rolling
 | NVIDIA | [NVIDIA 2027 Internships: Software Engineering](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 | NVIDIA | [NVIDIA 2027 Internships: Deep Learning](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 
-## Everyone else (2205)
+## Everyone else (2227)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
+| MonoSol | [Application Development Intern](https://monosol.rec.pro.ukg.net/MON1507MOLC/JobBoard/6e10b0b1-af98-47be-b3b1-35217fd176e7/OpportunityDetail?opportunityId=a3dacd16-48b5-43f0-b3c3-657cc0fd449e) | Chicago, IL | — | 2026-12-26 |  |
+| Air Transport Services Group | [Talent Acquisition Systems and Analytics Intern](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4) | Wilmington, OH | — | 2026-12-26 |  |
+| Air Transport Services Group | [ATG Intern Enterprise Data Analytics](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=0598548c-a614-4b32-befe-a6f60d726f65) | Wilmington, OH | — | 2026-12-26 |  |
+| Air Transport Services Group | [Data Analytics AI Intern](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=6f64f19c-2fb4-48da-ab24-581fb0da5685) | Wilmington, OH | — | 2026-12-26 |  |
 | STMicroelectronics | [Embedded Software Sensor Algorithm Intern - Algorithm Dev Engineer](https://stmicroelectronics.eightfold.ai/careers/job/563637173607734) | Santa Clara, CA | — | 2026-12-26 |  |
 | STMicroelectronics | [Embedded Software Development Intern - Audio DSP Platform, Embedded Software Design & Development](https://stmicroelectronics.eightfold.ai/careers/job/563637171891598) | Carmel, IN | — | 2026-12-26 |  |
 | STMicroelectronics | [Embedded Software Sensor Algorithm Intern - Algorithm Developer Engineer](https://stmicroelectronics.eightfold.ai/careers/job/563637173723240) | Santa Clara, CA | — | 2026-12-26 |  |
@@ -355,12 +359,12 @@ Updated 2026-12-26 · 2458 roles · 131 with a stated deadline · 87 rolling
 | Barge Design Solutions | [Digital Data and Analytics Intern](https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge) | Nashville, TN | — | 2026-12-26 |  |
 | Electronic Theatre Controls (ETC) | [Software Engineer Intern](https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply) | Middleton, WI | — | 2026-12-26 |  |
 | Mitsubishi Electric Research Laboratories | [Multi-Modal Sensing and Understanding Intern](https://merl.clearcompany.com/careers/jobs/5b5a8899-71d5-adab-fbe4-0ef527e247f9/apply) | Cambridge, MA | — | 2026-12-26 |  |
-| Mitsubishi Electric Research Laboratories | [Radar/Sensor Reasoning Models Intern](https://merl.clearcompany.com/careers/jobs/0d3855f7-b4e2-8dd2-3fb1-4d579610d849/apply) | Cambridge, MA | — | 2026-12-26 |  |
+| Mitsubishi Electric Research Laboratories | [Embodied AI & Humanoid Robotics Intern](https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply) | Cambridge, MA | — | 2026-12-26 |  |
+| Mitsubishi Electric Research Laboratories | [Audio Research Intern - Multiple Teams](https://merl.clearcompany.com/careers/jobs/8b60e0da-438a-580f-0975-4bb5524bdbcf/apply) | Cambridge, MA | — | 2026-12-26 |  |
+| Mitsubishi Electric Research Laboratories | [Data-Driven Estimation and Control for Spatiotemporal Dynamics Intern](https://merl.clearcompany.com/careers/jobs/8ee0515f-30c3-2dc9-a26e-72e6966451e5/apply) | Cambridge, MA | — | 2026-12-26 |  |
 | Mitsubishi Electric Research Laboratories | [Multimodal Algorithmic Reasoning Intern](https://merl.clearcompany.com/careers/jobs/f9569200-1b1b-fae1-dd3d-beab1b4ec3f9/apply) | Cambridge, MA | — | 2026-12-26 |  |
 | Mitsubishi Electric Research Laboratories | [Human-Robot Interaction Based on Multimodal Scene Understanding Intern](https://merl.clearcompany.com/careers/jobs/92b0962a-d0f2-d244-ccd2-494c790b7185/apply) | Cambridge, MA | — | 2026-12-26 |  |
-| Mitsubishi Electric Research Laboratories | [Data-Driven Estimation and Control for Spatiotemporal Dynamics Intern](https://merl.clearcompany.com/careers/jobs/8ee0515f-30c3-2dc9-a26e-72e6966451e5/apply) | Cambridge, MA | — | 2026-12-26 |  |
-| Mitsubishi Electric Research Laboratories | [Audio Research Intern - Multiple Teams](https://merl.clearcompany.com/careers/jobs/8b60e0da-438a-580f-0975-4bb5524bdbcf/apply) | Cambridge, MA | — | 2026-12-26 |  |
-| Mitsubishi Electric Research Laboratories | [Embodied AI & Humanoid Robotics Intern](https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply) | Cambridge, MA | — | 2026-12-26 |  |
+| Mitsubishi Electric Research Laboratories | [Radar/Sensor Reasoning Models Intern](https://merl.clearcompany.com/careers/jobs/0d3855f7-b4e2-8dd2-3fb1-4d579610d849/apply) | Cambridge, MA | — | 2026-12-26 |  |
 | Mitsubishi Electric Research Laboratories | [Embodied Multi-Agent Cooperation Intern](https://merl.clearcompany.com/careers/jobs/ecf84154-27c2-5e85-2619-24ac7a5093db/apply) | Cambridge, MA | — | 2026-12-26 |  |
 | Mitsubishi Electric Research Laboratories | [Multimodal Tracking and Imaging Intern](https://merl.clearcompany.com/careers/jobs/1cf7cd2d-0b32-d0a1-3965-55aeeef98905/apply) | Cambridge, MA | — | 2026-12-26 |  |
 | SLB | [Student Intern - Human Resources](https://slb.eightfold.ai/careers/job/563499734370972) | Houston, TX | — | 2026-12-26 |  |
@@ -440,7 +444,9 @@ Updated 2026-12-26 · 2458 roles · 131 with a stated deadline · 87 rolling
 | Randa Apparel & Accessories | [IT Product/Project Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1) | Rosemont, IL | — | 2026-12-26 |  |
 | Randa Apparel & Accessories | [Data Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1) | Farmers Branch, TX | — | 2026-12-26 |  |
 | Willis Re | [Catastrophe Analytics & Advisory Intern](https://willisre.wd107.myworkdayjobs.com/careers/job/Atlanta-US/Intern---Catastrophe-Analytics---Advisory_JR309) | Atlanta, GA | — | 2026-12-26 |  |
+| City of Huntsville | [GIS Technical Assistant Intern](https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0) | Huntsville, AL | — | 2026-12-26 |  |
 | Midwest Heritage | [Financial Data Analyst Intern](https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755) | West Des Moines, IA | Jan 6 (11d) | 2026-12-26 |  |
+| City of Mountain View | [Information Technology Intern - GIS](https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0) | Mountain View, CA | — | 2026-12-26 |  |
 | Ruan | [Application Development Intern](https://ruan.wd5.myworkdayjobs.com/ruan_careers/job/Des-Moines-IA/Apps-Dev-Intern---Summer-2027_2026-R124) | Des Moines, IA | — | 2026-12-26 |  |
 | Sargent & Lundy | [AI & Automation Intern](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986) | Chicago, IL | — | 2026-12-26 |  |
 | Sargent & Lundy | [Software Engineer Intern - Summer 2027](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889) | Chicago, IL | — | 2026-12-26 |  |
@@ -449,23 +455,33 @@ Updated 2026-12-26 · 2458 roles · 131 with a stated deadline · 87 rolling
 | DwyerOmega | [Applied AI Intern](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Applied-AI-Intern_JR_1030) | Remote in USA | — | 2026-12-26 |  |
 | DwyerOmega | [Software Engineer Intern](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Westerville-Ohio/Software-Engineering-Intern_JR_1213) | Westerville, OH | — | 2026-12-26 |  |
 | Energy Transfer Partners | [Engineering Intern](https://energytransfer.wd503.myworkdayjobs.com/ET/job/Houston-Texas/Intern---Engineering---DIG_JR_2610003882-1) | Houston, TX | — | 2026-12-26 |  |
+| Publishers Circulation Fulfillment | [IT Intern - Software Development](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470) | Remote in USA | — | 2026-12-26 |  |
 | Take Two | [Analytics Intern](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494689) | NYC | — | 2026-12-26 |  |
 | Take Two | [Data Intelligence Analyst Intern](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494569) | NYC | — | 2026-12-26 |  |
+| Central Arizona Project | [Data Science Intern - Water Resources](https://www.governmentjobs.com/careers/capaz/jobs/5582298-0) | Phoenix, AZ | — | 2026-12-26 |  |
 | Selective Insurance | [IT Data Engineering Intern](https://selective.wd504.myworkdayjobs.com/selective_insurance_careers/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029) | Charlotte, NC | — | 2026-12-26 |  |
 | Endeavour | [BIM & VDC AI Automation Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009) | Remote in USA | — | 2026-12-26 |  |
+| Merced County | [Geographic Information Systems (GIS) Intern](https://www.governmentjobs.com/careers/merced/jobs/5583123-0) | Merced, CA | — | 2026-12-26 |  |
 | Imerys | [Engineering Intern](https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Johns-Creek-Georgia-USA/Engineering-Intern_REQ-12379) | Johns Creek, GA | — | 2026-12-26 |  |
 | iManage | [Applied AI Intern](https://job-boards.greenhouse.io/imanage/jobs/4551811009) | Chicago, IL | — | 2026-12-26 |  |
+| City of Altamonte Springs | [Geographical Information System Intern](https://www.governmentjobs.com/careers/altamontespringsfl/jobs/5578691-0) | Altamonte Springs, FL | — | 2026-12-26 |  |
 | MiTek | [AI Intern](https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/AI-Intern_R06667-6) | Greenwood Village, CO | — | 2026-12-26 |  |
 | ENFOS | [Software Engineer Intern](https://job-boards.greenhouse.io/enfos/jobs/4547269009) | Durham, NC, Chicago, IL | — | 2026-12-26 |  |
 | City of Lawrence, Kansas | [Homeless Solutions Data and Performance Intern](https://jobs.dayforcehcm.com/en-US/cityoflawrence/CANDIDATEPORTAL/jobs/4865) | Lawrence, KS | — | 2026-12-26 |  |
 | City of College Station | [GIS Intern](https://www.governmentjobs.com/careers/cstx/jobs/5576276-0) | College Station, TX | — | 2026-12-26 |  |
+| City of Redlands | [Work Experience Program Intern - Geographic Information Systems, GIS](https://www.governmentjobs.com/careers/redlands/jobs/5529500-0) | Redlands, CA | — | 2026-12-26 |  |
 | Imerys | [Geology Intern](https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Johns-Creek-Georgia-USA/Geology-Intern_REQ-12358) | Johns Creek, GA | Jun 1 (157d) | 2026-12-26 |  |
 | Lanteris Space Systems | [Flight Software Integrated Computer Unit Intern - ICU](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631) | Palo Alto, CA | — | 2026-12-26 |  |
 | IMG Academy | [Research and Insights Intern - Summer 2027](https://jobs.dayforcehcm.com/en-US/imgacademy/imgacademycorporatecareers/jobs/10799) | Bradenton, FL | — | 2026-12-26 |  |
 | State of Iowa | [Data Analytics and Visualization Intern](https://www.governmentjobs.com/careers/iowa/jobs/5567242-0) | Des Moines, IA | — | 2026-12-26 |  |
+| City of Saint Paul | [GIS Engineering Intern](https://www.governmentjobs.com/careers/stpaul/jobs/5563764-0) | St Paul, MN | — | 2026-12-26 |  |
 | E-gineering | [Software Development Intern](https://job-boards.greenhouse.io/eginterns/jobs/8770427002) | Indianapolis, IN | Feb 12 (48d) | 2026-12-26 |  |
+| Girl Scouts of Eastern Missouri | [Data Quality Intern](https://www.paycomonline.net/v4/ats/web.php/portal/1dd871d3f35d320c2e0886b85a9ba42e/jobs/291679) | St. Louis, MO | — | 2026-12-26 |  |
 | Lennar | [Data Engineer Intern - Growth Specialist](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Future-Builder---Growth-Specialist_R26_0000004516) | Miami, FL | — | 2026-12-26 |  |
+| Fairfax Water | [Technical Services Aide Intern](https://www.governmentjobs.com/careers/fairfaxwater/jobs/5561422-0) | Fairfax, VA | — | 2026-12-26 |  |
+| Roto | [Creative Developer Intern](https://www.paycomonline.net/v4/ats/web.php/portal/377a7509b27beb339c9f247923b149f0/jobs/141319) | Dublin, OH | — | 2026-12-26 |  |
 | Mazda Toyota Manufacturing USA | [Paint Department Intern](https://mtmus.wd5.myworkdayjobs.com/MTM-Internships/job/Huntsville/Intern--Paint-Department_REQ003403) | Huntsville, AL | Jan 4 (9d) | 2026-12-26 |  |
+| Publishers Circulation Fulfillment | [Geographic Information System Intern](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/195412) | Belleville, NJ | — | 2026-12-26 |  |
 | Fund for Public Health in New York City | [Food Access Data Intern](https://jobs.dayforcehcm.com/en-US/fphny/candidateportal/jobs/3882) | Brooklyn, NY | — | 2026-12-26 |  |
 | ENFOS | [Software Engineer Intern](https://job-boards.greenhouse.io/enfos/jobs/4469165009) | Durham, NC, Chicago, IL | — | 2026-12-26 |  |
 | Regeneron Pharmaceuticals | [Workplace Strategy & Planning Analytics Intern](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154) | Tarrytown, NY | — | 2026-12-26 |  |
@@ -488,10 +504,16 @@ Updated 2026-12-26 · 2458 roles · 131 with a stated deadline · 87 rolling
 | The Imagine Group | [Software Development Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4510538) | Shakopee, MN | — | 2026-12-26 |  |
 | Regeneron Pharmaceuticals | [Data Analytics & Digital Tools Co-op](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Co-op-Data-Analytics---Digital-Tools--IOPS-_R50983) | Rensselaer, NY | — | 2026-12-26 |  |
 | Lennar | [Software Engineer Intern](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Software-Engineering_R26_0000004291) | Miami, FL | — | 2026-12-26 |  |
+| Dimensional Innovations | [Creative Technology Intern](https://www.paycomonline.net/v4/ats/web.php/portal/51fd92324c8b2195d32bd3db9eaccd81/jobs/223288) | Overland Park, KS | — | 2026-12-26 |  |
+| City of Panama City Beach | [GIS Intern](https://www.governmentjobs.com/careers/pcbgov/jobs/5488272-0) | Panama City Beach, FL | — | 2026-12-26 |  |
 | Greystar Worldwide | [Analytics Engineering Intern](https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Texas-Remote-Texas-TX/Analytics-Engineering-Intern_R0201258) | Texas, South Carolina, Georgia, Michigan | — | 2026-12-26 |  |
 | ATB Technologies | [AI Agent & Data Quality Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4504169) | Chesterfield, MO | — | 2026-12-26 |  |
+| Navitas Semiconductor | [Wafer Yield & Data Analytics Intern](https://www.paycomonline.net/v4/ats/web.php/portal/3c27575bd9ba1c74b2dffccac98e3f6d/jobs/357156) | Torrance, CA | — | 2026-12-26 |  |
 | Greystar Worldwide | [Data Engineering Intern](https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Michigan-Remote-Michigan-MI/Data-Engineering-Intern_R0200240) | Michigan | — | 2026-12-26 |  |
+| Lynco Products | [Front End Developer Intern](https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/149460) | Milan, IL | — | 2026-12-26 |  |
+| MP+F | [Data Analytics Intern](https://www.paycomonline.net/v4/ats/web.php/portal/36548108bfd6aa9c7bfff39c4536ff4f/jobs/313067) | Nashville, TN | — | 2026-12-26 |  |
 | Toyota | [TFS Data & Technology Intern](https://toyota.wd503.myworkdayjobs.com/TMNA_College/job/Plano-Texas/Toyota-Financial-Services-2027-Internship-Opportunities---Internal-Referral_10334324) | Plano, TX | Mar 12 (76d) | 2026-12-26 |  |
+| Lynco Products | [Full Stack Software Development Intern](https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/147363) | Milan, IL | — | 2026-12-26 |  |
 | State of Michigan | [Evaluation Intern](https://www.governmentjobs.com/careers/michigan/jobs/5392048-0) | Lansing, MI | — | 2026-12-26 |  |
 | Lockheed Martin | [Software Engineer Intern](https://lockheedmartin.eightfold.ai/careers/job/996478257928) | Archbald, PA | — | 2026-12-25 |  |
 | Lockheed Martin | [Software Engineer Intern - Simulation, RMS Core](https://lockheedmartin.eightfold.ai/careers/job/996478289395) | Orlando, FL | — | 2026-12-25 |  |
