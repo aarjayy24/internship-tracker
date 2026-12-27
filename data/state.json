@@ -1,10 +1,8 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 79,
-"greenhouse:xai": 78,
-"workday:intel": 5,
-"workday:nvidia": 2
+"ashby:cursor": 80,
+"greenhouse:xai": 79
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -9333,7 +9331,7 @@
 "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/AI-ML-Research-Intern--Physical-Intelligence--PhD-_R269545"
 },
 "simplify:analog devices:ea567e46-a89a-4049-9f04-cee54039f57e": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "Analog Devices",
 "deadline": null,
 "first_seen": "2026-11-28",
@@ -9950,7 +9948,7 @@
 "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Scientist-Intern---Master-s--Santa-Clara--CA-_R2627691"
 },
 "simplify:applied materials:b4b316f2-73f4-4cbc-acd9-c0cc67ba0d78": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "Applied Materials",
 "deadline": "2026-11-30",
 "first_seen": "2026-11-28",
@@ -36553,7 +36551,7 @@
 "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439"
 },
 "simplify:general motors:51f8bc81-fb4a-4a5c-90e5-46bcc29060d5": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "General Motors",
 "deadline": null,
 "first_seen": "2026-10-15",
@@ -36589,7 +36587,7 @@
 "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---AI-ML-Engineer--Autonomous-Vehicle-ML-Infrastructure_JR-202622410"
 },
 "simplify:general motors:5bd58f05-8a17-476f-a4c0-656a474b97fd": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "General Motors",
 "deadline": null,
 "first_seen": "2026-10-15",
@@ -50316,7 +50314,7 @@
 "url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Scanning-Electron-Microscopy-Digital-Twin_2642805-1"
 },
 "simplify:kla:842f68f2-2137-4e8d-ae9e-5949433c82d2": {
-"checked": "2026-12-18",
+"checked": "2026-12-27",
 "company": "KLA",
 "deadline": null,
 "first_seen": "2026-11-28",
@@ -72862,7 +72860,9 @@
 "url": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Environment--Health---Safety-Training---Analytics_R53151-2"
 },
 "simplify:regeneron pharmaceuticals:fe876549-f88f-433e-a202-336319e2be2e": {
+"checked": "2026-12-27",
 "company": "Regeneron Pharmaceuticals",
+"deadline": null,
 "first_seen": "2026-12-26",
 "first_seen_ts": 1798292091.8045154,
 "flags": [],
@@ -72872,6 +72872,7 @@
 "Rensselaer, NY"
 ],
 "posted_ts": 1790899200,
+"rolling": false,
 "src": "simplify",
 "title": "Data Analytics & Digital Tools Co-op",
 "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Co-op-Data-Analytics---Digital-Tools--IOPS-_R50983"
@@ -84851,7 +84852,7 @@
 "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274"
 },
 "simplify:state street:3e811bdb-1ce3-43d7-a618-e245b46faddf": {
-"checked": "2026-12-19",
+"checked": "2026-12-27",
 "company": "State Street",
 "deadline": "2026-12-31",
 "first_seen": "2026-11-28",
@@ -84887,7 +84888,7 @@
 "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1"
 },
 "simplify:state street:4697bb13-acc9-434d-91d4-4787cc82510c": {
-"checked": "2026-12-19",
+"checked": "2026-12-27",
 "company": "State Street",
 "deadline": "2026-12-31",
 "first_seen": "2026-11-28",
@@ -103474,7 +103475,7 @@
 "first_seen_ts": 1796898191.6761322,
 "flags": [],
 "key": "intel|ai intern",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "locations": [
 "PRC, Shenzhen"
 ],
