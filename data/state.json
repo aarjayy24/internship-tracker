@@ -1,11 +1,10 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 76,
-"greenhouse:xai": 75,
-"workday:adobe": 2,
-"workday:intel": 2,
-"workday:nvidia": 2
+"ashby:cursor": 77,
+"greenhouse:xai": 76,
+"microsoft": 1,
+"workday:intel": 3
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -13462,7 +13461,7 @@
 "url": "https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US----CA---Escondido-Facility/Software-Engineering-Intern_4645"
 },
 "simplify:baird:1aa6e8d4-d2f5-4576-aa40-3d90a8e9e209": {
-"checked": "2026-12-18",
+"checked": "2026-12-27",
 "company": "Baird",
 "deadline": null,
 "first_seen": "2026-11-05",
@@ -22590,6 +22589,24 @@
 "title": "Software & Field Technology Intern IS",
 "url": "https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/167672"
 },
+"simplify:clear:898fe374-8d7c-439a-a8ae-7f501439fcdd": {
+"checked": "2026-12-27",
+"company": "CLEAR",
+"deadline": null,
+"first_seen": "2026-12-27",
+"first_seen_ts": 1798356708.4086254,
+"flags": [],
+"key": "clear|conversational ai member experience intern",
+"last_seen": "2026-12-27",
+"locations": [
+"NYC"
+],
+"posted_ts": 1798337873,
+"rolling": false,
+"src": "simplify",
+"title": "Conversational AI & Member Experience Intern",
+"url": "https://job-boards.greenhouse.io/clear/jobs/8507036"
+},
 "simplify:cleveland-cliffs:d7aa686a-75f3-47ef-b6da-5f9cd9b85c2a": {
 "checked": "2026-10-20",
 "company": "Cleveland-Cliffs",
@@ -27730,7 +27747,7 @@
 "url": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Analyst-Intern--Summer-2027-_JR15148"
 },
 "simplify:draftkings:bf7be755-266e-4016-ad50-096a56afdd42": {
-"checked": "2026-12-18",
+"checked": "2026-12-27",
 "company": "DraftKings",
 "deadline": null,
 "first_seen": "2026-11-24",
@@ -35014,7 +35031,7 @@
 "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852"
 },
 "simplify:genentech:e23d1598-51e5-494d-8674-91600a5e5ec6": {
-"checked": "2026-12-18",
+"checked": "2026-12-27",
 "company": "Genentech",
 "deadline": "2026-12-28",
 "first_seen": "2026-12-15",
@@ -37278,7 +37295,7 @@
 "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Electrical-Test-Engineering-Intern--Summer-2027-_JR-2604641"
 },
 "simplify:globalfoundries:ec960685-32ba-4b85-a1ed-2584192d31aa": {
-"checked": "2026-12-17",
+"checked": "2026-12-27",
 "company": "GlobalFoundries",
 "deadline": null,
 "first_seen": "2026-11-11",
@@ -44256,7 +44273,9 @@
 "url": "https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Johns-Creek-Georgia-USA/Geology-Intern_REQ-12358"
 },
 "simplify:imerys:c0f8a82e-8949-4c3f-aeee-d5a3b3fcccf9": {
+"checked": "2026-12-27",
 "company": "Imerys",
+"deadline": "2027-04-30",
 "first_seen": "2026-12-26",
 "first_seen_ts": 1798292091.8046572,
 "flags": [],
@@ -44266,6 +44285,7 @@
 "Johns Creek, GA"
 ],
 "posted_ts": 1797379200,
+"rolling": false,
 "src": "simplify",
 "title": "Engineering Intern",
 "url": "https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Johns-Creek-Georgia-USA/Engineering-Intern_REQ-12379"
@@ -49678,7 +49698,7 @@
 "url": "https://www.kkr.com/careers/student-careers/student-career-opportunities/post?gh_jid=6200944004"
 },
 "simplify:kla corporation:0c31db02-1b9a-4cc0-81b4-25d414bc07db": {
-"checked": "2026-12-18",
+"checked": "2026-12-27",
 "company": "KLA Corporation",
 "deadline": null,
 "first_seen": "2026-11-05",
@@ -49732,7 +49752,7 @@
 "url": "https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Research-Scientist-Intern---Coating-Characterization_2642033-1"
 },
 "simplify:kla corporation:3d71ef5f-cb4f-44eb-88bf-4d43eeb0b33c": {
-"checked": "2026-12-18",
+"checked": "2026-12-27",
 "company": "KLA Corporation",
 "deadline": null,
 "first_seen": "2026-11-05",
@@ -68629,7 +68649,7 @@
 "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Autonomous-Processing-Research---Development-Internship_REQ_0000084114-1"
 },
 "simplify:pennsylvania state university:db089b66-2eb9-4065-b881-267a2232df72": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "Pennsylvania State University",
 "deadline": null,
 "first_seen": "2026-10-23",
@@ -68665,7 +68685,7 @@
 "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/R-D-Engineer-Intern_REQ_0000082444-1"
 },
 "simplify:pennsylvania state university:f9bd3523-3160-485e-9a7a-8d91620b01d0": {
-"checked": "2026-12-18",
+"checked": "2026-12-27",
 "company": "Pennsylvania State University",
 "deadline": null,
 "first_seen": "2026-10-30",
@@ -81696,7 +81716,7 @@
 "url": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Folsom-CA/Software-Engineering-Intern--Summer-2027-_R0030761-1"
 },
 "simplify:sierra space:955f9057-3b81-448d-8411-92be965c2e8a": {
-"checked": "2026-12-17",
+"checked": "2026-12-27",
 "company": "Sierra Space",
 "deadline": null,
 "first_seen": "2026-11-23",
@@ -83794,6 +83814,24 @@
 "src": "simplify",
 "title": "Data & Reporting Analyst Intern",
 "url": "https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d/apply"
+},
+"simplify:spotlight:6ae6fedd-2bf1-4a8e-8194-1a1583ecc04f": {
+"checked": "2026-12-27",
+"company": "Spotlight",
+"deadline": null,
+"first_seen": "2026-12-27",
+"first_seen_ts": 1798356708.4086125,
+"flags": [],
+"key": "spotlight|software development intern",
+"last_seen": "2026-12-27",
+"locations": [
+"Kansas City, MO"
+],
+"posted_ts": 1796226642,
+"rolling": false,
+"src": "simplify",
+"title": "Software Development Intern",
+"url": "https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor"
 },
 "simplify:spring venture group:084c0466-e830-44e2-8928-73de5c92b614": {
 "checked": "2026-11-03",
@@ -88159,7 +88197,7 @@
 "url": "https://jobs.ashbyhq.com/terranova/b6ce03c4-07b6-45e1-94e9-24b3ec17d942/application?embed=true"
 },
 "simplify:terranova:b5533da0-b5e3-4009-a4a4-af5226044a46": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "Terranova",
 "deadline": null,
 "first_seen": "2026-12-13",
@@ -94122,7 +94160,7 @@
 "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineering-Intern_R57676"
 },
 "simplify:trimble:edcb0851-74cc-4eda-8752-622b149fc905": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "Trimble",
 "deadline": "2027-01-07",
 "first_seen": "2026-11-04",
@@ -94652,7 +94690,7 @@
 "first_seen_ts": 1790812543.9791486,
 "flags": [],
 "key": "tyler technologies|software development intern summer 2027",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "locations": [
 "Yarmouth, ME",
 "Orono, ME",
@@ -95332,7 +95370,7 @@
 "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Data-Science---AI-Intern_R100102144"
 },
 "simplify:university of miami:c8aff201-eb9c-4dd1-93a0-28f75c4b2c3c": {
-"checked": "2026-12-19",
+"checked": "2026-12-27",
 "company": "University of Miami",
 "deadline": null,
 "first_seen": "2026-10-31",
@@ -97911,7 +97949,7 @@
 "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Research-Analytics---Insights_36064R-2"
 },
 "simplify:vizient:3efa186d-e0bf-4524-bbed-3899a3ea2a5e": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "Vizient",
 "deadline": null,
 "first_seen": "2026-11-07",
@@ -102850,14 +102888,14 @@
 "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6266006004"
 },
 "workday:adobe:R171519": {
-"checked": "2026-12-17",
+"checked": "2026-12-27",
 "company": "Adobe",
 "deadline": "2027-06-11",
 "first_seen": "2026-09-28",
 "first_seen_ts": 1790573041.9903877,
 "flags": [],
 "key": "adobe|2027 intern machine learning engineer",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "locations": [
 "6 Locations"
 ],
@@ -102868,14 +102906,14 @@
 "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Machine-Learning-Engineer_R171519"
 },
 "workday:adobe:R171666": {
-"checked": "2026-12-18",
+"checked": "2026-12-27",
 "company": "Adobe",
 "deadline": null,
 "first_seen": "2026-09-28",
 "first_seen_ts": 1790573041.990391,
 "flags": [],
 "key": "adobe|2027 intern software engineer",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "locations": [
 "7 Locations"
 ],
@@ -102886,14 +102924,14 @@
 "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666"
 },
 "workday:adobe:R172064": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "Adobe",
 "deadline": null,
 "first_seen": "2026-10-05",
 "first_seen_ts": 1791238749.4626484,
 "flags": [],
 "key": "adobe|2027 intern applied and research scientist engineer",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "locations": [
 "San Jose"
 ],
@@ -102940,14 +102978,14 @@
 "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Data--AI---Innovation_R172997"
 },
 "workday:adobe:R172998": {
-"checked": "2026-12-17",
+"checked": "2026-12-27",
 "company": "Adobe",
 "deadline": null,
 "first_seen": "2026-10-19",
 "first_seen_ts": 1792437343.4188387,
 "flags": [],
 "key": "adobe|2027 intern ai architecture",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "locations": [
 "San Jose"
 ],
@@ -102958,14 +102996,14 @@
 "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998"
 },
 "workday:adobe:R173000": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "Adobe",
 "deadline": null,
 "first_seen": "2026-10-19",
 "first_seen_ts": 1792437343.4188454,
 "flags": [],
 "key": "adobe|2027 intern security engineer",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "locations": [
 "Lehi"
 ],
@@ -102976,14 +103014,14 @@
 "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Lehi/XMLNAME-2027-Intern---Security-Engineer_R173000"
 },
 "workday:adobe:R173001": {
-"checked": "2026-12-17",
+"checked": "2026-12-27",
 "company": "Adobe",
 "deadline": null,
 "first_seen": "2026-10-20",
 "first_seen_ts": 1792525599.350399,
 "flags": [],
 "key": "adobe|2027 intern security engineer",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "locations": [
 "San Jose"
 ],
@@ -102994,14 +103032,14 @@
 "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Security-Engineer_R173001"
 },
 "workday:adobe:R173015": {
-"checked": "2026-12-17",
+"checked": "2026-12-27",
 "company": "Adobe",
 "deadline": null,
 "first_seen": "2026-10-19",
 "first_seen_ts": 1792414911.9162621,
 "flags": [],
 "key": "adobe|2027 intern software engineer",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "locations": [
 "Basel"
 ],
@@ -103048,16 +103086,19 @@
 "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Yerevan/XMLNAME-2027-Intern--Software-Engineer_R173019"
 },
 "workday:adobe:R173509": {
+"checked": "2026-12-27",
 "company": "Adobe",
+"deadline": null,
 "first_seen": "2026-12-24",
 "first_seen_ts": 1798099038.9351106,
 "flags": [],
 "key": "adobe|2027 intern gtm ai engineer intern",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "locations": [
 "San Jose"
 ],
 "posted_ts": null,
+"rolling": false,
 "src": "workday:adobe",
 "title": "2027 Intern - GTM AI Engineer Intern",
 "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509"
@@ -103070,7 +103111,7 @@
 "first_seen_ts": 1798099038.9351208,
 "flags": [],
 "key": "adobe|2027 intern gtm ai product management intern",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "locations": [
 "San Jose"
 ],
@@ -103405,14 +103446,14 @@
 "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044"
 },
 "workday:nvidia:JR2023491": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "NVIDIA",
 "deadline": null,
 "first_seen": "2026-09-28",
 "first_seen_ts": 1790573041.990338,
 "flags": [],
 "key": "nvidia|nvidia 2027 internships deep learning computer architecture",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "locations": [
 "US, CA, Santa Clara"
 ],
@@ -103423,14 +103464,14 @@
 "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning-Computer-Architecture_JR2023491"
 },
 "workday:nvidia:JR2023492": {
-"checked": "2026-12-17",
+"checked": "2026-12-27",
 "company": "NVIDIA",
 "deadline": null,
 "first_seen": "2026-09-28",
 "first_seen_ts": 1790573041.9903336,
 "flags": [],
 "key": "nvidia|nvidia 2027 internships systems software engineering",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "locations": [
 "US, CA, Santa Clara"
 ],
@@ -103441,14 +103482,14 @@
 "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492"
 },
 "workday:nvidia:JR2023495": {
-"checked": "2026-12-17",
+"checked": "2026-12-27",
 "company": "NVIDIA",
 "deadline": null,
 "first_seen": "2026-09-28",
 "first_seen_ts": 1790573041.990342,
 "flags": [],
 "key": "nvidia|nvidia 2027 internships software engineering",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "locations": [
 "US, CA, Santa Clara"
 ],
@@ -103466,7 +103507,7 @@
 "first_seen_ts": 1790573041.9903455,
 "flags": [],
 "key": "nvidia|nvidia 2027 internships deep learning",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "locations": [
 "US, CA, Santa Clara"
 ],
@@ -103615,14 +103656,14 @@
 "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Software-Engineer--Simulation-and-Virtualization--RDSS-Intern-_JR2025783"
 },
 "workday:nvidia:JR2030226": {
-"checked": "2026-12-17",
+"checked": "2026-12-27",
 "company": "NVIDIA",
 "deadline": null,
 "first_seen": "2026-11-24",
 "first_seen_ts": 1795525096.8929694,
 "flags": [],
 "key": "nvidia|software engineering intern",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "locations": [
 "Armenia Yerevan"
 ],

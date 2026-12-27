@@ -1,6 +1,6 @@
 # Open Summer 2027 internships matching your filters
 
-Updated 2026-12-27 · 2483 roles · 131 with a stated deadline · 87 rolling
+Updated 2026-12-27 · 2486 roles · 132 with a stated deadline · 87 rolling
 
 **Apply by:** the posting's stated deadline · _rolling_ = reviewed as applications arrive, apply early · _—_ = no deadline stated (most big-tech internships), treat as rolling.
 
@@ -334,10 +334,11 @@ Updated 2026-12-27 · 2483 roles · 131 with a stated deadline · 87 rolling
 | NVIDIA | [NVIDIA 2027 Internships: Software Engineering](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 | NVIDIA | [NVIDIA 2027 Internships: Deep Learning](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 
-## Everyone else (2230)
+## Everyone else (2233)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
+| CLEAR | [Conversational AI & Member Experience Intern](https://job-boards.greenhouse.io/clear/jobs/8507036) | NYC | — | 2026-12-27 |  |
 | Data Device Corporation | [Software Engineer Intern - Software](https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply) | Poway, CA | — | 2026-12-27 |  |
 | Kentucky Personnel Cabinet | [Team Kentucky Internship Program - Health & Family Services, Office of Data Analytics](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet) | Frankfort, KY | — | 2026-12-27 |  |
 | Cuyahoga Community College | [Computer Science Intern](https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c) | Parma, OH | — | 2026-12-27 |  |
@@ -345,6 +346,7 @@ Updated 2026-12-27 · 2483 roles · 131 with a stated deadline · 87 rolling
 | Fishbeck | [Data Science and AI/Machine Learning Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421) | Grand Rapids, MI | — | 2026-12-27 |  |
 | Village of Hoffman Estates | [Spatial Technology Intern](https://www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0) | Hoffman Estates, IL | — | 2026-12-27 |  |
 | Tampa Bay Water | [Demand Management Co-op](https://www.governmentjobs.com/careers/tampabaywater/jobs/5581153-0) | Clearwater, FL | — | 2026-12-27 |  |
+| Spotlight | [Software Development Intern](https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor) | Kansas City, MO | — | 2026-12-27 |  |
 | MonoSol | [Application Development Intern](https://monosol.rec.pro.ukg.net/MON1507MOLC/JobBoard/6e10b0b1-af98-47be-b3b1-35217fd176e7/OpportunityDetail?opportunityId=a3dacd16-48b5-43f0-b3c3-657cc0fd449e) | Chicago, IL | — | 2026-12-26 |  |
 | Air Transport Services Group | [Talent Acquisition Systems and Analytics Intern](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4) | Wilmington, OH | — | 2026-12-26 |  |
 | Air Transport Services Group | [ATG Intern Enterprise Data Analytics](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=0598548c-a614-4b32-befe-a6f60d726f65) | Wilmington, OH | — | 2026-12-26 |  |
@@ -473,7 +475,7 @@ Updated 2026-12-27 · 2483 roles · 131 with a stated deadline · 87 rolling
 | Selective Insurance | [IT Data Engineering Intern](https://selective.wd504.myworkdayjobs.com/selective_insurance_careers/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029) | Charlotte, NC | — | 2026-12-26 |  |
 | Endeavour | [BIM & VDC AI Automation Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009) | Remote in USA | — | 2026-12-26 |  |
 | Merced County | [Geographic Information Systems (GIS) Intern](https://www.governmentjobs.com/careers/merced/jobs/5583123-0) | Merced, CA | — | 2026-12-26 |  |
-| Imerys | [Engineering Intern](https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Johns-Creek-Georgia-USA/Engineering-Intern_REQ-12379) | Johns Creek, GA | — | 2026-12-26 |  |
+| Imerys | [Engineering Intern](https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Johns-Creek-Georgia-USA/Engineering-Intern_REQ-12379) | Johns Creek, GA | Apr 30 (124d) | 2026-12-26 |  |
 | iManage | [Applied AI Intern](https://job-boards.greenhouse.io/imanage/jobs/4551811009) | Chicago, IL | — | 2026-12-26 |  |
 | City of Altamonte Springs | [Geographical Information System Intern](https://www.governmentjobs.com/careers/altamontespringsfl/jobs/5578691-0) | Altamonte Springs, FL | — | 2026-12-26 |  |
 | MiTek | [AI Intern](https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/AI-Intern_R06667-6) | Greenwood Village, CO | — | 2026-12-26 |  |
@@ -2160,6 +2162,7 @@ Updated 2026-12-27 · 2483 roles · 131 with a stated deadline · 87 rolling
 | Varda Space | [Flight Software Intern](https://job-boards.greenhouse.io/vardaspace/jobs/8010159003) | El Segundo, CA | — | 2026-10-01 |  |
 | Peraton | [Software Engineering Co-op](https://careers-peraton.icims.com/jobs/171547/job?mobile=true&needsRedirect=false) | San Diego, CA | — | 2026-09-30 |  |
 | Muon Space | [Flight Software Engineer Intern](https://job-boards.greenhouse.io/muonspace/jobs/5247725007) | San Jose, CA | — | 2026-09-30 |  |
+| Tyler Technologies | [Software Development Intern - Summer 2027](https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false) | Yarmouth, ME, Orono, ME, Falmouth, ME | — | 2026-09-30 |  |
 | Ramp | [Applied Scientist Intern](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956) | New York, NY (HQ) | — | 2026-09-30 |  |
 | Honeywell | [Software Engineering Co-op](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158957) | United States | — | 2026-09-29 |  |
 | Cloudflare | [Software Engineer Intern](https://boards.greenhouse.io/cloudflare/jobs/8199958) | Austin, TX | rolling | 2026-09-29 |  |
