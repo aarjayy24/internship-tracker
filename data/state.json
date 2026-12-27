@@ -1,10 +1,11 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 77,
-"greenhouse:xai": 76,
-"microsoft": 1,
-"workday:intel": 3
+"ashby:cursor": 78,
+"greenhouse:xai": 77,
+"workday:adobe": 1,
+"workday:intel": 4,
+"workday:nvidia": 1
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -5078,7 +5079,7 @@
 "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Technical-Support-Consultant_R172786"
 },
 "simplify:adobe:a9900edf-029b-4f1e-98cb-a9a1c96f11b3": {
-"checked": "2026-12-19",
+"checked": "2026-12-27",
 "company": "Adobe",
 "deadline": null,
 "first_seen": "2026-09-28",
@@ -5360,7 +5361,7 @@
 "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Summer-2027-Software-Engineering-Intern_8550"
 },
 "simplify:aerovironment:8c0bbf30-cc5d-4444-80ab-18c049d9e4dc": {
-"checked": "2026-12-18",
+"checked": "2026-12-27",
 "company": "AeroVironment",
 "deadline": null,
 "first_seen": "2026-12-08",
@@ -8879,6 +8880,42 @@
 "src": "simplify",
 "title": "Software Developer Intern",
 "url": "https://americanfidelity.wd5.myworkdayjobs.com/External/job/Oklahoma-City-Oklahoma/Software-Developer-Innovation-Internship_JR1118"
+},
+"simplify:american industrial transport:2b1ac3f8-c8d7-48a9-aa87-c6865a53c957": {
+"checked": "2026-12-27",
+"company": "American Industrial Transport",
+"deadline": null,
+"first_seen": "2026-12-27",
+"first_seen_ts": 1798382819.491914,
+"flags": [],
+"key": "american industrial transport|data analytics intern",
+"last_seen": "2026-12-27",
+"locations": [
+"St Charles, MO"
+],
+"posted_ts": 1798367937,
+"rolling": false,
+"src": "simplify",
+"title": "Data & Analytics Intern",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897847260_114&requisitionId=9200897847260_114"
+},
+"simplify:american industrial transport:88ffd4ee-2656-40f0-9bcd-9d7e37b07e72": {
+"checked": "2026-12-27",
+"company": "American Industrial Transport",
+"deadline": null,
+"first_seen": "2026-12-27",
+"first_seen_ts": 1798382819.4919088,
+"flags": [],
+"key": "american industrial transport|software development quality assurance intern",
+"last_seen": "2026-12-27",
+"locations": [
+"St Charles, MO"
+],
+"posted_ts": 1798367938,
+"rolling": false,
+"src": "simplify",
+"title": "Software Development & Quality Assurance Intern",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160"
 },
 "simplify:american trim:fccdc489-237c-452f-8e3a-9a578237801b": {
 "checked": "2026-12-25",
@@ -15336,7 +15373,7 @@
 "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Software-Developer-Internship---Graduate_R71434"
 },
 "simplify:blue origin:da26fe6e-792a-47e7-aeda-05389a823662": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "Blue Origin",
 "deadline": null,
 "first_seen": "2026-10-14",
@@ -16410,9 +16447,9 @@
 "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Atlanta-GA/University--2027-Summer-Games-Data-Scientist-Intern_R0248140"
 },
 "simplify:booz allen:b06b44c1-8094-4f23-9c9d-e0e32d771e99": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "Booz Allen",
-"deadline": "2027-03-07",
+"deadline": "2026-12-31",
 "first_seen": "2026-12-09",
 "first_seen_ts": 1796799582.7610996,
 "flags": [],
@@ -22589,6 +22626,24 @@
 "title": "Software & Field Technology Intern IS",
 "url": "https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/167672"
 },
+"simplify:clear:25c61361-a832-45f9-85f8-46bfb5d38014": {
+"checked": "2026-12-27",
+"company": "CLEAR",
+"deadline": null,
+"first_seen": "2026-12-27",
+"first_seen_ts": 1798382819.4918966,
+"flags": [],
+"key": "clear|engineering intern",
+"last_seen": "2026-12-27",
+"locations": [
+"NYC"
+],
+"posted_ts": 1798345035,
+"rolling": false,
+"src": "simplify",
+"title": "Engineering Intern",
+"url": "https://job-boards.greenhouse.io/clear/jobs/8501848"
+},
 "simplify:clear:898fe374-8d7c-439a-a8ae-7f501439fcdd": {
 "checked": "2026-12-27",
 "company": "CLEAR",
@@ -27892,7 +27947,7 @@
 "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181"
 },
 "simplify:draper:c2323a35-fd04-4724-ad64-f1ae8032c2ac": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "Draper",
 "deadline": null,
 "first_seen": "2026-12-11",
@@ -34235,7 +34290,7 @@
 "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Atlanta/SCS-Commercial-Intern------AI-Data-Mining-Agent_R5055036-2"
 },
 "simplify:ge vernova:27f7972c-6c75-4105-bd5b-ad5e7966c324": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "GE Vernova",
 "deadline": "2027-01-08",
 "first_seen": "2026-12-19",
@@ -34452,7 +34507,7 @@
 "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050026-1"
 },
 "simplify:ge vernova:7fceecb7-8049-4f56-b545-8ac2de8c8235": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "GE Vernova",
 "deadline": "2027-01-08",
 "first_seen": "2026-12-19",
@@ -35515,7 +35570,9 @@
 "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Technical-Intern_RQ232200"
 },
 "simplify:general dynamics information technology:bd6ec78b-2eac-4b39-9630-8f19dde11f7b": {
+"checked": "2026-12-27",
 "company": "General Dynamics Information Technology",
+"deadline": null,
 "first_seen": "2026-12-15",
 "first_seen_ts": 1797371856.8347442,
 "flags": [],
@@ -35525,6 +35582,7 @@
 "Falls Church, VA"
 ],
 "posted_ts": 1797292800,
+"rolling": true,
 "src": "simplify",
 "title": "Technical Intern",
 "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3"
@@ -54680,14 +54738,14 @@
 "url": "https://mantech.avature.net/en_US/careers/JobDetail/67703"
 },
 "simplify:mantech:907ac2b0-1ba3-4cc3-bce0-e61334c9d123": {
-"checked": "2026-12-17",
+"checked": "2026-12-27",
 "company": "ManTech",
 "deadline": null,
 "first_seen": "2026-11-25",
 "first_seen_ts": 1795650471.8989265,
 "flags": [],
 "key": "mantech|c developer intern",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-27",
 "locations": [
 "Lexington Park, MD"
 ],
@@ -62908,14 +62966,14 @@
 "url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426880100/?ats=successfactors"
 },
 "simplify:netradyne:c1632ebd-2b48-48d5-8772-9068b62530b0": {
-"checked": "2026-12-17",
+"checked": "2026-12-27",
 "company": "NetraDyne",
 "deadline": null,
 "first_seen": "2026-12-17",
 "first_seen_ts": 1797469441.68155,
 "flags": [],
 "key": "netradyne|ai research engineering intern",
-"last_seen": "2026-12-24",
+"last_seen": "2026-12-27",
 "locations": [
 "San Diego, CA"
 ],
@@ -71143,7 +71201,7 @@
 "url": "https://jobs.ashbyhq.com/pylon-labs/fcea8b52-81f1-4b0c-b575-d7b180faec4d/application"
 },
 "simplify:q2:01769f39-4af0-402c-a217-88c13dd5d513": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "Q2",
 "deadline": null,
 "first_seen": "2026-09-29",
@@ -75491,7 +75549,7 @@
 "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003"
 },
 "simplify:rtx:25ad8cf3-0414-4cd7-861e-8efc9780cf8d": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "RTX",
 "deadline": null,
 "first_seen": "2026-12-03",
@@ -95298,7 +95356,7 @@
 "url": "https://uasys.wd5.myworkdayjobs.com/uasys/job/Little-Rock/EAC-Extra-Help-Assistant--Multiple-Open-Positions-_R0092584"
 },
 "simplify:university of arkansas:e4f4a19a-0777-4687-9441-b8f377f86167": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "company": "University of Arkansas",
 "deadline": null,
 "first_seen": "2026-09-28",
