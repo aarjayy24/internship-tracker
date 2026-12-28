@@ -1,8 +1,12 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 81,
-"greenhouse:xai": 80
+"ashby:cursor": 82,
+"greenhouse:xai": 81,
+"microsoft": 1,
+"workday:adobe": 1,
+"workday:intel": 1,
+"workday:nvidia": 1
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -10020,7 +10024,7 @@
 "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Science-Intern--Bachelor-s-Master-s--Santa-Clara--CA-_R2627525"
 },
 "simplify:applied research associates:22288233-d68f-4758-a8b0-7627bee39760": {
-"checked": "2026-12-21",
+"checked": "2026-12-28",
 "company": "Applied Research Associates",
 "deadline": null,
 "first_seen": "2026-12-21",
@@ -10056,7 +10060,7 @@
 "url": "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=0e5ea52f-9c4b-45f8-9a60-86678d8e3fd8"
 },
 "simplify:applied research associates:a97d54fb-5c16-4cfb-bbf7-c62a389a5581": {
-"checked": "2026-12-21",
+"checked": "2026-12-28",
 "company": "Applied Research Associates",
 "deadline": null,
 "first_seen": "2026-12-21",
@@ -10074,7 +10078,7 @@
 "url": "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=6c00780a-8285-4087-b87d-e1dc233f1643"
 },
 "simplify:applied research associates:e1f77cc3-ad7b-4f01-9658-e1cdd2e005c9": {
-"checked": "2026-12-21",
+"checked": "2026-12-28",
 "company": "Applied Research Associates",
 "deadline": null,
 "first_seen": "2026-12-21",
@@ -11372,7 +11376,7 @@
 "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Repair---Reuse-Database_J-00358614"
 },
 "simplify:asml:744b790c-58cf-4061-9015-26f101d0c788": {
-"checked": "2026-12-21",
+"checked": "2026-12-28",
 "company": "ASML",
 "deadline": null,
 "first_seen": "2026-12-21",
@@ -11390,7 +11394,7 @@
 "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361"
 },
 "simplify:asml:912f8dfd-8fee-4a12-8ff3-cae7718ecec5": {
-"checked": "2026-12-21",
+"checked": "2026-12-28",
 "company": "ASML",
 "deadline": "2027-01-11",
 "first_seen": "2026-12-21",
@@ -17154,7 +17158,7 @@
 "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317"
 },
 "simplify:boston dynamics:9515dde0-d47f-473e-81e6-47f171b801c6": {
-"checked": "2026-12-18",
+"checked": "2026-12-28",
 "company": "Boston Dynamics",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -20880,7 +20884,7 @@
 "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/AI-Software-Developer-Intern--Undergraduate---Summer-2027-_1667710"
 },
 "simplify:centerfield:308e63b6-4816-44e6-888d-d9ce68fabdef": {
-"checked": "2026-12-21",
+"checked": "2026-12-28",
 "company": "Centerfield",
 "deadline": null,
 "first_seen": "2026-12-21",
@@ -23624,7 +23628,7 @@
 "url": "https://apply.workable.com/connectprep/j/1AF4F8C65F/apply"
 },
 "simplify:connelly partners:a693592d-f4d2-458c-8493-e0f948817450": {
-"checked": "2026-12-21",
+"checked": "2026-12-28",
 "company": "Connelly Partners",
 "deadline": null,
 "first_seen": "2026-12-14",
@@ -24149,7 +24153,7 @@
 "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1"
 },
 "simplify:copart:aec81702-3c69-42aa-8d18-d847c755ec19": {
-"checked": "2026-12-21",
+"checked": "2026-12-28",
 "company": "Copart",
 "deadline": null,
 "first_seen": "2026-12-21",
@@ -30840,7 +30844,7 @@
 "url": "https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Forward-Deployment-Engineering-Intern_JR-165052-1"
 },
 "simplify:equipment & controls:809d703b-57c0-4ab2-ae25-0639c494bebe": {
-"checked": "2026-12-21",
+"checked": "2026-12-28",
 "company": "Equipment & Controls",
 "deadline": null,
 "first_seen": "2026-12-21",
@@ -41990,7 +41994,7 @@
 "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4802-1"
 },
 "simplify:hp inc.:4a098ba2-02ea-4b14-babc-3e128389bce8": {
-"checked": "2026-12-20",
+"checked": "2026-12-28",
 "company": "HP Inc.",
 "deadline": null,
 "first_seen": "2026-10-29",
@@ -47150,7 +47154,7 @@
 "url": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Quantitative-Research-Intern---Equity-Arbitrage_JR100617-1"
 },
 "simplify:jain global:72890862-8feb-41ba-958e-e09cd458a753": {
-"checked": "2026-12-18",
+"checked": "2026-12-28",
 "company": "Jain Global",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -48989,7 +48993,7 @@
 "url": "https://job-boards.greenhouse.io/kasa/jobs/8197274003"
 },
 "simplify:kelvion:fa3ce49f-ef89-46cd-8204-bb9c672ef46d": {
-"checked": "2026-12-21",
+"checked": "2026-12-28",
 "company": "Kelvion",
 "deadline": null,
 "first_seen": "2026-12-21",
@@ -50941,7 +50945,7 @@
 "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/PROLITH-Applications-Intern_2643111-2"
 },
 "simplify:kla:f62f44db-1bc9-4f81-9a67-eb12d2f6a363": {
-"checked": "2026-12-17",
+"checked": "2026-12-28",
 "company": "KLA",
 "deadline": null,
 "first_seen": "2026-12-08",
@@ -51211,7 +51215,7 @@
 "url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011"
 },
 "simplify:kontoor brands:c152a68f-5a1f-42d2-a12c-98c5cfa0b76b": {
-"checked": "2026-12-20",
+"checked": "2026-12-28",
 "company": "Kontoor Brands",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -60941,7 +60945,7 @@
 "url": "https://mosaic.wd5.myworkdayjobs.com/mosaic/job/US---Tampa-FL-Lithia-area/Artificial-Intelligence-Co-Op-Intern---Summer-2027_65420"
 },
 "simplify:motional:401b8778-b65a-4b91-a0dd-a26190244dad": {
-"checked": "2026-12-21",
+"checked": "2026-12-28",
 "company": "Motional",
 "deadline": null,
 "first_seen": "2026-12-21",
@@ -60960,7 +60964,7 @@
 "url": "https://motional.com/open-positions/?gh_jid=8240616003#/8240616003"
 },
 "simplify:motional:a83e3682-96ba-4ccb-9ca1-c9069371efc1": {
-"checked": "2026-12-21",
+"checked": "2026-12-28",
 "company": "Motional",
 "deadline": null,
 "first_seen": "2026-12-21",
@@ -71324,7 +71328,7 @@
 "url": "https://job-boards.greenhouse.io/purestorage/jobs/8249749"
 },
 "simplify:puris:fca66236-18d8-4d6c-bc7b-2ae5cc1b6e50": {
-"checked": "2026-12-21",
+"checked": "2026-12-28",
 "company": "PURIS",
 "deadline": null,
 "first_seen": "2026-12-21",
@@ -78957,7 +78961,7 @@
 "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8046887003"
 },
 "simplify:samsung:fe2aa5c1-8e60-4174-9040-300739ee7ebc": {
-"checked": "2026-12-20",
+"checked": "2026-12-28",
 "company": "Samsung",
 "deadline": "2027-01-30",
 "first_seen": "2026-11-07",
@@ -83518,7 +83522,9 @@
 "url": "https://sonos.wd1.myworkdayjobs.com/Sonos/job/Seattle-WA/Software-Engineering-Intern--Seattle-_R2871"
 },
 "simplify:sony:29203264-79d1-4da9-9f52-e90ac8bcd6a6": {
+"checked": "2026-12-28",
 "company": "Sony",
+"deadline": null,
 "first_seen": "2026-12-26",
 "first_seen_ts": 1798292091.8046658,
 "flags": [],
@@ -83529,6 +83535,7 @@
 "Tokyo, Japan"
 ],
 "posted_ts": 1791936000,
+"rolling": false,
 "src": "simplify",
 "title": "Research Intern - Generative and Protective AI for Content Creation",
 "url": "https://sonyglobal.wd1.myworkdayjobs.com/SonyJapanCareers/job/Tokyo---Osaki/XMLNAME--Sony-Research-Research-Intern-on-Generative-AI-for-Content-Creation_JR-116768"
@@ -84090,7 +84097,7 @@
 "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002"
 },
 "simplify:sportsmed physical therapy:edfda659-124a-4204-9b83-4520d98dc2ba": {
-"checked": "2026-12-21",
+"checked": "2026-12-28",
 "company": "SportsMed Physical Therapy",
 "deadline": null,
 "first_seen": "2026-12-21",
@@ -85140,7 +85147,7 @@
 "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232"
 },
 "simplify:state street:5cf23bbd-e524-47d1-bd16-396ff59b743d": {
-"checked": "2026-12-21",
+"checked": "2026-12-28",
 "company": "State Street",
 "deadline": "2026-12-31",
 "first_seen": "2026-12-21",
@@ -91028,7 +91035,7 @@
 "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518"
 },
 "simplify:the wonderful company:b4f52e3b-9a54-4ce0-bbb1-d59d075d0962": {
-"checked": "2026-12-21",
+"checked": "2026-12-28",
 "company": "The Wonderful Company",
 "deadline": null,
 "first_seen": "2026-12-21",
@@ -94982,7 +94989,7 @@
 "first_seen_ts": 1790812543.9791486,
 "flags": [],
 "key": "tyler technologies|software development intern summer 2027",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "locations": [
 "Yarmouth, ME",
 "Orono, ME",
