@@ -1,11 +1,12 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 85,
-"greenhouse:xai": 84,
-"workday:adobe": 4,
-"workday:intel": 4,
-"workday:nvidia": 4
+"ashby:cursor": 86,
+"greenhouse:xai": 85,
+"microsoft": 1,
+"workday:adobe": 5,
+"workday:intel": 5,
+"workday:nvidia": 5
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -15544,7 +15545,7 @@
 "url": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Animation---Cinematic-Tools-Engineering_R028350"
 },
 "simplify:bloom energy:00a4133b-56f0-4954-9ccf-f676b318c678": {
-"checked": "2026-12-19",
+"checked": "2026-12-29",
 "company": "Bloom Energy",
 "deadline": "2027-01-22",
 "first_seen": "2026-12-15",
@@ -17745,7 +17746,7 @@
 "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1"
 },
 "simplify:boston dynamics:f1d70f0d-6453-47ed-b377-0c70e24ad6f5": {
-"checked": "2026-12-18",
+"checked": "2026-12-29",
 "company": "Boston Dynamics",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -24723,7 +24724,7 @@
 "url": "https://jobs.ashbyhq.com/contoro/6a1f0c10-3e5f-4899-ad86-38036a9cd434/application?embed=true"
 },
 "simplify:cooper standard:35d6ed5d-8944-445e-8a68-a45e5117476e": {
-"checked": "2026-12-20",
+"checked": "2026-12-29",
 "company": "Cooper Standard",
 "deadline": null,
 "first_seen": "2026-12-08",
@@ -26057,7 +26058,9 @@
 "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Data-Scientist-Co-op_R202683033"
 },
 "simplify:coxhealth:aafd2d2c-a77d-4a5b-aa99-8551c5adf077": {
+"checked": "2026-12-29",
 "company": "CoxHealth",
+"deadline": null,
 "first_seen": "2026-12-28",
 "first_seen_ts": 1798491291.6119905,
 "flags": [],
@@ -26067,6 +26070,7 @@
 "Springfield, MO"
 ],
 "posted_ts": 1798416000,
+"rolling": false,
 "src": "simplify",
 "title": "General Intern - IT Software Engineer",
 "url": "https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1"
@@ -28696,7 +28700,7 @@
 "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Operational-Analysis-Intern--Summer-2027-_JR003182"
 },
 "simplify:draper:bdfd9295-6ecb-4e65-944a-d1c5943d2d41": {
-"checked": "2026-12-19",
+"checked": "2026-12-29",
 "company": "Draper",
 "deadline": null,
 "first_seen": "2026-11-28",
@@ -39089,7 +39093,7 @@
 "url": "https://gcu.wd1.myworkdayjobs.com/GCEC/job/AZ-Phoenix/K12-Educational-Development---Data-Analytics-Student-Worker--NFWS-_R000069921-1"
 },
 "simplify:granite construction:be3a51a2-f157-4eed-9425-a6f7f20ac771": {
-"checked": "2026-12-21",
+"checked": "2026-12-29",
 "company": "Granite Construction",
 "deadline": null,
 "first_seen": "2026-12-03",
@@ -47931,6 +47935,25 @@
 "src": "simplify",
 "title": "Data Engineer Intern",
 "url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Data-Engineering-Intern_J2465581"
+},
+"simplify:jack henry:bd5b03cb-9c5e-44be-88d9-cb1a8be7d0c7": {
+"checked": "2026-12-29",
+"company": "Jack Henry",
+"deadline": null,
+"first_seen": "2026-12-29",
+"first_seen_ts": 1798570785.4940658,
+"flags": [],
+"key": "jack henry|ai platform support engineer intern",
+"last_seen": "2026-12-29",
+"locations": [
+"Allen, TX",
+"Springfield, MO"
+],
+"posted_ts": 1798559165,
+"rolling": false,
+"src": "simplify",
+"title": "AI Platform Support Engineer Intern",
+"url": "https://jackhenry.avature.net/careers/JobDetail/17712"
 },
 "simplify:jack henry:e06c4577-b257-4bee-aa38-cc5006c57d9f": {
 "checked": "2026-11-26",
@@ -67569,7 +67592,7 @@
 "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987"
 },
 "simplify:oclc:7c373fdc-d1fa-4b6b-a1da-e05f92699bce": {
-"checked": "2026-12-21",
+"checked": "2026-12-29",
 "company": "OCLC",
 "deadline": null,
 "first_seen": "2026-12-09",
@@ -69307,7 +69330,7 @@
 "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/AI-ML-Engineering-Intern-Summer-2027_R188194"
 },
 "simplify:parsons:64994a10-7a52-4808-b7b9-40c15e254d93": {
-"checked": "2026-12-22",
+"checked": "2026-12-29",
 "company": "Parsons",
 "deadline": null,
 "first_seen": "2026-10-09",
@@ -79269,7 +79292,9 @@
 "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--iLevel---GP-MDS_332651-1"
 },
 "simplify:s&p global:667f689b-baef-4a06-b29c-8f473da7f924": {
+"checked": "2026-12-29",
 "company": "S&P Global",
+"deadline": null,
 "first_seen": "2026-12-29",
 "first_seen_ts": 1798514588.7985737,
 "flags": [],
@@ -79284,6 +79309,7 @@
 "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia"
 ],
 "posted_ts": 1798416000,
+"rolling": false,
 "src": "simplify",
 "title": "Etss Intern - Impact",
 "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---ETSS--IMPACT-_333569"
@@ -79327,7 +79353,9 @@
 "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Cambridge-MA/Software-Engineer---Summer-Intern-2027_331717-2"
 },
 "simplify:s&p global:c1f5bd7e-de42-4eab-baf5-088aeb717169": {
+"checked": "2026-12-29",
 "company": "S&P Global",
+"deadline": null,
 "first_seen": "2026-12-29",
 "first_seen_ts": 1798514588.7985713,
 "flags": [],
@@ -79342,12 +79370,15 @@
 "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia"
 ],
 "posted_ts": 1798416000,
+"rolling": false,
 "src": "simplify",
 "title": "Upstream Intern - Impact",
 "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Upstream--IMPACT-_333563-1"
 },
 "simplify:s&p global:eca4ab2d-31ba-431d-9c6f-921ce59a24d6": {
+"checked": "2026-12-29",
 "company": "S&P Global",
+"deadline": null,
 "first_seen": "2026-12-29",
 "first_seen_ts": 1798514588.7985792,
 "flags": [],
@@ -79357,6 +79388,7 @@
 "Washington, DC"
 ],
 "posted_ts": 1798416000,
+"rolling": false,
 "src": "simplify",
 "title": "Summer Intern - Gpcs, Impact",
 "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---DC---WASHINGTON-1200-G-STREET/XMLNAME-2027-Summer-Intern---GPCS--IMPACT-_333559-1"
@@ -89764,7 +89796,7 @@
 "url": "https://tencent.wd1.myworkdayjobs.com/Lightspeed/job/US-California-Los-Angeles/Game-Research---Development-Intern--Engine-Research_R107344"
 },
 "simplify:tencent:ebfbd4aa-1575-4433-ae61-19d71eac1f5d": {
-"checked": "2026-12-20",
+"checked": "2026-12-29",
 "company": "Tencent",
 "deadline": null,
 "first_seen": "2026-12-20",
@@ -103114,6 +103146,43 @@
 "src": "simplify",
 "title": "Research Intern - Robotics Data - Real-to-Sim",
 "url": "https://jobs.ashbyhq.com/worldengine/ba22a6ae-9b75-4078-83c4-d908a29ccdd9/application?embed=true"
+},
+"simplify:woven:03967ffc-ce70-443d-8843-811a97dc3320": {
+"checked": "2026-12-29",
+"company": "Woven",
+"deadline": null,
+"first_seen": "2026-12-29",
+"first_seen_ts": 1798570785.4940603,
+"flags": [],
+"key": "woven|software engineer intern tooling",
+"last_seen": "2026-12-29",
+"locations": [
+"Ann Arbor, MI"
+],
+"posted_ts": 1798559608,
+"rolling": false,
+"src": "simplify",
+"title": "Software Engineer Intern - Tooling",
+"url": "https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply"
+},
+"simplify:woven:7119f020-9012-41a5-b092-03ec352bcda9": {
+"checked": "2026-12-29",
+"company": "Woven",
+"deadline": null,
+"first_seen": "2026-12-29",
+"first_seen_ts": 1798570785.494051,
+"flags": [],
+"key": "woven|software engineer intern embedded",
+"last_seen": "2026-12-29",
+"locations": [
+"Palo Alto, CA",
+"Ann Arbor, MI"
+],
+"posted_ts": 1798559609,
+"rolling": false,
+"src": "simplify",
+"title": "Software Engineer Intern - Embedded",
+"url": "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply"
 },
 "simplify:woven:f50b8554-b043-4841-8f08-99b7b8700279": {
 "checked": "2026-12-25",
