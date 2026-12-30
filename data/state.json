@@ -1,11 +1,11 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 89,
-"greenhouse:xai": 88,
-"workday:adobe": 1,
-"workday:intel": 1,
-"workday:nvidia": 1
+"ashby:cursor": 90,
+"greenhouse:xai": 89,
+"workday:adobe": 2,
+"workday:intel": 2,
+"workday:nvidia": 2
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -57,7 +57,7 @@
 "Seattle, Washington, USA"
 ],
 "posted_ts": 1789603200.0,
-"rolling": true,
+"rolling": false,
 "src": "amazon",
 "title": "Software Development Engineer Intern - Summer 2027 (USA)",
 "url": "https://www.amazon.jobs/en/jobs/10552937/software-development-engineer-intern-summer-2027-usa"
@@ -5515,7 +5515,7 @@
 "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Software-Engineering-Intern_8611"
 },
 "simplify:aerovironment:f82a9f29-9d04-4082-8584-c886e1f91265": {
-"checked": "2026-12-23",
+"checked": "2026-12-30",
 "company": "AeroVironment",
 "deadline": null,
 "first_seen": "2026-12-22",
@@ -12026,6 +12026,24 @@
 "src": "simplify",
 "title": "Data Support Analyst Intern",
 "url": "https://assurant.wd1.myworkdayjobs.com/en-US/Assurant_Careers/job/Illinois-Virtual/Summer-2027-Intern--Data-Support-Analyst_R-115717"
+},
+"simplify:astera labs:17d145eb-0b29-4a9b-b60c-8dcc54c260c4": {
+"checked": "2026-12-30",
+"company": "Astera Labs",
+"deadline": null,
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798664127.380759,
+"flags": [],
+"key": "astera labs|mrp data analyst intern",
+"last_seen": "2026-12-30",
+"locations": [
+"San Jose, CA"
+],
+"posted_ts": 1798656021,
+"rolling": false,
+"src": "simplify",
+"title": "MRP Data Analyst Intern",
+"url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005"
 },
 "simplify:astera labs:22021546-205a-467d-b274-f4cf864649f6": {
 "checked": "2026-11-20",
@@ -20124,7 +20142,7 @@
 "first_seen_ts": 1797891368.7595978,
 "flags": [],
 "key": "callaway golf|artificial intelligence intern",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-30",
 "locations": [
 "Carlsbad, CA"
 ],
@@ -36267,7 +36285,9 @@
 "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Digital--AI--and-Clinical-Outcome-Assessments_202611-128790"
 },
 "simplify:genentech:e96a0815-5419-44ea-aecf-9c36ab5f5ac6": {
+"checked": "2026-12-30",
 "company": "Genentech",
+"deadline": "2027-01-12",
 "first_seen": "2026-12-30",
 "first_seen_ts": 1798612714.8113356,
 "flags": [],
@@ -36277,6 +36297,7 @@
 "South SF"
 ],
 "posted_ts": 1798502400,
+"rolling": false,
 "src": "simplify",
 "title": "Public Affairs & Access: Evidence for Access Intern - Technical Institute",
 "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Evidence-for-Access--Technical-Institute_202612-131036"
@@ -39794,6 +39815,24 @@
 "title": "Data Science Intern - Summer 2027",
 "url": "https://www.paycomonline.net/v4/ats/web.php/portal/d25120971391831ba4315c705aa7abf1/jobs/424575"
 },
+"simplify:green bay packaging:e300dd9c-1434-4007-b322-934f07a02c28": {
+"checked": "2026-12-30",
+"company": "Green Bay Packaging",
+"deadline": null,
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798664127.3807366,
+"flags": [],
+"key": "green bay packaging|data analytics intern",
+"last_seen": "2026-12-30",
+"locations": [
+"Green Bay, WI"
+],
+"posted_ts": 1798646887,
+"rolling": false,
+"src": "simplify",
+"title": "Data Analytics Intern",
+"url": "https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5"
+},
 "simplify:greenheck group:bd094d2e-e3dd-4cb1-a4d5-cdd8021d5ea8": {
 "checked": "2026-10-19",
 "company": "Greenheck Group",
@@ -40454,6 +40493,36 @@
 "src": "simplify",
 "title": "Software Engineer Intern",
 "url": "https://jobs.ashbyhq.com/hadrian-automation/2b0423c6-947d-4226-8d23-90743bd5e63e/application?embed=true"
+},
+"simplify:haemonetics:042429df-22ed-4bf4-b86e-05716343d4da": {
+"company": "Haemonetics",
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798664127.380763,
+"flags": [],
+"key": "haemonetics|software development intern r d",
+"last_seen": "2026-12-30",
+"locations": [
+"Boston, MA"
+],
+"posted_ts": 1798588800,
+"src": "simplify",
+"title": "Software Development Intern - R&D",
+"url": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359"
+},
+"simplify:haemonetics:da164d6b-0ed9-42d4-8706-fc43682a44ae": {
+"company": "Haemonetics",
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798664127.3807552,
+"flags": [],
+"key": "haemonetics|service org analytics intern",
+"last_seen": "2026-12-30",
+"locations": [
+"Boston, MA"
+],
+"posted_ts": 1798588800,
+"src": "simplify",
+"title": "Service Org Analytics Intern",
+"url": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354"
 },
 "simplify:halff:047af043-7c30-4b03-bb0a-dc5a87c557c8": {
 "checked": "2026-12-25",
@@ -52177,7 +52246,7 @@
 "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-2"
 },
 "simplify:kla:f22c7fd2-abd5-49d5-b01e-ab45c4b89dc4": {
-"checked": "2026-12-22",
+"checked": "2026-12-30",
 "company": "KLA",
 "deadline": null,
 "first_seen": "2026-12-11",
@@ -62374,6 +62443,21 @@
 "title": "Software Engineer Intern",
 "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Mineral-Wells-TX/Intern--Software-Engineering_R-26-19965"
 },
+"simplify:moog:31cefeaa-484d-41a4-b2bf-e01803e2c9bf": {
+"company": "Moog",
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798664127.3807757,
+"flags": [],
+"key": "moog|software engineer intern",
+"last_seen": "2026-12-30",
+"locations": [
+"Torrance, CA"
+],
+"posted_ts": 1798588800,
+"src": "simplify",
+"title": "Software Engineer Intern",
+"url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102"
+},
 "simplify:moog:5391950a-35b6-4a0b-a4dc-83f9a1eb846c": {
 "checked": "2026-09-28",
 "company": "Moog",
@@ -62635,7 +62719,7 @@
 "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446"
 },
 "simplify:motorola solutions:e7df6d4d-65af-4769-b068-d4a55f8c9e65": {
-"checked": "2026-12-20",
+"checked": "2026-12-30",
 "company": "Motorola Solutions",
 "deadline": null,
 "first_seen": "2026-12-11",
@@ -76672,6 +76756,24 @@
 "title": "Web Applications Co-op",
 "url": "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333"
 },
+"simplify:rocket lab corporation:1f76928c-8344-4410-8498-51a5499ebdc8": {
+"checked": "2026-12-30",
+"company": "Rocket Lab Corporation",
+"deadline": null,
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798664127.3807485,
+"flags": [],
+"key": "rocket lab corporation|information systems intern",
+"last_seen": "2026-12-30",
+"locations": [
+"Albuquerque, NM"
+],
+"posted_ts": 1798656926,
+"rolling": false,
+"src": "simplify",
+"title": "Information Systems Intern",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237280003"
+},
 "simplify:rocket lab corporation:2c0e41af-87a6-4670-b8f2-94d2ebd6c83d": {
 "checked": "2026-12-26",
 "company": "Rocket Lab Corporation",
@@ -84501,14 +84603,14 @@
 "url": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639/application?embed=true"
 },
 "simplify:skydio:4cd89228-5cf0-4015-8a13-f56507d88e39": {
-"checked": "2026-10-20",
+"checked": "2026-12-30",
 "company": "Skydio",
 "deadline": null,
 "first_seen": "2026-10-13",
 "first_seen_ts": 1791935892.693459,
 "flags": [],
 "key": "skydio|embedded software engineer intern",
-"last_seen": "2026-10-23",
+"last_seen": "2026-12-30",
 "locations": [
 "San Mateo, CA"
 ],
@@ -90527,6 +90629,24 @@
 "src": "simplify",
 "title": "Environmental Data Analyst Intern",
 "url": "https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274"
+},
+"simplify:terac:6f0465f0-0bc4-4bd3-8f02-993c3d0d6c34": {
+"checked": "2026-12-30",
+"company": "Terac",
+"deadline": null,
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798664127.380768,
+"flags": [],
+"key": "terac|engineering intern",
+"last_seen": "2026-12-30",
+"locations": [
+"SF"
+],
+"posted_ts": 1798588800,
+"rolling": false,
+"src": "simplify",
+"title": "Engineering Intern",
+"url": "https://jobs.ashbyhq.com/terac/5a7820f1-90f6-4c52-a749-d8b4a8fdf137/application?embed=true"
 },
 "simplify:terraform power:59297fb1-b3ca-4a56-8c1f-d9a0373fa0aa": {
 "checked": "2026-12-28",
@@ -97486,6 +97606,25 @@
 "src": "simplify",
 "title": "Software Engineer Intern",
 "url": "https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575421"
+},
+"simplify:united airlines:6a96df0e-b3b0-4c7e-b470-38a718ba4430": {
+"checked": "2026-12-30",
+"company": "United Airlines",
+"deadline": null,
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798664127.380772,
+"flags": [],
+"key": "united airlines|digital technology intern",
+"last_seen": "2026-12-30",
+"locations": [
+"Houston, TX",
+"Chicago, IL"
+],
+"posted_ts": 1798588800,
+"rolling": false,
+"src": "simplify",
+"title": "Digital Technology Intern",
+"url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602"
 },
 "simplify:united educators:ed86cfbf-d3f7-485a-bdf2-6e86427d28d3": {
 "checked": "2026-12-23",
