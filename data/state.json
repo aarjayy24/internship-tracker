@@ -1,9 +1,11 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 88,
-"greenhouse:xai": 87,
-"microsoft": 1
+"ashby:cursor": 89,
+"greenhouse:xai": 88,
+"workday:adobe": 1,
+"workday:intel": 1,
+"workday:nvidia": 1
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -27133,6 +27135,204 @@
 "title": "Software Engineer Intern",
 "url": "https://daycos.bamboohr.com/careers/32/"
 },
+"simplify:dc water:2eba14bc-a17c-47e8-adb0-03cc1e684053": {
+"checked": "2026-12-30",
+"company": "DC Water",
+"deadline": null,
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798641700.202046,
+"flags": [],
+"key": "dc water|water infrastructure intern",
+"last_seen": "2026-12-30",
+"locations": [
+"Washington, DC"
+],
+"posted_ts": 1798626989,
+"rolling": false,
+"src": "simplify",
+"title": "Water Infrastructure Intern",
+"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2404"
+},
+"simplify:dc water:6ac2e364-495e-444e-af86-7251d6903028": {
+"checked": "2026-12-30",
+"company": "DC Water",
+"deadline": null,
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798641700.2020528,
+"flags": [],
+"key": "dc water|water infrastructure intern water infrastructure",
+"last_seen": "2026-12-30",
+"locations": [
+"Washington, DC"
+],
+"posted_ts": 1798626990,
+"rolling": false,
+"src": "simplify",
+"title": "Water Infrastructure Intern - Water Infrastructure",
+"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405"
+},
+"simplify:dc water:750e8bc9-7be9-4d74-8242-33786ffcf37e": {
+"checked": "2026-12-30",
+"company": "DC Water",
+"deadline": null,
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798641700.2020426,
+"flags": [],
+"key": "dc water|summer intern pumping data analytics",
+"last_seen": "2026-12-30",
+"locations": [
+"Washington, DC"
+],
+"posted_ts": 1798626989,
+"rolling": false,
+"src": "simplify",
+"title": "Summer Intern - Pumping Data Analytics",
+"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402"
+},
+"simplify:dc water:837e82aa-937b-4c69-b939-eac8bf2ab8de": {
+"checked": "2026-12-30",
+"company": "DC Water",
+"deadline": null,
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798641700.2020488,
+"flags": [],
+"key": "dc water|gis intern gis",
+"last_seen": "2026-12-30",
+"locations": [
+"Washington, DC"
+],
+"posted_ts": 1798626990,
+"rolling": false,
+"src": "simplify",
+"title": "GIS Intern - GIS",
+"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394"
+},
+"simplify:dc water:aea92f4c-4c69-49be-a96f-50e58ee457c0": {
+"checked": "2026-12-30",
+"company": "DC Water",
+"deadline": null,
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798641700.2020388,
+"flags": [],
+"key": "dc water|summer intern innovation",
+"last_seen": "2026-12-30",
+"locations": [
+"Washington, DC"
+],
+"posted_ts": 1798626989,
+"rolling": false,
+"src": "simplify",
+"title": "Summer Intern - Innovation",
+"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2392"
+},
+"simplify:dc water:ccbc5d59-f5e1-4be6-865c-dab6312da062": {
+"checked": "2026-12-30",
+"company": "DC Water",
+"deadline": null,
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798641700.2020357,
+"flags": [],
+"key": "dc water|water infrastructure intern",
+"last_seen": "2026-12-30",
+"locations": [
+"Washington, DC"
+],
+"posted_ts": 1798626989,
+"rolling": false,
+"src": "simplify",
+"title": "Water Infrastructure Intern",
+"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2406"
+},
+"simplify:dc water:d7ecef97-ba2c-44a0-a1f5-510f8aebcdf9": {
+"checked": "2026-12-30",
+"company": "DC Water",
+"deadline": null,
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798641700.2020051,
+"flags": [],
+"key": "dc water|engineering and technical services planning intern multiple teams",
+"last_seen": "2026-12-30",
+"locations": [
+"Washington, DC"
+],
+"posted_ts": 1798626989,
+"rolling": false,
+"src": "simplify",
+"title": "Engineering and Technical Services Planning Intern - Multiple Teams",
+"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2399"
+},
+"simplify:dc water:e76090c7-3be4-4d0d-99ec-6ce33ae26e5b": {
+"checked": "2026-12-30",
+"company": "DC Water",
+"deadline": null,
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798641700.2020311,
+"flags": [],
+"key": "dc water|water infrastructure intern",
+"last_seen": "2026-12-30",
+"locations": [
+"Washington, DC"
+],
+"posted_ts": 1798626989,
+"rolling": false,
+"src": "simplify",
+"title": "Water Infrastructure Intern",
+"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407"
+},
+"simplify:dc water:efdea02d-84a8-4ce8-b797-d95402a2a647": {
+"checked": "2026-12-30",
+"company": "DC Water",
+"deadline": null,
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798641700.2020276,
+"flags": [],
+"key": "dc water|summer intern project management information systems analyst",
+"last_seen": "2026-12-30",
+"locations": [
+"Washington, DC"
+],
+"posted_ts": 1798626990,
+"rolling": false,
+"src": "simplify",
+"title": "Summer Intern Project Management Information Systems Analyst",
+"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412"
+},
+"simplify:dc water:f72b8eb1-f835-4320-8b01-3ef8c671267c": {
+"checked": "2026-12-30",
+"company": "DC Water",
+"deadline": null,
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798641700.2020226,
+"flags": [],
+"key": "dc water|summer intern it data and analytics",
+"last_seen": "2026-12-30",
+"locations": [
+"Washington, DC"
+],
+"posted_ts": 1798626989,
+"rolling": false,
+"src": "simplify",
+"title": "Summer Intern - IT-Data and Analytics",
+"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390"
+},
+"simplify:dc water:f7389db5-8117-42b6-bd4a-c2e7b57c2f85": {
+"checked": "2026-12-30",
+"company": "DC Water",
+"deadline": null,
+"first_seen": "2026-12-30",
+"first_seen_ts": 1798641700.2020168,
+"flags": [],
+"key": "dc water|summer intern lfdc inventory data",
+"last_seen": "2026-12-30",
+"locations": [
+"Washington, DC"
+],
+"posted_ts": 1798626989,
+"rolling": false,
+"src": "simplify",
+"title": "Summer Intern - LFDC Inventory Data",
+"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384"
+},
 "simplify:decagon:886b58df-3da6-4888-8b8d-ac9eef06b1a7": {
 "checked": "2026-12-08",
 "company": "Decagon",
@@ -32086,7 +32286,7 @@
 "url": "https://apply.workable.com/evolv-technology/j/164E81E772/apply"
 },
 "simplify:ewing marion kauffman foundation:acf497fd-44ef-4349-8cc0-1d3ff4d3825d": {
-"checked": "2026-12-22",
+"checked": "2026-12-30",
 "company": "Ewing Marion Kauffman Foundation",
 "deadline": null,
 "first_seen": "2026-12-15",
@@ -34300,7 +34500,7 @@
 "url": "https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Multifamily-Capital-Markets-Analytics---Engineering-Intern----Summer-2027_JR17690"
 },
 "simplify:freddie mac:7c0852a6-c318-4991-b967-971ce5d678b4": {
-"checked": "2026-12-18",
+"checked": "2026-12-30",
 "company": "Freddie Mac",
 "deadline": "2027-02-19",
 "first_seen": "2026-12-15",
@@ -37514,7 +37714,7 @@
 "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI--Masters-_JR-202622537"
 },
 "simplify:general motors:554a8d6f-461f-46af-a16c-958c34f78906": {
-"checked": "2026-12-19",
+"checked": "2026-12-30",
 "company": "General Motors",
 "deadline": null,
 "first_seen": "2026-10-15",
@@ -42971,7 +43171,7 @@
 "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803-1"
 },
 "simplify:hp inc.:8389b458-1a55-45d4-a63d-b9cfecb8824d": {
-"checked": "2026-12-23",
+"checked": "2026-12-30",
 "company": "HP Inc.",
 "deadline": "2026-12-31",
 "first_seen": "2026-11-04",
@@ -43007,7 +43207,7 @@
 "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Systems-Intern_UNI4801-1"
 },
 "simplify:hp inc.:86986b0a-d325-48fc-a76a-2a19e27b7677": {
-"checked": "2026-12-18",
+"checked": "2026-12-30",
 "company": "HP Inc.",
 "deadline": null,
 "first_seen": "2026-12-17",
@@ -60943,7 +61143,7 @@
 "url": "https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1"
 },
 "simplify:millerknoll:90e31c9e-69e7-4ead-868f-63da76ad3016": {
-"checked": "2026-12-18",
+"checked": "2026-12-30",
 "company": "MillerKnoll",
 "deadline": null,
 "first_seen": "2026-12-18",
@@ -69572,7 +69772,7 @@
 "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Engineering-Internship---Co-Op-Summer-2027_R185683"
 },
 "simplify:parsons:627ccd4d-bfee-4232-9b77-c75320e6631e": {
-"checked": "2026-11-04",
+"checked": "2026-12-30",
 "company": "Parsons",
 "deadline": null,
 "first_seen": "2026-11-04",
@@ -72475,7 +72675,7 @@
 "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099"
 },
 "simplify:proofpoint:6b4bf2f4-520c-443a-a366-8a6e611e737a": {
-"checked": "2026-12-18",
+"checked": "2026-12-30",
 "company": "Proofpoint",
 "deadline": null,
 "first_seen": "2026-12-08",
@@ -102764,7 +102964,7 @@
 "url": "https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Intern---Technical_JR-026525"
 },
 "simplify:western governors university:d6f761fd-f4af-47c9-b9aa-8492a11dd742": {
-"checked": "2026-12-20",
+"checked": "2026-12-30",
 "company": "Western Governors University",
 "deadline": "2027-01-01",
 "first_seen": "2026-12-12",
