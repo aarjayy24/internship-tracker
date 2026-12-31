@@ -1,6 +1,6 @@
 # Open Summer 2027 internships matching your filters
 
-Updated 2026-12-31 · 2582 roles · 126 with a stated deadline · 87 rolling
+Updated 2026-12-31 · 2585 roles · 126 with a stated deadline · 87 rolling
 
 **Apply by:** the posting's stated deadline · _rolling_ = reviewed as applications arrive, apply early · _—_ = no deadline stated (most big-tech internships), treat as rolling.
 
@@ -333,10 +333,11 @@ Updated 2026-12-31 · 2582 roles · 126 with a stated deadline · 87 rolling
 | NVIDIA | [NVIDIA 2027 Internships: Software Engineering](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 | NVIDIA | [NVIDIA 2027 Internships: Deep Learning](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 
-## Everyone else (2324)
+## Everyone else (2327)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
+| Shamrock Trading | [Analytics Engineer Intern](https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664) | Overland Park, KS | — | 2026-12-31 |  |
 | Nuro | [2027 Summer Intern, Embedded Software Engineer](https://nuro.ai/careersitem?gh_jid=8470421) | Mountain View, California (HQ) | — | 2026-12-31 |  |
 | Nuro | [Embedded Software Engineer Intern](https://nuro.ai/careersitem?gh_jid=8470421) | Mountain View, CA | — | 2026-12-31 |  |
 | The Church of Jesus Christ of Latter-day Saints | [Data Scientist Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723) | Salt Lake City, UT | — | 2026-12-31 |  |
@@ -382,6 +383,7 @@ Updated 2026-12-31 · 2582 roles · 126 with a stated deadline · 87 rolling
 | Tucson Electric Power | [Student Intern - IS Enterprise Data & Analytics](https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---1_JR597) | Tucson, AZ | — | 2026-12-31 |  |
 | Tucson Electric Power | [Enterprise Data & Analytics Intern - Information Systems](https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---2_JR598) | Tucson, AZ | — | 2026-12-31 |  |
 | Midland Scientific | [Agentic AI Developer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758713) | La Vista, NE | — | 2026-12-31 |  |
+| National Laboratory of the Rockies | [Graduate Intern - Interfacing the Anderson Impurity Model Benchmark for Correlated Electron Systems](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergaduate-Graduate-Intern---Interfacing-the-Anderson-Impurity-Model-Benchmark-for-Correlated-Electron-Systems_R14630) | Golden, CO | — | 2026-12-31 |  |
 | Rocket Lab Corporation | [Information Systems Intern](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003) | Albuquerque, NM | — | 2026-12-30 |  |
 | Astera Labs | [MRP Data Analyst Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) | San Jose, CA | — | 2026-12-30 |  |
 | Green Bay Packaging | [Data Analytics Intern](https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5) | Green Bay, WI | — | 2026-12-30 |  |
@@ -1001,6 +1003,7 @@ Updated 2026-12-31 · 2582 roles · 126 with a stated deadline · 87 rolling
 | NinjaHoldings | [Data Science Intern](https://ninjaholdings.breezy.hr/p/85be8c78a2ba/apply) | Chicago, IL | — | 2026-12-17 |  |
 | Steelhead Technologies | [Software Engineer Co-op](https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0) | Calumet, MI | — | 2026-12-17 |  |
 | GreenLancer | [Software Engineer Intern - Summer 2027 Internship](https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc) | Detroit, MI | — | 2026-12-17 |  |
+| University of Phoenix | [Data Engineer Intern](https://uop.avature.net/careers/JobDetail/26122) | Remote in USA | — | 2026-12-17 |  |
 | WPS Health Solutions | [Data & AI Governance Analyst Intern](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) | Madison, WI | — | 2026-12-17 |  |
 | Global Partners | [Data Engineer Intern](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318) | Newton, MA | — | 2026-12-17 |  |
 | Handshake | [Software Engineer Intern](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true) | SF | — | 2026-12-17 |  |
