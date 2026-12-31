@@ -1,6 +1,6 @@
 # Open Summer 2027 internships matching your filters
 
-Updated 2026-12-31 · 2585 roles · 126 with a stated deadline · 87 rolling
+Updated 2026-12-31 · 2594 roles · 127 with a stated deadline · 88 rolling
 
 **Apply by:** the posting's stated deadline · _rolling_ = reviewed as applications arrive, apply early · _—_ = no deadline stated (most big-tech internships), treat as rolling.
 
@@ -70,10 +70,11 @@ Updated 2026-12-31 · 2585 roles · 126 with a stated deadline · 87 rolling
 | Jan 11 (11d) | Genentech | [Applied AI for In Vivo Scientific Workflows Intern](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248) | South SF |
 | Jan 12 (12d) | Genentech | [Public Affairs & Access: Evidence for Access Intern - Technical Institute](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Evidence-for-Access--Technical-Institute_202612-131036) | South SF |
 
-## ⭐ Top companies (258)
+## ⭐ Top companies (259)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
+| Microsoft | [Research Intern - Azure Research, Systems](https://apply.careers.microsoft.com/careers/job/1970393557168499) | United States | rolling | 2026-12-31 |  |
 | Microsoft | [Research Intern - Large Language Model Foundations](https://apply.careers.microsoft.com/careers/job/1970393557168603) | Redmond, WA | rolling | 2026-12-31 |  |
 | NVIDIA | [Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2026962) | US, CA, Santa Clara | — | 2026-12-30 |  |
 | NVIDIA | [Deep Learning Scientist Intern, LLM, Multimodal and Agentic AI - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Scientist-Intern--LLM--Multimodal-and-Agentic-AI---Summer-2027_JR2027548) | US, CA, Santa Clara | — | 2026-12-30 |  |
@@ -333,14 +334,22 @@ Updated 2026-12-31 · 2585 roles · 126 with a stated deadline · 87 rolling
 | NVIDIA | [NVIDIA 2027 Internships: Software Engineering](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 | NVIDIA | [NVIDIA 2027 Internships: Deep Learning](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 
-## Everyone else (2327)
+## Everyone else (2335)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
+| Overwatch Imaging | [Computer Vision Intern - Computer Vision/AI](https://overwatchimaging.bamboohr.com/careers/102/) | Hood River, OR | — | 2026-12-31 |  |
+| Mayo Clinic | [Computational Pathology and AI Intern](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028) | Rochester, MN | — | 2026-12-31 |  |
+| Synopsys | [Technical-Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20525) | Sunnyvale, CA | — | 2026-12-31 |  |
+| Synopsys | [Technical-Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20046) | Morrisville, NC | — | 2026-12-31 |  |
+| Great West Casualty Company | [Data Science Intern](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906) | South Sioux City, NE, Sioux City, IA | — | 2026-12-31 |  |
+| CNH Industrial | [Firmware Software Intern](https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors) | Oak Brook, IL | — | 2026-12-31 |  |
+| UBS | [AI & Automation Intern](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773) | Birmingham, MI | — | 2026-12-31 |  |
 | Shamrock Trading | [Analytics Engineer Intern](https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664) | Overland Park, KS | — | 2026-12-31 |  |
 | Nuro | [2027 Summer Intern, Embedded Software Engineer](https://nuro.ai/careersitem?gh_jid=8470421) | Mountain View, California (HQ) | — | 2026-12-31 |  |
 | Nuro | [Embedded Software Engineer Intern](https://nuro.ai/careersitem?gh_jid=8470421) | Mountain View, CA | — | 2026-12-31 |  |
 | The Church of Jesus Christ of Latter-day Saints | [Data Scientist Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723) | Salt Lake City, UT | — | 2026-12-31 |  |
+| Empower | [Data Scientist Intern](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444) | Greenwood Village, CO | Jan 19 (19d) | 2026-12-31 |  |
 | Qualitest | [Software Development Intern](https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044/?ats=successfactors) | Remote in USA | — | 2026-12-31 |  |
 | ROC | [SDK Engineering Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bffbc02a-0a2a-4349-8940-5403dfad1135&jobId=9202055532357_1&requisitionId=9202055532357_1) | Denver, CO | — | 2026-12-31 |  |
 | Sungrow | [Service Innovation & Development Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2e0ba67-e6f9-439e-b8a3-0d734568eac2&jobId=9201306470227_21&requisitionId=9201306470227_21) | Houston, TX | — | 2026-12-31 |  |

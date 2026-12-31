@@ -1,11 +1,12 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 93,
-"greenhouse:xai": 92,
-"workday:adobe": 5,
-"workday:intel": 5,
-"workday:nvidia": 5
+"ashby:cursor": 94,
+"greenhouse:xai": 93,
+"microsoft": 1,
+"workday:adobe": 6,
+"workday:intel": 6,
+"workday:nvidia": 6
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -11664,7 +11665,7 @@
 "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833"
 },
 "simplify:asml:bf6dce82-938f-4cf9-a139-4fa75655059d": {
-"checked": "2026-12-24",
+"checked": "2026-12-31",
 "company": "ASML",
 "deadline": "2027-05-03",
 "first_seen": "2026-12-01",
@@ -23680,6 +23681,24 @@
 "title": "Learning & Development Intern/Co-op - Data Visualization",
 "url": "https://careers.consumersenergy.com/job/MULTIPLE-LOCATIONS-InternCo-Op-Learning-&-Development-(Data-Visualization)-MI/1441130200/?ats=successfactors"
 },
+"simplify:cnh industrial:28c06748-ed00-4c9c-a65b-a5818daff49f": {
+"checked": "2026-12-31",
+"company": "CNH Industrial",
+"deadline": null,
+"first_seen": "2026-12-31",
+"first_seen_ts": 1798754957.3955123,
+"flags": [],
+"key": "cnh industrial|firmware software intern",
+"last_seen": "2026-12-31",
+"locations": [
+"Oak Brook, IL"
+],
+"posted_ts": 1798733867,
+"rolling": false,
+"src": "simplify",
+"title": "Firmware Software Intern",
+"url": "https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors"
+},
 "simplify:cnx resources:ea3276d3-f792-4e5b-8b8b-74aeba4f0842": {
 "checked": "2026-12-22",
 "company": "CNX Resources",
@@ -31021,6 +31040,24 @@
 "src": "simplify",
 "title": "Software Engineer Intern - Summer 2027",
 "url": "https://careers-empiricalfoods.icims.com/jobs/4161/job?mobile=true&needsRedirect=false"
+},
+"simplify:empower:f7487d0b-6f1f-4df8-ae6c-3f999309caae": {
+"checked": "2026-12-31",
+"company": "Empower",
+"deadline": "2027-01-19",
+"first_seen": "2026-12-31",
+"first_seen_ts": 1798754957.395557,
+"flags": [],
+"key": "empower|data scientist intern",
+"last_seen": "2026-12-31",
+"locations": [
+"Greenwood Village, CO"
+],
+"posted_ts": 1798675200,
+"rolling": false,
+"src": "simplify",
+"title": "Data Scientist Intern",
+"url": "https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444"
 },
 "simplify:enact mortgage insurance:c27aa2e9-dd87-4f06-91ee-4134e27b2e2d": {
 "company": "Enact Mortgage Insurance",
@@ -39990,6 +40027,25 @@
 "src": "simplify",
 "title": "Engineering Intern - Data Analyst",
 "url": "https://recruiting2.ultipro.com/GRE1058GRES/JobBoard/45bb5d77-f6b4-402a-ab83-43464bee8ea0/OpportunityDetail?opportunityId=63980dd2-ba31-4338-b0a6-2556736485a1"
+},
+"simplify:great west casualty company:57e1cb46-bc10-4cc6-88e0-851a4f8068de": {
+"checked": "2026-12-31",
+"company": "Great West Casualty Company",
+"deadline": null,
+"first_seen": "2026-12-31",
+"first_seen_ts": 1798754957.3955503,
+"flags": [],
+"key": "great west casualty company|data science intern",
+"last_seen": "2026-12-31",
+"locations": [
+"South Sioux City, NE",
+"Sioux City, IA"
+],
+"posted_ts": 1798745812,
+"rolling": false,
+"src": "simplify",
+"title": "Data Science Intern",
+"url": "https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906"
 },
 "simplify:great west casualty company:f619c168-45fa-4d3a-9a8a-fe4bb7b94244": {
 "checked": "2026-12-25",
@@ -57480,6 +57536,24 @@
 "title": "Machine Learning Engineer Intern - Video Foundation Models & Agentic AI",
 "url": "https://jobs.ashbyhq.com/maxinsights/5c921b00-e1eb-47d1-8a1b-ca50e5ac926d/application?embed=true"
 },
+"simplify:mayo clinic:0a849048-3b88-4b87-9328-eee279e53d5d": {
+"checked": "2026-12-31",
+"company": "Mayo Clinic",
+"deadline": null,
+"first_seen": "2026-12-31",
+"first_seen_ts": 1798754957.3955436,
+"flags": [],
+"key": "mayo clinic|computational pathology and ai intern",
+"last_seen": "2026-12-31",
+"locations": [
+"Rochester, MN"
+],
+"posted_ts": 1798746493,
+"rolling": false,
+"src": "simplify",
+"title": "Computational Pathology and AI Intern",
+"url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028"
+},
 "simplify:mayo clinic:51056e1e-d945-4e0d-a103-a44b919853a3": {
 "checked": "2026-12-30",
 "company": "Mayo Clinic",
@@ -61095,6 +61169,24 @@
 "src": "simplify",
 "title": "Hig Hbm Dtpco Intern",
 "url": "https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Intern---HIG-HBM-DTPCO_JR116993"
+},
+"simplify:microsoft:0a47b375-9aec-49a6-a569-720296f7b702": {
+"checked": "2026-12-31",
+"company": "Microsoft",
+"deadline": null,
+"first_seen": "2026-12-31",
+"first_seen_ts": 1798754957.3955653,
+"flags": [],
+"key": "microsoft|research intern azure research systems",
+"last_seen": "2026-12-31",
+"locations": [
+"United States"
+],
+"posted_ts": 1798747462,
+"rolling": true,
+"src": "simplify",
+"title": "Research Intern - Azure Research, Systems",
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557168499"
 },
 "simplify:microsoft:0def15fc-cae9-402b-85fd-6b0139206423": {
 "checked": "2026-11-03",
@@ -69546,6 +69638,24 @@
 "src": "simplify",
 "title": "Software Engineering Intern",
 "url": "https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e"
+},
+"simplify:overwatch imaging:153b89f0-693d-4f1e-89eb-828dfb0f7f5d": {
+"checked": "2026-12-31",
+"company": "Overwatch Imaging",
+"deadline": null,
+"first_seen": "2026-12-31",
+"first_seen_ts": 1798754957.395561,
+"flags": [],
+"key": "overwatch imaging|computer vision intern computer vision ai",
+"last_seen": "2026-12-31",
+"locations": [
+"Hood River, OR"
+],
+"posted_ts": 1798748150,
+"rolling": false,
+"src": "simplify",
+"title": "Computer Vision Intern - Computer Vision/AI",
+"url": "https://overwatchimaging.bamboohr.com/careers/102/"
 },
 "simplify:paccar:07166977-0f43-4e6b-8382-d7e51eab8091": {
 "checked": "2026-12-31",
@@ -89371,6 +89481,24 @@
 "title": "AI Intern",
 "url": "https://synopsys.avature.net/careers/JobDetail/20168"
 },
+"simplify:synopsys:3323a04b-d78e-4fcf-b2b3-fdeec81e0569": {
+"checked": "2026-12-31",
+"company": "Synopsys",
+"deadline": null,
+"first_seen": "2026-12-31",
+"first_seen_ts": 1798754957.3955538,
+"flags": [],
+"key": "synopsys|technical engineering intern",
+"last_seen": "2026-12-31",
+"locations": [
+"Sunnyvale, CA"
+],
+"posted_ts": 1798745867,
+"rolling": false,
+"src": "simplify",
+"title": "Technical-Engineering Intern",
+"url": "https://synopsys.avature.net/careers/JobDetail/20525"
+},
 "simplify:synopsys:6c08af0a-4be6-4fc2-ab32-1f96a4e8ac88": {
 "checked": "2026-12-10",
 "company": "Synopsys",
@@ -89388,6 +89516,24 @@
 "src": "simplify",
 "title": "R&D Intern - Hav",
 "url": "https://synopsys.avature.net/careers/JobDetail/19943"
+},
+"simplify:synopsys:98801d75-880d-40d0-b38d-3e2e373544cb": {
+"checked": "2026-12-31",
+"company": "Synopsys",
+"deadline": null,
+"first_seen": "2026-12-31",
+"first_seen_ts": 1798754957.3955474,
+"flags": [],
+"key": "synopsys|technical engineering intern",
+"last_seen": "2026-12-31",
+"locations": [
+"Morrisville, NC"
+],
+"posted_ts": 1798745864,
+"rolling": false,
+"src": "simplify",
+"title": "Technical-Engineering Intern",
+"url": "https://synopsys.avature.net/careers/JobDetail/20046"
 },
 "simplify:synopsys:ae5814c4-9128-403f-b1e8-c419e986235f": {
 "checked": "2026-12-12",
@@ -98201,6 +98347,24 @@
 "src": "simplify",
 "title": "Software Engineer Intern",
 "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303922"
+},
+"simplify:ubs:89091744-a2ad-4c70-833c-5523ab61774e": {
+"checked": "2026-12-31",
+"company": "UBS",
+"deadline": null,
+"first_seen": "2026-12-31",
+"first_seen_ts": 1798754957.3955379,
+"flags": [],
+"key": "ubs|ai automation intern",
+"last_seen": "2026-12-31",
+"locations": [
+"Birmingham, MI"
+],
+"posted_ts": 1798732655,
+"rolling": false,
+"src": "simplify",
+"title": "AI & Automation Intern",
+"url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773"
 },
 "simplify:udig:3a86764d-e47b-4475-98c1-ec31081f9a2f": {
 "checked": "2026-12-29",
