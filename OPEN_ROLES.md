@@ -1,6 +1,6 @@
 # Open Summer 2027 internships matching your filters
 
-Updated 2026-12-31 · 2579 roles · 126 with a stated deadline · 86 rolling
+Updated 2026-12-31 · 2582 roles · 126 with a stated deadline · 87 rolling
 
 **Apply by:** the posting's stated deadline · _rolling_ = reviewed as applications arrive, apply early · _—_ = no deadline stated (most big-tech internships), treat as rolling.
 
@@ -70,10 +70,11 @@ Updated 2026-12-31 · 2579 roles · 126 with a stated deadline · 86 rolling
 | Jan 11 (11d) | Genentech | [Applied AI for In Vivo Scientific Workflows Intern](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248) | South SF |
 | Jan 12 (12d) | Genentech | [Public Affairs & Access: Evidence for Access Intern - Technical Institute](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Evidence-for-Access--Technical-Institute_202612-131036) | South SF |
 
-## ⭐ Top companies (257)
+## ⭐ Top companies (258)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
+| Microsoft | [Research Intern - Large Language Model Foundations](https://apply.careers.microsoft.com/careers/job/1970393557168603) | Redmond, WA | rolling | 2026-12-31 |  |
 | NVIDIA | [Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2026962) | US, CA, Santa Clara | — | 2026-12-30 |  |
 | NVIDIA | [Deep Learning Scientist Intern, LLM, Multimodal and Agentic AI - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Scientist-Intern--LLM--Multimodal-and-Agentic-AI---Summer-2027_JR2027548) | US, CA, Santa Clara | — | 2026-12-30 |  |
 | NVIDIA | [Compiler Software Engineering Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607) | US, WA, Redmond | — | 2026-12-30 |  |
@@ -332,11 +333,12 @@ Updated 2026-12-31 · 2579 roles · 126 with a stated deadline · 86 rolling
 | NVIDIA | [NVIDIA 2027 Internships: Software Engineering](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 | NVIDIA | [NVIDIA 2027 Internships: Deep Learning](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 
-## Everyone else (2322)
+## Everyone else (2324)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
 | Nuro | [2027 Summer Intern, Embedded Software Engineer](https://nuro.ai/careersitem?gh_jid=8470421) | Mountain View, California (HQ) | — | 2026-12-31 |  |
+| Nuro | [Embedded Software Engineer Intern](https://nuro.ai/careersitem?gh_jid=8470421) | Mountain View, CA | — | 2026-12-31 |  |
 | The Church of Jesus Christ of Latter-day Saints | [Data Scientist Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723) | Salt Lake City, UT | — | 2026-12-31 |  |
 | Qualitest | [Software Development Intern](https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044/?ats=successfactors) | Remote in USA | — | 2026-12-31 |  |
 | ROC | [SDK Engineering Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bffbc02a-0a2a-4349-8940-5403dfad1135&jobId=9202055532357_1&requisitionId=9202055532357_1) | Denver, CO | — | 2026-12-31 |  |
@@ -344,10 +346,10 @@ Updated 2026-12-31 · 2579 roles · 126 with a stated deadline · 86 rolling
 | Woven | [Software Engineer Intern - Full Stack](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd/apply) | Ann Arbor, MI | — | 2026-12-31 |  |
 | The Venetian Resort Las Vegas | [Enterprise Analytics Intern](https://careers.venetianlasvegas.com/us/en/job/56905) | Las Vegas, NV | — | 2026-12-31 |  |
 | The Venetian Resort Las Vegas | [WFM & Labor Analytics Intern](https://careers.venetianlasvegas.com/us/en/job/56904) | Las Vegas, NV | — | 2026-12-31 |  |
-| Idaho National Laboratory | [Embedded Software Engineer Intern](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2517) | Idaho Falls, ID | — | 2026-12-31 |  |
 | Idaho National Laboratory | [NRIC SI Solutions Intern](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2520) | Idaho Falls, ID | — | 2026-12-31 |  |
-| Idaho National Laboratory | [Automated Spectrum Test System Development Intern - Aspect](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2544) | Idaho Falls, ID | — | 2026-12-31 |  |
+| Idaho National Laboratory | [Embedded Software Engineer Intern](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2517) | Idaho Falls, ID | — | 2026-12-31 |  |
 | Idaho National Laboratory | [Gamma/Neutron Imaging Intern](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2417) | Idaho Falls, ID | — | 2026-12-31 |  |
+| Idaho National Laboratory | [Automated Spectrum Test System Development Intern - Aspect](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2544) | Idaho Falls, ID | — | 2026-12-31 |  |
 | U.S. Venture | [Data Analytics Engineer Intern](https://careers.usventure.com/us/en/job/R8572) | Green Bay, WI | — | 2026-12-31 |  |
 | The Kresge Foundation | [Information Technology Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=87274f4c-cc7a-4ce9-97ab-d86186933f96&jobId=9207393043473_149&requisitionId=9207393043473_149) | Troy, MI | — | 2026-12-31 |  |
 | ITI Engineering | [Applied AI Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8bd854a2-487e-4cb7-8a54-aded80e03e26&jobId=9201885573435_1&requisitionId=9201885573435_1) | Winter Springs, FL | — | 2026-12-31 |  |
@@ -355,20 +357,20 @@ Updated 2026-12-31 · 2579 roles · 126 with a stated deadline · 86 rolling
 | Brooks Running | [AI & Data Innovation Intern](https://careers.brooksrunning.com/us/en/job/P-100099) | Seattle, WA | — | 2026-12-31 |  |
 | Brooks Running | [Run Research Data Science Intern](https://careers.brooksrunning.com/us/en/job/P-100095) | Seattle, WA | — | 2026-12-31 |  |
 | Brooks Running | [AI and Data Innovation Intern](https://careers.brooksrunning.com/us/en/job/P-100098) | Seattle, WA | — | 2026-12-31 |  |
-| CAPITAL Services | [Data Scientist Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201927629515_89&requisitionId=9201927629515_89) | Sioux Falls, SD | — | 2026-12-31 |  |
 | CAPITAL Services | [Software Development Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201943634243_28&requisitionId=9201943634243_28) | Sioux Falls, SD | — | 2026-12-31 |  |
+| CAPITAL Services | [Data Scientist Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201927629515_89&requisitionId=9201927629515_89) | Sioux Falls, SD | — | 2026-12-31 |  |
+| Kinetic Vision | [Interactive Applications Development Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321461572_1&requisitionId=9201321461572_1) | Cincinnati, OH | — | 2026-12-31 |  |
 | Kinetic Vision | [Engineering Applications Development Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321134702_1&requisitionId=9201321134702_1) | Cincinnati, OH | — | 2026-12-31 |  |
 | Kinetic Vision | [Web and Cloud Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321468788_1&requisitionId=9201321468788_1) | Cincinnati, OH | — | 2026-12-31 |  |
-| Kinetic Vision | [Interactive Applications Development Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321461572_1&requisitionId=9201321461572_1) | Cincinnati, OH | — | 2026-12-31 |  |
 | Kinetic Vision | [Machine Learning and Data Engineering Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321465565_1&requisitionId=9201321465565_1) | Cincinnati, OH | — | 2026-12-31 |  |
 | MITRE | [Data Science Intern](https://careers.mitre.org/us/en/job/R118209) | McLean, VA | — | 2026-12-31 |  |
 | MITRE | [Autonomous Systems Intern](https://careers.mitre.org/us/en/job/R117720) | McLean, VA | — | 2026-12-31 |  |
 | MITRE | [AI Engineer Intern](https://careers.mitre.org/us/en/job/R117620) | McLean, VA, Bedford, MA | — | 2026-12-31 |  |
+| MITRE | [Data Science Intern](https://careers.mitre.org/us/en/job/R117632) | McLean, VA, Bedford, MA | — | 2026-12-31 |  |
 | MITRE | [Generative and Agentic AI Intern](https://careers.mitre.org/us/en/job/R117796) | McLean, VA, Bedford, MA | — | 2026-12-31 |  |
 | MITRE | [AI Solutions Architect Intern](https://careers.mitre.org/us/en/job/R117733) | McLean, VA, Bedford, MA, San Diego, CA | — | 2026-12-31 |  |
-| MITRE | [Data Science Intern](https://careers.mitre.org/us/en/job/R117632) | McLean, VA, Bedford, MA | — | 2026-12-31 |  |
-| MITRE | [Trustworthy AI Intern](https://careers.mitre.org/us/en/job/R117833) | McLean, VA | — | 2026-12-31 |  |
 | MITRE | [Data Science and Engineering Intern](https://careers.mitre.org/us/en/job/R117661) | McLean, VA | — | 2026-12-31 |  |
+| MITRE | [Trustworthy AI Intern](https://careers.mitre.org/us/en/job/R117833) | McLean, VA | — | 2026-12-31 |  |
 | Genmab | [Data Engineer and Analyst Intern - Databricks](https://careers.genmab.com/global/en/job/R18979) | Princeton, NJ | — | 2026-12-31 |  |
 | Genmab | [Clinical Biomarker Data Analytics Intern](https://careers.genmab.com/global/en/job/R19035) | Princeton, NJ | — | 2026-12-31 |  |
 | Genmab | [US Market Data & Technology Intern](https://careers.genmab.com/global/en/job/R18523) | Princeton, NJ | — | 2026-12-31 |  |
@@ -377,8 +379,8 @@ Updated 2026-12-31 · 2579 roles · 126 with a stated deadline · 86 rolling
 | Dalio Family Office | [Knowledge Engineer Intern](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307415004) | Westport, CT | Feb 1 (32d) | 2026-12-31 |  |
 | Dalio Family Office | [IT Data Intern - Summer 2027](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004) | Westport, CT | Feb 1 (32d) | 2026-12-31 |  |
 | State of Iowa | [Engineering Data Analytics Intern](https://www.governmentjobs.com/careers/iowa/jobs/5593990-0) | Ames, IA | — | 2026-12-31 |  |
-| Tucson Electric Power | [Enterprise Data & Analytics Intern - Information Systems](https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---2_JR598) | Tucson, AZ | — | 2026-12-31 |  |
 | Tucson Electric Power | [Student Intern - IS Enterprise Data & Analytics](https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---1_JR597) | Tucson, AZ | — | 2026-12-31 |  |
+| Tucson Electric Power | [Enterprise Data & Analytics Intern - Information Systems](https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---2_JR598) | Tucson, AZ | — | 2026-12-31 |  |
 | Midland Scientific | [Agentic AI Developer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758713) | La Vista, NE | — | 2026-12-31 |  |
 | Rocket Lab Corporation | [Information Systems Intern](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003) | Albuquerque, NM | — | 2026-12-30 |  |
 | Astera Labs | [MRP Data Analyst Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) | San Jose, CA | — | 2026-12-30 |  |
@@ -2263,6 +2265,7 @@ Updated 2026-12-31 · 2579 roles · 126 with a stated deadline · 86 rolling
 | Varda Space | [Flight Software Intern](https://job-boards.greenhouse.io/vardaspace/jobs/8010159003) | El Segundo, CA | — | 2026-10-01 |  |
 | Peraton | [Software Engineering Co-op](https://careers-peraton.icims.com/jobs/171547/job?mobile=true&needsRedirect=false) | San Diego, CA | — | 2026-09-30 |  |
 | Muon Space | [Flight Software Engineer Intern](https://job-boards.greenhouse.io/muonspace/jobs/5247725007) | San Jose, CA | — | 2026-09-30 |  |
+| Tyler Technologies | [Software Development Intern - Summer 2027](https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false) | Yarmouth, ME, Orono, ME, Falmouth, ME | — | 2026-09-30 |  |
 | Ramp | [Applied Scientist Intern](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956) | New York, NY (HQ) | — | 2026-09-30 |  |
 | Honeywell | [Software Engineering Co-op](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158957) | United States | — | 2026-09-29 |  |
 | Cloudflare | [Software Engineer Intern](https://boards.greenhouse.io/cloudflare/jobs/8199958) | Austin, TX | rolling | 2026-09-29 |  |
