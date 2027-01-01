@@ -1,6 +1,6 @@
 # Open Summer 2027 internships matching your filters
 
-Updated 2027-01-01 · 2549 roles · 103 with a stated deadline · 87 rolling
+Updated 2027-01-01 · 2554 roles · 103 with a stated deadline · 87 rolling
 
 **Apply by:** the posting's stated deadline · _rolling_ = reviewed as applications arrive, apply early · _—_ = no deadline stated (most big-tech internships), treat as rolling.
 
@@ -312,11 +312,15 @@ Updated 2027-01-01 · 2549 roles · 103 with a stated deadline · 87 rolling
 | NVIDIA | [NVIDIA 2027 Internships: Software Engineering](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 | NVIDIA | [NVIDIA 2027 Internships: Deep Learning](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 
-## Everyone else (2291)
+## Everyone else (2296)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
+| The Church of Jesus Christ of Latter-day Saints | [Software Engineer Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280) | Riverton, UT, Lehi, UT | — | 2027-01-01 |  |
+| ASTM International | [Publishing Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33) | West Conshohocken, PA, United States | — | 2027-01-01 |  |
+| Pasco County | [GIS Intern - GIS, Utilities](https://www.governmentjobs.com/careers/pasco/jobs/5593927-0) | Land O' Lakes, FL | — | 2027-01-01 |  |
 | Stuller | [Design Technologist Intern](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) | Lafayette, LA | — | 2027-01-01 |  |
+| Dollar Tree | [Merchandising Intern Co-op - Advanced Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878) | Chesapeake, VA | — | 2027-01-01 |  |
 | City of Seattle | [Data Analyst Intern](https://www.governmentjobs.com/careers/seattle/jobs/5589660-0) | Seattle, WA | — | 2027-01-01 |  |
 | Overwatch Imaging | [Computer Vision Intern - Computer Vision/AI](https://overwatchimaging.bamboohr.com/careers/102/) | Hood River, OR | — | 2026-12-31 |  |
 | Mayo Clinic | [Computational Pathology and AI Intern](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028) | Rochester, MN | — | 2026-12-31 |  |
@@ -1878,6 +1882,7 @@ Updated 2027-01-01 · 2549 roles · 103 with a stated deadline · 87 rolling
 | KLA Corporation | [Software Engineer Intern - AI/ML](https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125) | Milpitas, CA, Austin, TX | — | 2026-11-03 |  |
 | The Aerospace Corporation | [Software Engineering Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Engineering-Grad-Intern_R017101) | El Segundo, CA | — | 2026-11-03 |  |
 | Firework | [Data Engineer Intern](https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09/apply) | San Mateo, CA | — | 2026-10-31 |  |
+| Molina Healthcare | [Quality Improvement Intern](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040141) | Michigan | — | 2026-10-31 |  |
 | Strada Education Foundation | [Clear Outcomes and Data Science Intern](https://jobs.lever.co/stradaeducation/d8109e92-5156-48e2-879f-c9ea299e971b/apply) | Washington, DC | — | 2026-10-31 |  |
 | Obsidian Entertainment | [Gameplay Engineer Intern](https://obsidian.applytojob.com/apply/zxhj1ePGcR/Gameplay-Engineer-2027-Summer-Internship) | Irvine, CA | — | 2026-10-31 |  |
 | Toyota Research Institute | [Accelerated Science Intern - Representation Learning for Molecules and Materials](https://jobs.lever.co/tri/9c851b9d-169d-4bb3-b164-828098e077e7/apply) | Los Altos, CA | — | 2026-10-31 |  |
