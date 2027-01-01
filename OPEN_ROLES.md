@@ -1,6 +1,6 @@
 # Open Summer 2027 internships matching your filters
 
-Updated 2027-01-01 · 2554 roles · 103 with a stated deadline · 87 rolling
+Updated 2027-01-01 · 2555 roles · 103 with a stated deadline · 87 rolling
 
 **Apply by:** the posting's stated deadline · _rolling_ = reviewed as applications arrive, apply early · _—_ = no deadline stated (most big-tech internships), treat as rolling.
 
@@ -312,13 +312,14 @@ Updated 2027-01-01 · 2554 roles · 103 with a stated deadline · 87 rolling
 | NVIDIA | [NVIDIA 2027 Internships: Software Engineering](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 | NVIDIA | [NVIDIA 2027 Internships: Deep Learning](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 
-## Everyone else (2296)
+## Everyone else (2297)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
 | The Church of Jesus Christ of Latter-day Saints | [Software Engineer Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280) | Riverton, UT, Lehi, UT | — | 2027-01-01 |  |
 | ASTM International | [Publishing Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33) | West Conshohocken, PA, United States | — | 2027-01-01 |  |
 | Pasco County | [GIS Intern - GIS, Utilities](https://www.governmentjobs.com/careers/pasco/jobs/5593927-0) | Land O' Lakes, FL | — | 2027-01-01 |  |
+| Asbury Automotive Group | [Software Development Intern](https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983) | Sandy Springs, GA | — | 2027-01-01 |  |
 | Stuller | [Design Technologist Intern](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) | Lafayette, LA | — | 2027-01-01 |  |
 | Dollar Tree | [Merchandising Intern Co-op - Advanced Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878) | Chesapeake, VA | — | 2027-01-01 |  |
 | City of Seattle | [Data Analyst Intern](https://www.governmentjobs.com/careers/seattle/jobs/5589660-0) | Seattle, WA | — | 2027-01-01 |  |
@@ -2317,7 +2318,7 @@ Updated 2027-01-01 · 2554 roles · 103 with a stated deadline · 87 rolling
 | Waymo | [Software Engineer Intern - BS/MS](https://careers.withwaymo.com/jobs?gh_jid=8193731) | SF | — | 2026-09-28 |  |
 | Waymo | [2027 Summer Intern, BS/MS, Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8193731) | San Francisco, California | — | 2026-09-28 |  |
 | Brevan Howard | [Quantitative Analyst Intern - AI](https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---AI---Quantitative-Analyst--New-York_JR101602) | NYC | — | 2026-09-28 |  |
-| CACI | [Software Engineer Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/437-DENVER-CO/Cleared-Software-Engineer-Intern---Summer-2027_331999) | Remote in USA, Sterling, VA, Denver, CO | ~~Dec 30~~ passed, still listed | 2026-09-28 |  |
+| CACI | [Software Engineer Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/437-DENVER-CO/Cleared-Software-Engineer-Intern---Summer-2027_331999) | Remote in USA, Sterling, VA, Denver, CO | Jan 31 (30d) | 2026-09-28 |  |
 | Oshkosh | [Autonomy Engineering Intern - Summer 2027](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/New-Hudson-Michigan-United-States/Autonomy-Intern---Summer-2027_R50320) | New Hudson, MI | — | 2026-09-28 |  |
 | Constellation Energy | [Information Technology Software Development Intern](https://jobs.constellationenergy.com/jobs/138708?icims=1) | Baltimore, MD | — | 2026-09-28 |  |
 | Constellation Energy | [IT Data Engineering Intern](https://jobs.constellationenergy.com/jobs/138716?icims=1) | Baltimore, MD | — | 2026-09-28 |  |

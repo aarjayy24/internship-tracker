@@ -1,10 +1,8 @@
 {
 "bootstrapped": true,
 "health": {
-"ashby:cursor": 97,
-"greenhouse:xai": 96,
-"workday:adobe": 9,
-"workday:nvidia": 9
+"ashby:cursor": 98,
+"greenhouse:xai": 97
 },
 "jobs": {
 "amazon:amazon:10517567": {
@@ -5060,7 +5058,7 @@
 "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998"
 },
 "simplify:adobe:803ab087-6387-4851-9ff5-2027fd0ec429": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "company": "Adobe",
 "deadline": null,
 "first_seen": "2026-12-24",
@@ -5138,7 +5136,7 @@
 "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666"
 },
 "simplify:adobe:c7b1d381-c5d1-4080-8d2b-531342e2c8a8": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "company": "Adobe",
 "deadline": "2027-06-11",
 "first_seen": "2026-09-28",
@@ -5465,7 +5463,7 @@
 "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Embedded-Software-Engineering-Intern_8388"
 },
 "simplify:aerovironment:bb8a4664-4f0f-425c-bdb0-8c200228a024": {
-"checked": "2026-12-24",
+"checked": "2027-01-01",
 "company": "AeroVironment",
 "deadline": null,
 "first_seen": "2026-09-28",
@@ -11140,6 +11138,24 @@
 "title": "Geospatial Digital Consulting Intern",
 "url": "https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2"
 },
+"simplify:asbury automotive group:945e24f1-cbc3-4669-a94e-dbe297c21c5e": {
+"checked": "2027-01-01",
+"company": "Asbury Automotive Group",
+"deadline": null,
+"first_seen": "2027-01-01",
+"first_seen_ts": 1798847518.8278284,
+"flags": [],
+"key": "asbury automotive group|software development intern",
+"last_seen": "2027-01-01",
+"locations": [
+"Sandy Springs, GA"
+],
+"posted_ts": 1798779600,
+"rolling": false,
+"src": "simplify",
+"title": "Software Development Intern",
+"url": "https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983"
+},
 "simplify:ascend learning:8450f47c-0f03-4ab0-8f8a-90fd5c4e6302": {
 "checked": "2026-12-29",
 "company": "Ascend Learning",
@@ -11411,7 +11427,7 @@
 "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship--Imaging-product-engineer_J-00355220"
 },
 "simplify:asml:4a2eb25e-1d4e-4d87-9383-b215c204f25b": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "company": "ASML",
 "deadline": "2027-01-11",
 "first_seen": "2026-12-17",
@@ -19700,7 +19716,7 @@
 "url": "https://caci.wd1.myworkdayjobs.com/external/job/Lisle-IL-US/Software-Engineering-Intern---Summer-2027_331742"
 },
 "simplify:caci:422500a8-0786-49f2-b8bc-d16971d96cd8": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "company": "CACI",
 "deadline": null,
 "first_seen": "2026-10-02",
@@ -19808,7 +19824,7 @@
 "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752"
 },
 "simplify:caci:820f340e-8485-4c82-88a9-64ba5b31a76d": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "company": "CACI",
 "deadline": null,
 "first_seen": "2026-10-03",
@@ -20006,9 +20022,9 @@
 "url": "https://caci.wd1.myworkdayjobs.com/external/job/Florham-Park-NJ-US/Software-Network-Engineering-Intern---Summer-2027_332895"
 },
 "simplify:caci:e772b664-062b-4315-9007-69460c23019c": {
-"checked": "2026-12-24",
+"checked": "2027-01-01",
 "company": "CACI",
-"deadline": "2026-12-30",
+"deadline": "2027-01-31",
 "first_seen": "2026-09-28",
 "first_seen_ts": 1790573041.9945552,
 "flags": [],
@@ -27109,7 +27125,7 @@
 "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Brea-California-United-States/Intern---Application-Integration-Developer_R1316677"
 },
 "simplify:danaher:1da785e9-2186-4432-8764-fe77d2edf0dc": {
-"checked": "2026-12-24",
+"checked": "2027-01-01",
 "company": "Danaher",
 "deadline": null,
 "first_seen": "2026-10-15",
@@ -35612,7 +35628,7 @@
 "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Greenville/GE-Vernova-Systems-Architecture-Intern---2027_R5054433-2"
 },
 "simplify:ge vernova:0be76f75-bb28-4d12-b0f5-9d0455bc825b": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "company": "GE Vernova",
 "deadline": null,
 "first_seen": "2026-09-28",
@@ -35865,7 +35881,7 @@
 "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050023-2"
 },
 "simplify:ge vernova:7e8834d8-2571-478a-aaeb-8bb9c3fbb656": {
-"checked": "2026-12-24",
+"checked": "2027-01-01",
 "company": "GE Vernova",
 "deadline": null,
 "first_seen": "2026-09-28",
@@ -38800,7 +38816,7 @@
 "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230"
 },
 "simplify:globalfoundries:64ae06b6-64fe-47e8-bae2-98b8c700c590": {
-"checked": "2026-12-24",
+"checked": "2027-01-01",
 "company": "GlobalFoundries",
 "deadline": null,
 "first_seen": "2026-10-22",
@@ -43002,7 +43018,7 @@
 "url": "https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Tampa-FL/GIS-Intern_R-32235-1"
 },
 "simplify:hntb:b8ac49c9-f97b-46ad-ae44-97388fcf9972": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "company": "HNTB",
 "deadline": null,
 "first_seen": "2026-09-28",
@@ -52139,7 +52155,7 @@
 "url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325-2"
 },
 "simplify:kla:5641eed2-7dd2-4dc6-8834-2db9066a87f3": {
-"checked": "2026-12-24",
+"checked": "2027-01-01",
 "company": "KLA",
 "deadline": null,
 "first_seen": "2026-10-13",
@@ -60986,7 +61002,7 @@
 "url": "https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Intern---HBM-Data-Scientist_JR115127"
 },
 "simplify:micron technology:108398c2-db25-4f0a-89ab-ebcf383dc142": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "company": "Micron Technology",
 "deadline": null,
 "first_seen": "2026-10-06",
@@ -62693,7 +62709,7 @@
 "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845"
 },
 "simplify:moderna:14448cc0-3d1c-4951-95e8-357816e7a042": {
-"checked": "2026-12-24",
+"checked": "2027-01-01",
 "company": "Moderna",
 "deadline": null,
 "first_seen": "2026-09-29",
@@ -66930,7 +66946,7 @@
 "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Colorado-Springs/XMLNAME-2027-Software-Engineering-Intern---Colorado-Springs_R10256259"
 },
 "simplify:northrop grumman:1c140b14-cbd4-45da-9316-2fd50f440ccf": {
-"checked": "2026-12-24",
+"checked": "2027-01-01",
 "company": "Northrop Grumman",
 "deadline": null,
 "first_seen": "2026-10-15",
@@ -68422,7 +68438,7 @@
 "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436"
 },
 "simplify:nvidia:be628885-fde3-4b73-bb0a-58e11856e97b": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "company": "NVIDIA",
 "deadline": null,
 "first_seen": "2026-09-28",
@@ -68459,7 +68475,7 @@
 "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/AI-Systems-Software-Engineering-Intern---Summer-2027_JR2027170"
 },
 "simplify:nvidia:d5955495-e697-4cf7-92f2-edfbeb020bbb": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "company": "NVIDIA",
 "deadline": null,
 "first_seen": "2026-12-09",
@@ -68479,7 +68495,7 @@
 "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334"
 },
 "simplify:nvidia:db183b6e-7d41-477f-9b23-f7e8518745e7": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "company": "NVIDIA",
 "deadline": null,
 "first_seen": "2026-11-10",
@@ -69562,7 +69578,7 @@
 "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Frederick-Maryland-United-States/Summer-2027-Advanced-Analytics-Intern_R49541"
 },
 "simplify:oshkosh:7f72ef87-208f-40f9-9375-4c3aa13839b1": {
-"checked": "2026-12-24",
+"checked": "2027-01-01",
 "company": "Oshkosh",
 "deadline": null,
 "first_seen": "2026-09-28",
@@ -90810,7 +90826,7 @@
 "url": "https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743"
 },
 "simplify:takeda:aca06bb4-a1c1-4bf1-8bb9-51d7cf8787b3": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "company": "Takeda",
 "deadline": "2027-01-17",
 "first_seen": "2026-12-25",
@@ -100510,7 +100526,7 @@
 "url": "https://job-boards.greenhouse.io/verkada/jobs/5213881007"
 },
 "simplify:vermeer:1e725c82-1935-4693-9438-52143ad5e19b": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "company": "Vermeer",
 "deadline": null,
 "first_seen": "2026-09-28",
@@ -106704,7 +106720,7 @@
 "first_seen_ts": 1790573041.9903877,
 "flags": [],
 "key": "adobe|2027 intern machine learning engineer",
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-01",
 "locations": [
 "6 Locations"
 ],
@@ -106722,7 +106738,7 @@
 "first_seen_ts": 1790573041.990391,
 "flags": [],
 "key": "adobe|2027 intern software engineer",
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-01",
 "locations": [
 "7 Locations"
 ],
@@ -106740,7 +106756,7 @@
 "first_seen_ts": 1791238749.4626484,
 "flags": [],
 "key": "adobe|2027 intern applied and research scientist engineer",
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-01",
 "locations": [
 "San Jose"
 ],
@@ -106794,7 +106810,7 @@
 "first_seen_ts": 1792437343.4188387,
 "flags": [],
 "key": "adobe|2027 intern ai architecture",
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-01",
 "locations": [
 "San Jose"
 ],
@@ -106812,7 +106828,7 @@
 "first_seen_ts": 1792437343.4188454,
 "flags": [],
 "key": "adobe|2027 intern security engineer",
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-01",
 "locations": [
 "Lehi"
 ],
@@ -106830,7 +106846,7 @@
 "first_seen_ts": 1792525599.350399,
 "flags": [],
 "key": "adobe|2027 intern security engineer",
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-01",
 "locations": [
 "San Jose"
 ],
@@ -106848,7 +106864,7 @@
 "first_seen_ts": 1792414911.9162621,
 "flags": [],
 "key": "adobe|2027 intern software engineer",
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-01",
 "locations": [
 "Basel"
 ],
@@ -106902,7 +106918,7 @@
 "first_seen_ts": 1798099038.9351106,
 "flags": [],
 "key": "adobe|2027 intern gtm ai engineer intern",
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-01",
 "locations": [
 "San Jose"
 ],
@@ -106913,14 +106929,14 @@
 "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509"
 },
 "workday:adobe:R173510": {
-"checked": "2026-12-24",
+"checked": "2027-01-01",
 "company": "Adobe",
 "deadline": null,
 "first_seen": "2026-12-24",
 "first_seen_ts": 1798099038.9351208,
 "flags": [],
 "key": "adobe|2027 intern gtm ai product management intern",
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-01",
 "locations": [
 "San Jose"
 ],
@@ -107262,7 +107278,7 @@
 "first_seen_ts": 1790573041.990338,
 "flags": [],
 "key": "nvidia|nvidia 2027 internships deep learning computer architecture",
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-01",
 "locations": [
 "US, CA, Santa Clara"
 ],
@@ -107280,7 +107296,7 @@
 "first_seen_ts": 1790573041.9903336,
 "flags": [],
 "key": "nvidia|nvidia 2027 internships systems software engineering",
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-01",
 "locations": [
 "US, CA, Santa Clara"
 ],
@@ -107298,7 +107314,7 @@
 "first_seen_ts": 1790573041.990342,
 "flags": [],
 "key": "nvidia|nvidia 2027 internships software engineering",
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-01",
 "locations": [
 "US, CA, Santa Clara"
 ],
@@ -107316,7 +107332,7 @@
 "first_seen_ts": 1790573041.9903455,
 "flags": [],
 "key": "nvidia|nvidia 2027 internships deep learning",
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-01",
 "locations": [
 "US, CA, Santa Clara"
 ],
@@ -107472,7 +107488,7 @@
 "first_seen_ts": 1798612714.806381,
 "flags": [],
 "key": "nvidia|product management mba intern gaming content creation and pc ai summer 2027",
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-01",
 "locations": [
 "US, CA, Santa Clara"
 ],
@@ -107490,7 +107506,7 @@
 "first_seen_ts": 1798612714.8063967,
 "flags": [],
 "key": "nvidia|deep learning scientist intern llm multimodal and agentic ai summer 2027",
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-01",
 "locations": [
 "US, CA, Santa Clara"
 ],
@@ -107508,7 +107524,7 @@
 "first_seen_ts": 1798612714.8063903,
 "flags": [],
 "key": "nvidia|compiler software engineering intern summer 2027",
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-01",
 "locations": [
 "US, WA, Redmond"
 ],
@@ -107526,7 +107542,7 @@
 "first_seen_ts": 1798612714.8064015,
 "flags": [],
 "key": "nvidia|product management mba intern genai data strategy summer 2027",
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-01",
 "locations": [
 "US, CA, Santa Clara"
 ],
@@ -107544,7 +107560,7 @@
 "first_seen_ts": 1795525096.8929694,
 "flags": [],
 "key": "nvidia|software engineering intern",
-"last_seen": "2026-12-30",
+"last_seen": "2027-01-01",
 "locations": [
 "Armenia Yerevan"
 ],
