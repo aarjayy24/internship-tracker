@@ -1,6 +1,6 @@
 # Open Summer 2027 internships matching your filters
 
-Updated 2027-01-02 · 2525 roles · 98 with a stated deadline · 87 rolling
+Updated 2027-01-02 · 2527 roles · 98 with a stated deadline · 88 rolling
 
 **Apply by:** the posting's stated deadline · _rolling_ = reviewed as applications arrive, apply early · _—_ = no deadline stated (most big-tech internships), treat as rolling.
 
@@ -45,7 +45,7 @@ Updated 2027-01-02 · 2525 roles · 98 with a stated deadline · 87 rolling
 | Jan 16 (14d) | Dow Chemical Company | [Infrastructure Mapping & Data Quality Co-op](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Local-College-Co-op--Infrastructure-Mapping---Data-Quality--Michigan-Operations-_R2069169) | Midland, MI |
 | Jan 16 (14d) | Meijer | [Data Science Intern](https://meijer.wd5.myworkdayjobs.com/en-US/Meijer/job/Grand-Rapids-MI/Data-Science-Intern---Summer-2027_R000699579) | Grand Rapids, MI |
 
-## ⭐ Top companies (257)
+## ⭐ Top companies (258)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
@@ -119,6 +119,7 @@ Updated 2027-01-02 · 2525 roles · 98 with a stated deadline · 87 rolling
 | Amazon | [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern) | San Francisco, California, USA | — | 2026-12-08 |  |
 | Amazon | [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern) | San Francisco, California, USA | — | 2026-12-08 |  |
 | Amazon | [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern) | San Francisco, California, USA | — | 2026-12-08 |  |
+| Microsoft | [Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA](https://apply.careers.microsoft.com/careers/job/1970393557114913) | Redmond, WA, US | rolling | 2026-12-08 |  |
 | Tesla | [Service Engineer Intern - Product Support Engineer - Service Engineering](https://www.tesla.com/careers/search/job/292179) | Palo Alto, CA | — | 2026-12-05 |  |
 | Microsoft | [Research Intern - AI System Architecture Modeling and Performance](https://apply.careers.microsoft.com/careers/job/1970393557115280) | Redmond, WA, US, Hillsboro, OR, US | rolling | 2026-12-05 |  |
 | Amazon | [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern) | San Francisco, California, USA | — | 2026-12-05 |  |
@@ -307,10 +308,11 @@ Updated 2027-01-02 · 2525 roles · 98 with a stated deadline · 87 rolling
 | NVIDIA | [NVIDIA 2027 Internships: Software Engineering](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 | NVIDIA | [NVIDIA 2027 Internships: Deep Learning](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) | US, CA, Santa Clara | rolling | 2026-09-28 |  |
 
-## Everyone else (2268)
+## Everyone else (2269)
 
 | Company | Role | Location | Apply by | Found | Notes |
 |---|---|---|---|---|---|
+| WoodmenLife | [Software Engineer Intern](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3048) | Omaha, NE | — | 2027-01-02 |  |
 | CLO Virtual Fashion | [R&D Intern](https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731/apply) | United States | — | 2027-01-02 |  |
 | Greenheck Group | [Data Analyst Co-op](https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Data-Analyst-Co-op_JR104734-1) | Schofield, WI | rolling | 2027-01-02 |  |
 | The Church of Jesus Christ of Latter-day Saints | [Software Engineer Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280) | Riverton, UT, Lehi, UT | — | 2027-01-01 |  |
